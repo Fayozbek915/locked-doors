@@ -1,0 +1,26 @@
+{
+  "oson": [
+    ["Bir kilogramm paxta og'irmi yoki bir kilogramm temir?", "Ikkalasi teng", "Temir", "Paxta", "Aniqlab bo'lmaydi"],
+    ["Qaysi oyda 28 kun bor?", "Barcha oylarda", "Faqat fevralda", "Faqat yanvarda", "Hech birida"],
+    ["Stolda 5 ta olma bor edi, siz 2 tasini oldingiz. Sizda nechta olma bor?", "2", "3", "5", "7"],
+    ["Poygada ikkinchi o'rindagi yuguruvchini quvib o'tdingiz. Endi nechanchi o'rindasiz?", "Ikkinchi", "Birinchi", "Uchinchi", "Oxirgi"],
+    ["Qush : uchmoq = baliq : ?", "suzmoq", "yurmoq", "sakramoq", "uxlamoq"],
+    ["Shifokor : shifoxona = o'qituvchi : ?", "maktab", "do'kon", "zavod", "teatr"]
+  ],
+  "ortacha": [
+    ["Otaning beshta qizi bor, har bir qizning bittadan akasi bor. Oilada nechta farzand bor?", "6", "10", "5", "11"],
+    ["Raketka va koptok birga 11 000 so'm. Raketka koptokdan 10 000 so'm qimmat. Koptok necha so'm?", "500", "1000", "1500", "100"],
+    ["Uchburchak : 3 = olti burchak : ?", "6", "5", "8", "4"],
+    ["Xodani 4 bo'lakka bo'lish uchun nechta joyidan arralash kerak?", "3", "4", "2", "5"],
+    ["Ko'zgudagi soat 3:00 ni ko'rsatyapti. Aslida soat necha?", "9:00", "3:00", "6:00", "12:00"],
+    ["Vali rasmga qarab dedi: \"Uning otasi mening otamning yagona o'g'li\". Rasmda kim bor?", "Valining farzandi", "Valining otasi", "Valining akasi", "Valining o'zi"]
+  ],
+  "qiyin": [
+    ["Nilufar gullari har kuni ikki barobar ko'payadi va ko'lni 48 kunda qoplaydi. Yarmini necha kunda qoplaydi?", "47", "24", "46", "12"],
+    ["8 ta bir xil tangadan bittasi yengilroq. Pallali tarozida eng kami nechta tortishda topiladi?", "2", "3", "4", "1"],
+    ["Uchta quti: \"olma\", \"nok\", \"aralash\". Barcha yozuvlar noto'g'ri. Hammasini aniqlash uchun qaysi qutidan bitta meva olish yetarli?", "\"Aralash\" yozilganidan", "\"Olma\" yozilganidan", "\"Nok\" yozilganidan", "Bitta meva yetmaydi"],
+    ["Yolg'onchi doim yolg'on, rostgo'y doim rost gapiradi. Kim \"Men yolg'onchiman\" deya oladi?", "Hech kim", "Yolg'onchi", "Rostgo'y", "Ikkalasi ham"],
+    ["100 kishilik turnirda yutqazgan chiqib ketadi. G'olibni aniqlash uchun nechta o'yin kerak?", "99", "50", "100", "98"],
+    ["Yuz odamdan 85 tasi choy, 75 tasi qahva ichadi. Ikkalasini ham ichadiganlar kamida nechta?", "60", "10", "75", "85"]
+  ]
+}

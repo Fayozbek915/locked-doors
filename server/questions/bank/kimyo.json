@@ -1,0 +1,37 @@
+{
+  "oson": [
+    ["Havoning eng ko'p qismini qaysi gaz tashkil qiladi?", "Azot", "Kislorod", "Karbonat angidrid", "Vodorod"],
+    ["Eng yengil kimyoviy element qaysi?", "Vodorod", "Geliy", "Kislorod", "Litiy"],
+    ["Xona haroratida suyuq bo'lgan metall qaysi?", "Simob", "Temir", "Mis", "Oltin"],
+    ["Temirning havoda va namlikda qizg'ish tusga kirishi nima deyiladi?", "Zanglash", "Erish", "Qaynash", "Bug'lanish"],
+    ["Olmos va grafit qaysi elementdan tashkil topgan?", "Uglerod", "Kremniy", "Oltingugurt", "Fosfor"],
+    ["Yonishni qo'llab-quvvatlovchi gaz qaysi?", "Kislorod", "Azot", "Karbonat angidrid", "Geliy"],
+    ["Kimyoviy elementlar davriy jadvalini kim tuzgan?", "Dmitriy Mendeleyev", "Mixail Lomonosov", "Antuan Lavuazye", "Jon Dalton"],
+    ["Neytral muhitning pH ko'rsatkichi nechaga teng?", "7", "0", "14", "1"]
+  ],
+  "ortacha": [
+    ["Lakmus kislotali muhitda qanday rangga kiradi?", "Qizil", "Ko'k", "Yashil", "Sariq"],
+    ["Fenolftalein ishqoriy muhitda qanday rangga kiradi?", "To'q pushti", "Rangsiz", "Sariq", "Yashil"],
+    ["Kislota bilan asos orasidagi, tuz va suv hosil qiluvchi reaksiya qanday ataladi?", "Neytrallanish", "Parchalanish", "Birikish", "Yonish"],
+    ["Atom yadrosi qaysi zarralardan iborat?", "Proton va neytronlardan", "Proton va elektronlardan", "Faqat neytronlardan", "Elektron va neytronlardan"],
+    ["Galogenlar davriy jadvalning qaysi guruhida joylashgan?", "VII A", "I A", "VIII A", "II A"],
+    ["Ishqoriy metallar davriy jadvalning qaysi guruhida joylashgan?", "I A", "II A", "VII A", "III A"],
+    ["Osh tuzidagi (NaCl) kimyoviy bog' turi qaysi?", "Ion bog'", "Qutbsiz kovalent bog'", "Metall bog'", "Vodorod bog'"],
+    ["Oshxona sirkasi asosan qaysi kislota eritmasi?", "Sirka kislota", "Limon kislota", "Xlorid kislota", "Sulfat kislota"],
+    ["Bronza qaysi metallar qotishmasi?", "Mis va qalay", "Mis va rux", "Temir va uglerod", "Alyuminiy va mis"],
+    ["Jez (latun) qaysi metallar qotishmasi?", "Mis va rux", "Mis va qalay", "Temir va nikel", "Oltin va kumush"]
+  ],
+  "qiyin": [
+    ["Avogadro soni taxminan nechaga teng?", "6,02 · 10²³", "3,01 · 10²³", "6,02 · 10²²", "9,1 · 10³¹"],
+    ["Elektronning kimyoviy bog'da o'ziga tortish xossasi eng kuchli element qaysi?", "Ftor", "Kislorod", "Xlor", "Azot"],
+    ["Elektron yo'qotish jarayoni qanday ataladi?", "Oksidlanish", "Qaytarilish", "Neytrallanish", "Gidroliz"],
+    ["Reaksiyani tezlashtirib, o'zi sarflanmaydigan modda qanday ataladi?", "Katalizator", "Ingibitor", "Indikator", "Erituvchi"],
+    ["Tarkibi bir xil, tuzilishi har xil moddalar qanday ataladi?", "Izomerlar", "Izotoplar", "Gomologlar", "Allotroplar"],
+    ["Alkenlarning umumiy formulasi qaysi?", "CₙH₂ₙ", "CₙH₂ₙ₊₂", "CₙH₂ₙ₋₂", "CₙH₂ₙ₋₆"],
+    ["Alkinlarning umumiy formulasi qaysi?", "CₙH₂ₙ₋₂", "CₙH₂ₙ", "CₙH₂ₙ₊₂", "CₙH₂ₙ₋₆"],
+    ["Benzol formulasi qaysi?", "C₆H₆", "C₆H₁₂", "C₆H₁₄", "C₆H₅OH"],
+    ["Aldegidlarni aniqlovchi \"kumush ko'zgu\" reaksiyasida nima qaytariladi?", "Kumush ioni", "Mis ioni", "Temir ioni", "Vodorod ioni"],
+    ["Radiy va poloniy elementlarini kim kashf etgan?", "Mariya va Pyer Kyuri", "Anri Bekkerel", "Ernest Rezerford", "Gemfri Devi"],
+    ["Ekzotermik reaksiyada nima sodir bo'ladi?", "Issiqlik ajraladi", "Issiqlik yutiladi", "Harorat o'zgarmaydi", "Faqat gaz chiqadi"]
+  ]
+}

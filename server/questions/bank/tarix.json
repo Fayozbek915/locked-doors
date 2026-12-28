@@ -1,0 +1,44 @@
+{
+  "oson": [
+    ["Amir Temur davlatining poytaxti qaysi shahar edi?", "Samarqand", "Buxoro", "Xiva", "Toshkent"],
+    ["Boburiylar sulolasiga kim asos solgan?", "Zahiriddin Muhammad Bobur", "Akbarshoh", "Shoh Jahon", "Humoyun"],
+    ["Qadimgi Misr hukmdorlari qanday atalgan?", "Fir'avn", "Imperator", "Sulton", "Xon"],
+    ["\"Zij\" astronomik jadvali muallifi va Samarqand rasadxonasi asoschisi kim?", "Mirzo Ulug'bek", "Abu Rayhon Beruniy", "Al-Farg'oniy", "Al-Xorazmiy"],
+    ["\"Tib qonunlari\" asarini kim yozgan?", "Abu Ali ibn Sino", "Abu Rayhon Beruniy", "Al-Forobiy", "Al-Xorazmiy"],
+    ["Algebra faniga asos solgan buyuk olim kim?", "Al-Xorazmiy", "Ibn Sino", "Ulug'bek", "Al-Buxoriy"],
+    ["O'zbekistonning birinchi Prezidenti kim?", "Islom Karimov", "Shavkat Mirziyoyev", "Sharof Rashidov", "Usmon Yusupov"],
+    ["Buyuk Xitoy devori qaysi davlatda joylashgan?", "Xitoy", "Yaponiya", "Mo'g'uliston", "Koreya"],
+    ["Kolizey qaysi shaharda joylashgan?", "Rim", "Afina", "Parij", "Istanbul"],
+    ["Mo'g'ullar imperiyasiga kim asos solgan?", "Chingizxon", "Botuxon", "Xubilayxon", "Amir Temur"],
+    ["Ichan-qal'a qaysi shaharda joylashgan?", "Xiva", "Buxoro", "Samarqand", "Shahrisabz"],
+    ["Registon maydoni qaysi shaharda joylashgan?", "Samarqand", "Xiva", "Termiz", "Qo'qon"]
+  ],
+  "ortacha": [
+    ["Jaloliddin Manguberdi qaysi bosqinchilarga qarshi kurashgan?", "Mo'g'ullarga", "Arablarga", "Yunonlarga", "Ruslarga"],
+    ["Amir Temur Ankara jangida kimni mag'lub etgan?", "Sulton Boyazidni", "To'xtamishxonni", "Amir Husaynni", "Jaloliddinni"],
+    ["Spitamen kimga qarshi qo'zg'olon ko'targan?", "Aleksandr Makedonskiyga", "Doro I ga", "Chingizxonga", "Qutayba ibn Muslimga"],
+    ["To'maris qaysi qabilaning malikasi bo'lgan?", "Massagetlar", "Baqtriyaliklar", "Xorazmliklar", "Sug'dlar"],
+    ["Poytaxti Buxoro bo'lgan Somoniylar davlatining eng mashhur hukmdori kim?", "Ismoil Somoniy", "Mahmud G'aznaviy", "Alp Arslon", "Muhammad Xorazmshoh"],
+    ["AQSHning birinchi prezidenti kim bo'lgan?", "Jorj Vashington", "Avraam Linkoln", "Tomas Jefferson", "Jon Adams"],
+    ["Arablarning Movarounnahrga yurishlariga VIII asr boshida kim boshchilik qilgan?", "Qutayba ibn Muslim", "Xolid ibn Valid", "Abu Muslim", "Nasr ibn Sayyor"],
+    ["Muqanna qo'zg'oloni ishtirokchilari qanday nom olgan?", "Oq kiyimlilar", "Qizil boshlilar", "Qora kiyimlilar", "Yashil bayroqlilar"],
+    ["Kitob bosish dastgohini Yevropada kim ixtiro qilgan?", "Iogann Gutenberg", "Leonardo da Vinchi", "Isaak Nyuton", "Galileo Galiley"],
+    ["Tojmahal maqbarasini kim qurdirgan?", "Shoh Jahon", "Akbarshoh", "Bobur", "Avrangzeb"],
+    ["Rim imperiyasining birinchi imperatori kim?", "Oktavian Avgust", "Yuliy Sezar", "Neron", "Trayan"],
+    ["Buyuk ipak yo'li qaysi mahsulot nomi bilan atalgan?", "Ipak", "Choy", "Ziravor", "Oltin"]
+  ],
+  "qiyin": [
+    ["Xorazmshohlar davlatini Chingizxon bosqini davrida kim boshqargan?", "Alouddin Muhammad", "Otsiz", "Takash", "Qutbiddin Muhammad"],
+    ["Shayboniylar sulolasiga Movarounnahrda kim asos solgan?", "Muhammad Shayboniyxon", "Abdullaxon II", "Ubaydullaxon", "Abulxayrxon"],
+    ["Zardushtiylikning muqaddas kitobi qaysi?", "Avesto", "Tavrot", "Vedalar", "Rigveda"],
+    ["Qadimgi Bobil shohi, eng mashhur qonunlar to'plami muallifi kim?", "Xammurapi", "Navuxodonosor", "Sargon", "Ashshurbanipal"],
+    ["Ikkinchi Pun urushida Rimga qarshi yurishga kim boshchilik qilgan?", "Gannibal", "Pirr", "Spartak", "Mitridat"],
+    ["Qo'qon xonligining so'nggi yillarida ruslarga qarshi qo'zg'olon ko'targan Po'latxonning asl ismi nima?", "Mulla Is'hoq", "Mulla Olimqul", "Abdurahmon Oftobachi", "Yoqubbek"],
+    ["Buxoro amirligining so'nggi amiri kim?", "Said Olimxon", "Abdulahadxon", "Muzaffarxon", "Nasrullo"],
+    ["Turkistonda jadidchilik harakatining asoschilaridan biri, \"Padarkush\" dramasi muallifi kim?", "Mahmudxo'ja Behbudiy", "Munavvarqori Abdurashidxonov", "Abdurauf Fitrat", "Fayzulla Xo'jayev"],
+    ["Fransiyada \"Quyosh qirol\" deb kim atalgan?", "Lyudovik XIV", "Lyudovik XVI", "Genrix IV", "Napoleon III"],
+    ["Germaniyani 1871-yilda birlashtirgan \"temir kansler\" kim?", "Otto fon Bismark", "Vilgelm II", "Konrad Adenauer", "Paul fon Gindenburg"],
+    ["Qo'qon xonligiga asos solgan sulola qaysi?", "Minglar", "Mang'itlar", "Qo'ng'irotlar", "Ashtarxoniylar"],
+    ["XIX asrda Xiva xonligini qaysi sulola boshqargan?", "Qo'ng'irotlar", "Mang'itlar", "Minglar", "Shayboniylar"]
+  ]
+}

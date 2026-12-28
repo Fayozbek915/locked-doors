@@ -1,0 +1,40 @@
+{
+  "oson": [
+    ["Kuchning o'lchov birligi nima?", "Nyuton", "Joul", "Vatt", "Paskal"],
+    ["Haroratni o'lchaydigan asbob qaysi?", "Termometr", "Barometr", "Dinamometr", "Voltmetr"],
+    ["Kuchni o'lchaydigan asbob qaysi?", "Dinamometr", "Termometr", "Ampermetr", "Tarozi toshi"],
+    ["Suv dengiz sathidagi bosimda necha gradusda qaynaydi?", "100 °C", "90 °C", "50 °C", "120 °C"],
+    ["Suv necha gradusda muzlaydi?", "0 °C", "−10 °C", "10 °C", "4 °C"],
+    ["Yorug'lik vakuumda taxminan qanday tezlikda tarqaladi?", "300 000 km/s", "340 m/s", "30 000 km/s", "3 000 km/s"],
+    ["Suvning bug'ga aylanishi qanday ataladi?", "Bug'lanish", "Kondensatsiya", "Erish", "Qotish"],
+    ["Moddaning qaysi holatida shakli ham, hajmi ham saqlanadi?", "Qattiq", "Suyuq", "Gaz", "Plazma"],
+    ["Vaqtning asosiy o'lchov birligi (SI) qaysi?", "Sekund", "Minut", "Soat", "Kun"],
+    ["Quyidagilardan qaysi biri elektr tokini yaxshi o'tkazadi?", "Mis", "Yog'och", "Rezina", "Shisha"]
+  ],
+  "ortacha": [
+    ["Bosimning o'lchov birligi nima?", "Paskal", "Nyuton", "Joul", "Vatt"],
+    ["Elektr qarshiligining o'lchov birligi nima?", "Om", "Volt", "Amper", "Kulon"],
+    ["Butun olam tortishish qonunini kim kashf etgan?", "Isaak Nyuton", "Albert Eynshteyn", "Arximed", "Galileo Galiley"],
+    ["Suyuqlikka botirilgan jismga ta'sir qiluvchi itaruvchi kuch haqidagi qonun kimniki?", "Arximed", "Paskal", "Nyuton", "Om"],
+    ["Zanjirda tok kuchini o'lchash uchun ampermetr qanday ulanadi?", "Ketma-ket", "Parallel", "Aralash", "Farqi yo'q"],
+    ["Tovush qaysi muhitda tarqalmaydi?", "Vakuumda", "Suvda", "Havoda", "Metallda"],
+    ["Jismning tezligini saqlab qolish xossasi qanday ataladi?", "Inersiya", "Diffuziya", "Deformatsiya", "Konveksiya"],
+    ["Issiqlikning modda oqimi orqali tarqalishi qanday ataladi?", "Konveksiya", "Nurlanish", "Issiqlik o'tkazuvchanlik", "Diffuziya"],
+    ["Yorug'lik bir muhitdan ikkinchisiga o'tganda yo'nalishini o'zgartirishi nima deyiladi?", "Sinish", "Qaytish", "Yutilish", "Tarqalish"],
+    ["Quvvatning o'lchov birligi nima?", "Vatt", "Joul", "Nyuton", "Volt"]
+  ],
+  "qiyin": [
+    ["Fotoeffekt hodisasini tushuntirgani uchun Nobel mukofotini kim olgan?", "Albert Eynshteyn", "Maks Plank", "Nils Bor", "Genrix Gers"],
+    ["Elektronni 1897-yilda kim kashf etgan?", "Jozef Tomson", "Ernest Rezerford", "Jeyms Chedvik", "Nils Bor"],
+    ["Neytronni kim kashf etgan?", "Jeyms Chedvik", "Ernest Rezerford", "Jozef Tomson", "Mariya Kyuri"],
+    ["Elektromagnit induksiya hodisasini kim kashf etgan?", "Maykl Faradey", "Jeyms Maksvell", "Andre Amper", "Hans Ersted"],
+    ["Magnit induksiyasining o'lchov birligi nima?", "Tesla", "Veber", "Genri", "Farad"],
+    ["Elektr sig'imining o'lchov birligi nima?", "Farad", "Genri", "Tesla", "Kulon"],
+    ["Induktivlikning o'lchov birligi nima?", "Genri", "Farad", "Veber", "Simens"],
+    ["Absolyut nol harorat taxminan necha gradus Selsiyga teng?", "−273 °C", "−100 °C", "0 °C", "−373 °C"],
+    ["Gazning o'zgarmas bosimdagi jarayoni qanday ataladi?", "Izobarik", "Izotermik", "Izoxorik", "Adiabatik"],
+    ["Tashqi muhit bilan issiqlik almashmasdan boradigan jarayon qanday ataladi?", "Adiabatik", "Izotermik", "Izobarik", "Izoxorik"],
+    ["Alfa zarra qaysi element yadrosi hisoblanadi?", "Geliy", "Vodorod", "Litiy", "Uglerod"],
+    ["Noaniqlik munosabatini kvant fizikasiga kim kiritgan?", "Verner Geyzenberg", "Ervin Shryodinger", "Pol Dirak", "Volfgang Pauli"]
+  ]
+}

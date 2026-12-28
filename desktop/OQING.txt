@@ -1,0 +1,14 @@
+LOCKED DOORS
+
+1. Avval zip faylni oching: ustiga o'ng tugma, "Extract All" ("Извлечь все").
+2. LockedDoors.exe ni ikki marta bosing. O'yin o'z oynasida ochiladi.
+3. "Windows protected your PC" chiqsa: "More info", keyin "Run anyway".
+   Tarmoqqa ruxsat so'rasa: "Allow access" ni bosing.
+
+DO'STLAR BILAN
+"Serverlar" va "Server ochish" ni bosing. "Taklif havolasi" ni nusxalab
+do'stingizga yuboring. U havolani iPad, telefon yoki kompyuter brauzerida ochadi.
+Hammangiz bitta Wi-Fi da bo'lishingiz kerak.
+
+"O'yinni yopish" ni bossangiz, o'yin hamma uchun to'xtaydi.
+Ochilmasa, chiqqan xato matnini rasmga olib yuboring.

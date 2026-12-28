@@ -1,0 +1,42 @@
+{
+  "oson": [
+    ["Dunyodagi eng katta okean qaysi?", "Tinch okeani", "Atlantika okeani", "Hind okeani", "Shimoliy Muz okeani"],
+    ["Dunyodagi eng baland cho'qqi qaysi?", "Everest (Jomolungma)", "Chogori (K2)", "Elbrus", "Kilimanjaro"],
+    ["Yer Quyosh atrofini taxminan necha kunda aylanib chiqadi?", "365", "30", "100", "24"],
+    ["Eng katta materik qaysi?", "Yevrosiyo", "Afrika", "Shimoliy Amerika", "Antarktida"],
+    ["Eng sovuq materik qaysi?", "Antarktida", "Yevrosiyo", "Shimoliy Amerika", "Avstraliya"],
+    ["Oddiy xaritada yuqori tomon qaysi yo'nalishni bildiradi?", "Shimol", "Janub", "Sharq", "G'arb"],
+    ["O'zbekistonning eng katta cho'li qaysi?", "Qizilqum", "Qoraqum", "Gobi", "Sahroi Kabir"],
+    ["Yer yuzasining taxminan qancha qismi suv bilan qoplangan?", "71%", "50%", "30%", "90%"],
+    ["Quyosh qaysi tomondan chiqadi?", "Sharqdan", "G'arbdan", "Shimoldan", "Janubdan"],
+    ["O'zbekiston nechta davlat bilan chegaradosh?", "5", "3", "4", "6"],
+    ["Yerning tabiiy yo'ldoshi qaysi?", "Oy", "Mars", "Venera", "Quyosh"]
+  ],
+  "ortacha": [
+    ["O'zbekistonda nechta viloyat bor?", "12", "10", "13", "14"],
+    ["Dunyodagi eng katta issiq cho'l qaysi?", "Sahroi Kabir", "Gobi", "Qoraqum", "Kalaxari"],
+    ["Dunyodagi eng chuqur ko'l qaysi?", "Baykal", "Tanganika", "Kaspiy", "Viktoriya"],
+    ["Dunyodagi eng katta orol qaysi?", "Grenlandiya", "Yangi Gvineya", "Madagaskar", "Kalimantan"],
+    ["Yevropa bilan Afrikani ajratib turuvchi bo'g'oz qaysi?", "Gibraltar", "Bosfor", "Bering", "Magellan"],
+    ["Osiyo bilan Shimoliy Amerikani ajratib turuvchi bo'g'oz qaysi?", "Bering", "Gibraltar", "Malakka", "Dreyk"],
+    ["Qizil dengiz bilan O'rta dengizni bog'lovchi kanal qaysi?", "Suvaysh kanali", "Panama kanali", "Kil kanali", "Korinf kanali"],
+    ["Amudaryo qaysi tog'lardan boshlanadi?", "Pomir va Hindukush", "Ural", "Kavkaz", "Oltoy"],
+    ["Yer sharining nol gradusli paralleli qanday ataladi?", "Ekvator", "Grinvich meridiani", "Shimoliy tropik", "Qutb doirasi"],
+    ["Atmosfera bosimini o'lchaydigan asbob qaysi?", "Barometr", "Termometr", "Gigrometr", "Anemometr"],
+    ["Shamol tezligini o'lchaydigan asbob qaysi?", "Anemometr", "Barometr", "Gigrometr", "Seysmograf"],
+    ["Maydoni bo'yicha O'zbekistonning eng katta viloyati qaysi?", "Navoiy", "Buxoro", "Qashqadaryo", "Surxondaryo"]
+  ],
+  "qiyin": [
+    ["Dunyo okeanining eng chuqur joyi qaysi?", "Mariana cho'kmasi", "Puerto-Riko cho'kmasi", "Tonga cho'kmasi", "Yava cho'kmasi"],
+    ["Janubiy Amerikaning eng baland cho'qqisi qaysi?", "Akonkagua", "Chimboraso", "Denali", "Uaskaran"],
+    ["Afrikaning eng baland cho'qqisi qaysi?", "Kilimanjaro", "Keniya", "Ruvenzori", "Kamerun"],
+    ["Dunyodagi eng baland sharshara qaysi?", "Anxel", "Niagara", "Viktoriya", "Iguasu"],
+    ["Yer po'stining harakatini o'rganuvchi \"litosfera plitalari\" nazariyasiga asos bo'lgan materiklar siljishi g'oyasi kimniki?", "Alfred Vegener", "Aleksandr Gumboldt", "Jeyms Kuk", "Gerard Merkator"],
+    ["Bir xil atmosfera bosimiga ega nuqtalarni tutashtiruvchi chiziq nima?", "Izobara", "Izoterma", "Izogiyeta", "Gorizontal"],
+    ["Bir xil haroratli nuqtalarni tutashtiruvchi chiziq nima?", "Izoterma", "Izobara", "Izogiyeta", "Izobata"],
+    ["Okeanga chiqish uchun kamida ikki davlat hududidan o'tish kerak bo'lgan davlat qaysi?", "O'zbekiston", "Qozog'iston", "Mo'g'uliston", "Shveytsariya"],
+    ["Atmosferaning ob-havo hodisalari ro'y beradigan qatlami qaysi?", "Troposfera", "Stratosfera", "Mezosfera", "Termosfera"],
+    ["Ozon qatlami asosan atmosferaning qaysi qismida joylashgan?", "Stratosferada", "Troposferada", "Mezosferada", "Ekzosferada"],
+    ["Dunyo bo'ylab birinchi suzib o'tish sayohatini kim boshlagan?", "Fernan Magellan", "Xristofor Kolumb", "Vasko da Gama", "Jeyms Kuk"]
+  ]
+}

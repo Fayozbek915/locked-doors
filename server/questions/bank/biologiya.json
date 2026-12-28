@@ -1,0 +1,46 @@
+{
+  "oson": [
+    ["O'simliklar kislorodni qaysi jarayonda ajratadi?", "Fotosintez", "Nafas olish", "Bug'lanish", "Chirish"],
+    ["Odam skeletining tayanch o'qi nima?", "Umurtqa pog'onasi", "Son suyagi", "Bosh suyagi", "Qovurg'a"],
+    ["Qonni butun tanaga haydaydigan a'zo qaysi?", "Yurak", "Jigar", "Buyrak", "O'pka"],
+    ["O'simlikning suvni tuproqdan shimib oladigan a'zosi qaysi?", "Ildiz", "Barg", "Gul", "Meva"],
+    ["Odam nechta sezgi a'zosiga ega?", "5", "3", "4", "7"],
+    ["Barglarga yashil rang beruvchi modda nima?", "Xlorofill", "Gemoglobin", "Melanin", "Kraxmal"],
+    ["Eng katta quruqlik hayvoni qaysi?", "Afrika fili", "Jirafa", "Karkidon", "Begemot"],
+    ["O'rgimchakning nechta oyog'i bor?", "8", "6", "10", "4"],
+    ["Tirik organizmning eng kichik tuzilish birligi nima?", "Hujayra", "Atom", "To'qima", "A'zo"],
+    ["Odam nafas olganda qaysi gazni o'zlashtiradi?", "Kislorod", "Azot", "Karbonat angidrid", "Vodorod"],
+    ["Qaysi hayvon qishda uyquga ketadi?", "Tipratikan", "Bo'ri", "Tulki", "Quyon"],
+    ["Asal beradigan hasharot qaysi?", "Asalari", "Kapalak", "Chumoli", "Ninachi"]
+  ],
+  "ortacha": [
+    ["Hujayraning energiya stansiyasi deb qaysi organoid ataladi?", "Mitoxondriya", "Ribosoma", "Lizosoma", "Vakuola"],
+    ["Oqsil sintezi qaysi organoidda boradi?", "Ribosoma", "Mitoxondriya", "Golji majmuasi", "Lizosoma"],
+    ["Odam somatik hujayrasida nechta xromosoma bor?", "46", "23", "44", "48"],
+    ["Kislorodni tashuvchi qon hujayralari qaysi?", "Eritrotsitlar", "Leykotsitlar", "Trombotsitlar", "Limfotsitlar"],
+    ["Qon ivishida ishtirok etuvchi qon elementlari qaysi?", "Trombotsitlar", "Eritrotsitlar", "Leykotsitlar", "Neyronlar"],
+    ["Insulin gormonini qaysi bez ishlab chiqaradi?", "Oshqozon osti bezi", "Qalqonsimon bez", "Gipofiz", "Buyrak usti bezi"],
+    ["C vitamini yetishmasligidan qaysi kasallik kelib chiqadi?", "Singa (lavsha)", "Raxit", "Beri-beri", "Shabko'rlik"],
+    ["D vitamini yetishmasligidan bolalarda qaysi kasallik rivojlanadi?", "Raxit", "Singa (lavsha)", "Beri-beri", "Bo'qoq"],
+    ["Odam yuragi nechta kameradan iborat?", "4", "2", "3", "5"],
+    ["Nerv to'qimasining asosiy hujayrasi qanday ataladi?", "Neyron", "Nefron", "Eritrotsit", "Osteotsit"],
+    ["Buyrakning tuzilish va vazifa birligi nima?", "Nefron", "Neyron", "Alveola", "Atsinus"],
+    ["O'pkada gaz almashinuvi qayerda boradi?", "Alveolalarda", "Traxeyada", "Bronxlarda", "Hiqildoqda"],
+    ["Zamburug'larni o'rganuvchi fan qanday ataladi?", "Mikologiya", "Algologiya", "Entomologiya", "Ornitologiya"],
+    ["Hasharotlarni o'rganuvchi fan qaysi?", "Entomologiya", "Ixtiologiya", "Mikologiya", "Gerpetologiya"]
+  ],
+  "qiyin": [
+    ["Turlarning kelib chiqishi haqidagi evolyutsiya nazariyasini kim yaratgan?", "Charlz Darvin", "Gregor Mendel", "Karl Linney", "Lui Paster"],
+    ["Irsiyat qonunlarini no'xat o'simligida kim kashf etgan?", "Gregor Mendel", "Tomas Morgan", "Charlz Darvin", "Robert Guk"],
+    ["DNK ning qo'sh spiral modelini 1953-yilda kimlar taklif qilgan?", "Uotson va Krik", "Shleyden va Shvann", "Mendel va Morgan", "Guk va Levenguk"],
+    ["Fotosintezning yorug'lik bosqichi xloroplastning qayerida boradi?", "Tilakoid membranasida", "Stromada", "Tashqi membranada", "Kristalarda"],
+    ["Meyozda krossingover qaysi bosqichda sodir bo'ladi?", "I profazada", "I metafazada", "II profazada", "II anafazada"],
+    ["Bitta glyukoza molekulasi glikolizida sof holda nechta ATF hosil bo'ladi?", "2", "4", "36", "38"],
+    ["Birinchi antibiotik penitsillinni kim kashf etgan?", "Aleksandr Fleming", "Lui Paster", "Robert Kox", "Ilya Mechnikov"],
+    ["Odamda gemofiliya geni qaysi xromosomada joylashgan?", "X xromosomada", "Y xromosomada", "21-xromosomada", "1-xromosomada"],
+    ["Daun sindromi qaysi xromosomaning ortiqcha bo'lishi bilan bog'liq?", "21-xromosoma", "18-xromosoma", "13-xromosoma", "X xromosoma"],
+    ["Hujayra bo'linishida xromosomalar ekvator bo'ylab tiziladigan bosqich qaysi?", "Metafaza", "Profaza", "Anafaza", "Telofaza"],
+    ["Hayot faqat tirik organizmdan kelib chiqishini kolba tajribasida kim isbotlagan?", "Lui Paster", "Robert Guk", "Charlz Darvin", "Karl Linney"],
+    ["Ikki nomli (binar) nomlash tizimini fanga kim kiritgan?", "Karl Linney", "Jan Batist Lamark", "Jorj Kyuvye", "Aristotel"]
+  ]
+}

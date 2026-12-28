@@ -1,0 +1,43 @@
+{
+  "oson": [
+    ["Kompyuterning \"miyasi\" deb qaysi qurilma ataladi?", "Protsessor", "Monitor", "Klaviatura", "Printer"],
+    ["Matn kiritish uchun ishlatiladigan qurilma qaysi?", "Klaviatura", "Monitor", "Kolonka", "Printer"],
+    ["Nusxa olish uchun Windows'da qaysi tugmalar bosiladi?", "Ctrl + C", "Ctrl + V", "Ctrl + X", "Ctrl + Z"],
+    ["Oxirgi amalni bekor qilish uchun qaysi tugmalar bosiladi?", "Ctrl + Z", "Ctrl + S", "Ctrl + P", "Ctrl + A"],
+    ["Quyidagilardan qaysi biri brauzer?", "Google Chrome", "Microsoft Word", "Photoshop", "Excel"],
+    ["Quyidagilardan qaysi biri operatsion tizim?", "Linux", "Telegram", "Excel", "Google"],
+    ["Axborotning eng kichik o'lchov birligi nima?", "Bit", "Bayt", "Kilobayt", "Piksel"],
+    ["Elektron jadvallar bilan ishlaydigan dastur qaysi?", "Excel", "Word", "PowerPoint", "Paint"],
+    ["Rasm fayli kengaytmasi qaysi?", ".png", ".mp3", ".docx", ".exe"],
+    ["Ovozli fayl kengaytmasi qaysi?", ".mp3", ".jpg", ".txt", ".pdf"],
+    ["Kompyuter o'chirilganda qaysi xotiradagi ma'lumot yo'qoladi?", "Operativ xotira (RAM)", "Qattiq disk", "SSD", "Fleshka"]
+  ],
+  "ortacha": [
+    ["Veb-sahifa tuzilishini belgilaydigan til qaysi?", "HTML", "CSS", "SQL", "Python"],
+    ["Veb-sahifa ko'rinishini (rang, shrift) belgilaydigan til qaysi?", "CSS", "HTML", "SQL", "C++"],
+    ["Ma'lumotlar bazasiga so'rov yozish tili qaysi?", "SQL", "HTML", "CSS", "XML"],
+    ["Python tilida ro'yxat uzunligini qaysi funksiya qaytaradi?", "len()", "size()", "count()", "length()"],
+    ["Python tilida ekranga chiqarish funksiyasi qaysi?", "print()", "input()", "echo()", "write()"],
+    ["Python: print(type(3.5)) natijasidagi tur qaysi?", "float", "int", "str", "bool"],
+    ["Python: print('5' + '3') nima chiqaradi?", "53", "8", "Xatolik", "5 3"],
+    ["Navbat (queue) ma'lumotlar tuzilmasi qaysi tamoyilda ishlaydi?", "Birinchi kirgan birinchi chiqadi", "Oxirgi kirgan birinchi chiqadi", "Tasodifiy tartibda chiqadi", "Eng kattasi birinchi chiqadi"],
+    ["Saytning domen nomini IP-manzilga aylantiruvchi tizim qaysi?", "DNS", "HTTP", "FTP", "SMTP"],
+    ["Mantiqiy VA (AND) amali qachon \"rost\" natija beradi?", "Ikkala qiymat ham rost bo'lganda", "Kamida bittasi rost bo'lganda", "Ikkalasi ham yolg'on bo'lganda", "Qiymatlar har xil bo'lganda"],
+    ["Takrorlanuvchi algoritmda buyruqlar qayta-qayta bajarilishi nima deyiladi?", "Sikl", "Shart", "O'zgaruvchi", "Massiv"]
+  ],
+  "qiyin": [
+    ["Saralangan massivda ikkilik qidiruvning vaqt murakkabligi qanday?", "O(log n)", "O(n)", "O(n²)", "O(1)"],
+    ["Pufakchali saralashning eng yomon holatdagi murakkabligi qanday?", "O(n²)", "O(n)", "O(log n)", "O(n log n)"],
+    ["Birlashtirib saralash (merge sort) murakkabligi qanday?", "O(n log n)", "O(n²)", "O(n)", "O(log n)"],
+    ["Stek (stack) qaysi tamoyilda ishlaydi?", "LIFO", "FIFO", "Round Robin", "Tasodifiy"],
+    ["HTTPS odatda qaysi portdan foydalanadi?", "443", "80", "21", "25"],
+    ["HTTP 404 kodi nimani bildiradi?", "Sahifa topilmadi", "Server xatosi", "Ruxsat yo'q", "So'rov bajarildi"],
+    ["IPv4 manzil necha bitdan iborat?", "32", "64", "128", "16"],
+    ["IPv6 manzil necha bitdan iborat?", "128", "64", "32", "256"],
+    ["Pochta yuborish uchun ishlatiladigan protokol qaysi?", "SMTP", "FTP", "HTTP", "DNS"],
+    ["O'z-o'zini chaqiradigan funksiya qanday ataladi?", "Rekursiv funksiya", "Anonim funksiya", "Statik funksiya", "Virtual funksiya"],
+    ["Python: print([1, 2, 3][::-1]) nima chiqaradi?", "[3, 2, 1]", "[1, 2, 3]", "[3]", "Xatolik"],
+    ["Dastur kodini versiyalar bo'yicha boshqarish tizimi qaysi?", "Git", "Docker", "Nginx", "MySQL"],
+    ["Birinchi dasturchi deb kim tan olingan?", "Ada Lavleys", "Alan Tyuring", "Charlz Bebbij", "Greys Xopper"]
+  ]
+}

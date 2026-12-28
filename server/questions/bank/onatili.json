@@ -1,0 +1,39 @@
+{
+  "oson": [
+    ["O'zbek adabiy tilida nechta unli tovush bor?", "6", "5", "8", "10"],
+    ["Gapning ega va kesimi qanday bo'laklar hisoblanadi?", "Bosh bo'laklar", "Ikkinchi darajali bo'laklar", "Undalmalar", "Kirish so'zlar"],
+    ["So'roq gap oxiriga qaysi tinish belgisi qo'yiladi?", "So'roq belgisi", "Nuqta", "Undov belgisi", "Vergul"],
+    ["Shaxs, narsa va joy nomini bildiruvchi so'z turkumi qaysi?", "Ot", "Sifat", "Fe'l", "Son"],
+    ["Ish-harakatni bildiruvchi so'z turkumi qaysi?", "Fe'l", "Ot", "Olmosh", "Sifat"],
+    ["O'zbek mumtoz adabiyotining eng buyuk namoyandasi, \"g'azal mulkining sultoni\" kim?", "Alisher Navoiy", "Bobur", "Mashrab", "Ogahiy"],
+    ["Qaysi so'z to'g'ri yozilgan?", "tarbiya", "tarbya", "tarbiyya", "tarviya"],
+    ["Qaysi so'z to'g'ri yozilgan?  (o'quv joyi)", "maktab", "maktap", "maxtab", "maqtab"],
+    ["O'zbekiston Respublikasi madhiyasi matni muallifi kim?", "Abdulla Oripov", "Erkin Vohidov", "G'afur G'ulom", "Hamid Olimjon"],
+    ["\"O'tkan kunlar\" romanining bosh qahramonlari kimlar?", "Otabek va Kumush", "Anvar va Ra'no", "Farhod va Shirin", "Layli va Majnun"]
+  ],
+  "ortacha": [
+    ["Ravish qaysi so'roqqa javob beradi?", "Qanday? Qachon?", "Kim? Nima?", "Nechta?", "Qaysi?"],
+    ["Bir xil yozilib, har xil ma'no bildiruvchi so'zlar qanday ataladi?", "Omonimlar", "Sinonimlar", "Antonimlar", "Paronimlar"],
+    ["Talaffuzi o'xshash, ma'nosi har xil so'zlar qanday ataladi?", "Paronimlar", "Sinonimlar", "Antonimlar", "Iboralar"],
+    ["\"Xamsa\" necha dostondan iborat?", "5", "3", "4", "7"],
+    ["\"Mehrobdan chayon\" romanining bosh qahramonlari kimlar?", "Anvar va Ra'no", "Otabek va Kumush", "Yo'lchi va Gulnor", "Farhod va Shirin"],
+    ["\"Alpomish\" qaysi janrga mansub?", "Doston", "Ertak", "Roman", "G'azal"],
+    ["Alpomishning sevikli yori kim?", "Barchin", "Kumush", "Shirin", "Layli"],
+    ["O'xshatish san'ati mumtoz adabiyotda qanday ataladi?", "Tashbeh", "Tazod", "Tajnis", "Irsoli masal"],
+    ["Qarama-qarshi ma'noli so'zlarni qo'llash san'ati qaysi?", "Tazod", "Tashbeh", "Talmeh", "Mubolag'a"],
+    ["\"O'zbegim\" qasidasining muallifi kim?", "Erkin Vohidov", "Abdulla Oripov", "Muhammad Yusuf", "Zulfiya"]
+  ],
+  "qiyin": [
+    ["Navoiy \"Xamsa\"sining birinchi dostoni qaysi?", "Hayrat ul-abror", "Farhod va Shirin", "Layli va Majnun", "Sab'ai sayyor"],
+    ["Navoiy \"Xamsa\"sining so'nggi dostoni qaysi?", "Saddi Iskandariy", "Sab'ai sayyor", "Hayrat ul-abror", "Layli va Majnun"],
+    ["Navoiy forsiy she'rlarida qaysi taxallusni qo'llagan?", "Foniy", "Navoiy", "Muhibbiy", "Ogahiy"],
+    ["Maqol va hikmatli so'zni she'rda keltirish san'ati qaysi?", "Irsoli masal", "Tajnis", "Tazod", "Talmeh"],
+    ["Tarixiy shaxs yoki asarga ishora qilish san'ati qaysi?", "Talmeh", "Tashbeh", "Tajnis", "Tazod"],
+    ["To'rt misrali, falsafiy mazmunli mumtoz she'r janri qaysi?", "Ruboiy", "G'azal", "Qasida", "Masnaviy"],
+    ["Har bandi besh misradan iborat mumtoz she'r shakli qaysi?", "Muxammas", "Musaddas", "Masnaviy", "Ruboiy"],
+    ["G'azalning birinchi bayti qanday ataladi?", "Matla", "Maqta", "Radif", "Qofiya"],
+    ["G'azalning so'nggi, taxallus keltiriladigan bayti qanday ataladi?", "Maqta", "Matla", "Radif", "Band"],
+    ["Navoiyning tilga oid, turkiy va forsiy tillarni qiyoslagan asari qaysi?", "Muhokamat ul-lug'atayn", "Mezon ul-avzon", "Majolis un-nafois", "Mahbub ul-qulub"],
+    ["\"Devonu hikmat\" kimning qalamiga mansub?", "Ahmad Yassaviy", "Ahmad Yugnakiy", "Sulaymon Boqirg'oniy", "Yusuf Xos Hojib"]
+  ]
+}
