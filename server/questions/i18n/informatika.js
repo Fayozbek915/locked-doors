@@ -1,0 +1,18 @@
+export default [
+  ["Ikkilik {0} soni o'nlik sanoq sistemasida nechaga teng?", 'Чему равно двоичное число {0} в десятичной системе?', 'What is binary {0} in decimal?'],
+  ["O'nlik {0#} soni ikkilik sanoq sistemasida qanday yoziladi?", 'Как записать десятичное число {0} в двоичной системе?', 'What is decimal {0} in binary?'],
+  ["O'nlik {0#} soni o'n oltilik sanoq sistemasida qanday yoziladi?", 'Как записать десятичное число {0} в шестнадцатеричной системе?', 'What is decimal {0} in hexadecimal?'],
+  ['{0#} bayt necha bit?', 'Сколько бит в {0} байт?', 'How many bits are in {0} bytes?'],
+  ['{0#} kilobayt necha bayt?', 'Сколько байт в {0} Кбайт?', 'How many bytes are in {0} KB?'],
+  ['{0#} megabayt necha kilobayt?', 'Сколько Кбайт в {0} Мбайт?', 'How many KB are in {0} MB?'],
+  ['{0#} gigabayt necha megabayt?', 'Сколько Мбайт в {0} Гбайт?', 'How many MB are in {0} GB?'],
+  ['{0#} terabayt necha gigabayt?', 'Сколько Гбайт в {0} Тбайт?', 'How many GB are in {0} TB?'],
+  ['Python: {0} nima chiqaradi?', 'Python: что выведет {0}?', 'Python: what does {0} output?'],
+  ['Excel: {0} natijasi qancha?', 'Excel: {0}. Какой результат?', 'Excel: {0}. What is the result?'],
+  ['{0#} bit yordamida nechta turli qiymatni kodlash mumkin?', 'Сколько разных значений можно закодировать с помощью {0} бит?', 'How many different values can be encoded with {0} bits?'],
+  ['Ikkilik sanoq sistemasida {0} = ?', 'В двоичной системе {0} = ?', 'In binary, {0} = ?'],
+  ["{0} piksel, rang chuqurligi {1#} bit bo'lgan siqilmagan rasm hajmi necha bayt?", 'Изображение {0} пикселей, глубина цвета {1} бит, без сжатия. Сколько байт оно занимает?', 'An uncompressed image is {0} pixels with {1}-bit colour. How many bytes does it take?'],
+  ['Python dasturi nima chiqaradi?\n{0}', 'Что выведет программа на Python?\n{0}', 'What does this Python program output?\n{0}'],
+  ["{0#} ta tartiblangan elementda ikkilik qidiruv eng yomon holatda nechta taqqoslash qiladi?", 'Сколько сравнений в худшем случае сделает бинарный поиск среди {0} отсортированных элементов?', 'How many comparisons does binary search make at worst among {0} sorted elements?'],
+  ['{0} niqobli IPv4 tarmoqda nechta manzilni qurilmalarga berish mumkin?', 'Сколько адресов можно выдать устройствам в сети IPv4 с маской {0}?', 'How many addresses can be given to devices in an IPv4 network with mask {0}?'],
+];

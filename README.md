@@ -27,15 +27,21 @@ O'yin Cloudflare Workers'ning bepul tarifida ishlaydi. Bir marta ulansa bas: key
 1. [Cloudflare: Import a repository](https://dash.cloudflare.com/?to=/:account/workers-and-pages/create) sahifasini oching va GitHub'ni ulang.
 2. `locked-doors` ni tanlab, hech narsani o'zgartirmasdan **Deploy** ni bosing.
 
+O'yin manzili: https://locked-doors.fayozbek634.workers.dev
+
 Sinab ko'rish: `npx wrangler dev`.
 
 ## Yangi savol qo'shish
 
-`server/questions/bank/<fan>.json` faylini oching. Har bir savol bitta qator, **birinchi javob doim to'g'risi** (o'yinda variantlar aralashtiriladi):
+`server/questions/bank/<fan>.json` faylini oching. Har bir savol uch tilda bitta qator, **birinchi javob doim to'g'risi** (o'yinda variantlar aralashtiriladi). Uch tilda javoblar tartibi bir xil bo'lsin:
 
 ```json
-["Savol matni", "To'g'ri javob", "Noto'g'ri 1", "Noto'g'ri 2", "Noto'g'ri 3"]
+{ "uz": ["Savol matni", "To'g'ri javob", "Noto'g'ri 1", "Noto'g'ri 2", "Noto'g'ri 3"],
+  "ru": ["...", "...", "...", "...", "..."],
+  "en": ["...", "...", "...", "...", "..."] }
 ```
+
+Ona tili savollari faqat o'zbekcha, ular oddiy `["Savol", "To'g'ri", ...]` ko'rinishida yoziladi.
 
 Serverni qayta ishga tushirish shart emas: yangi savollar keyingi o'yindan boshlab chiqadi.
 
@@ -44,6 +50,16 @@ Serverni qayta ishga tushirish shart emas: yangi savollar keyingi o'yindan boshl
 Vaqt, ball va eshiklar soni `server/config.js` da. Testlar: `npm test`.
 
 Kod tuzilishi: [docs/ARXITEKTURA.md](docs/ARXITEKTURA.md).
+
+## Yangilanish chiqarish
+
+Sayt `main` ga tushgan har o'zgarishdan keyin o'zi yangilanadi. `.exe` va `.apk` uchun:
+
+1. `package.json` dagi `version` ni oshiring. APK ham o'zgargan bo'lsa, `android/AndroidManifest.xml` dagi `versionCode` va `versionName` ni oshirib, APK ni qayta yig'ing.
+2. `node yangilanish/chiqarish.mjs <maxfiy kalit.pem> --apk=build/LockedDoors.apk` (APK o'zgarmagan bo'lsa, `--apk` siz).
+3. O'zgarishlarni `main` ga yuboring.
+
+O'yinchidagi `.exe` keyingi ochilishda o'zi yangilanadi. Android ilova yangi versiyani yuklab olishni taklif qiladi. Maxfiy kalitni hech qachon GitHub'ga qo'ymang.
 
 ## .exe va .apk yig'ish
 

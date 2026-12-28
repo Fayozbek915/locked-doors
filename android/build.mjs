@@ -25,9 +25,10 @@ cpSync(at('public'), assets, { recursive: true, filter: (f) => !f.startsWith(at(
 const bankDir = at('server/questions/bank');
 const banks = Object.fromEntries(readdirSync(bankDir).map((f) => [f, readFileSync(path.join(bankDir, f), 'utf8')]));
 const shims = at('android/offline/node-shims.js');
+const [, version] = readFileSync(at('android/AndroidManifest.xml'), 'utf8').match(/versionName="([^"]+)"/);
 await build({
   entryPoints: [at('public/js/main.js')], outfile: path.join(assets, 'js/main.js'), bundle: true, format: 'esm', target: 'chrome100', minify: true,
-  define: { 'process.env.PORT': 'undefined' },
+  define: { 'process.env.PORT': 'undefined', APK_VERSION: JSON.stringify(version) },
   plugins: [{ name: 'offline', setup(b) {
     b.onResolve({ filter: /^\/vendor\/socket\.io/ }, () => ({ path: at('android/offline/socket.js') }));
     b.onResolve({ filter: /^\.\/api\.js$/ }, () => ({ path: at('android/offline/api.js') }));

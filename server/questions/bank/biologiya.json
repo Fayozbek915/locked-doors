@@ -1,46 +1,198 @@
 {
   "oson": [
-    ["O'simliklar kislorodni qaysi jarayonda ajratadi?", "Fotosintez", "Nafas olish", "Bug'lanish", "Chirish"],
-    ["Odam skeletining tayanch o'qi nima?", "Umurtqa pog'onasi", "Son suyagi", "Bosh suyagi", "Qovurg'a"],
-    ["Qonni butun tanaga haydaydigan a'zo qaysi?", "Yurak", "Jigar", "Buyrak", "O'pka"],
-    ["O'simlikning suvni tuproqdan shimib oladigan a'zosi qaysi?", "Ildiz", "Barg", "Gul", "Meva"],
-    ["Odam nechta sezgi a'zosiga ega?", "5", "3", "4", "7"],
-    ["Barglarga yashil rang beruvchi modda nima?", "Xlorofill", "Gemoglobin", "Melanin", "Kraxmal"],
-    ["Eng katta quruqlik hayvoni qaysi?", "Afrika fili", "Jirafa", "Karkidon", "Begemot"],
-    ["O'rgimchakning nechta oyog'i bor?", "8", "6", "10", "4"],
-    ["Tirik organizmning eng kichik tuzilish birligi nima?", "Hujayra", "Atom", "To'qima", "A'zo"],
-    ["Odam nafas olganda qaysi gazni o'zlashtiradi?", "Kislorod", "Azot", "Karbonat angidrid", "Vodorod"],
-    ["Qaysi hayvon qishda uyquga ketadi?", "Tipratikan", "Bo'ri", "Tulki", "Quyon"],
-    ["Asal beradigan hasharot qaysi?", "Asalari", "Kapalak", "Chumoli", "Ninachi"]
+    {
+      "uz": ["O'simliklar kislorodni qaysi jarayonda ajratadi?", "Fotosintez", "Nafas olish", "Bug'lanish", "Chirish"],
+      "ru": ["В каком процессе растения выделяют кислород?", "Фотосинтез", "Дыхание", "Испарение", "Гниение"],
+      "en": ["In which process do plants release oxygen?", "Photosynthesis", "Respiration", "Evaporation", "Decay"]
+    },
+    {
+      "uz": ["Odam skeletining tayanch o'qi nima?", "Umurtqa pog'onasi", "Son suyagi", "Bosh suyagi", "Qovurg'a"],
+      "ru": ["Что является опорной осью скелета человека?", "Позвоночник", "Бедренная кость", "Череп", "Ребро"],
+      "en": ["What is the supporting axis of the human skeleton?", "The spine", "The thigh bone", "The skull", "A rib"]
+    },
+    {
+      "uz": ["Qonni butun tanaga haydaydigan a'zo qaysi?", "Yurak", "Jigar", "Buyrak", "O'pka"],
+      "ru": ["Какой орган перекачивает кровь по всему телу?", "Сердце", "Печень", "Почка", "Лёгкое"],
+      "en": ["Which organ pumps blood around the body?", "Heart", "Liver", "Kidney", "Lung"]
+    },
+    {
+      "uz": ["O'simlikning suvni tuproqdan shimib oladigan a'zosi qaysi?", "Ildiz", "Barg", "Gul", "Meva"],
+      "ru": ["Какой орган растения всасывает воду из почвы?", "Корень", "Лист", "Цветок", "Плод"],
+      "en": ["Which part of a plant absorbs water from the soil?", "Root", "Leaf", "Flower", "Fruit"]
+    },
+    {
+      "uz": ["Odam nechta sezgi a'zosiga ega?", "5", "3", "4", "7"],
+      "ru": ["Сколько органов чувств у человека?", "5", "3", "4", "7"],
+      "en": ["How many senses do humans have?", "5", "3", "4", "7"]
+    },
+    {
+      "uz": ["Barglarga yashil rang beruvchi modda nima?", "Xlorofill", "Gemoglobin", "Melanin", "Kraxmal"],
+      "ru": ["Какое вещество придаёт листьям зелёный цвет?", "Хлорофилл", "Гемоглобин", "Меланин", "Крахмал"],
+      "en": ["Which substance makes leaves green?", "Chlorophyll", "Haemoglobin", "Melanin", "Starch"]
+    },
+    {
+      "uz": ["Eng katta quruqlik hayvoni qaysi?", "Afrika fili", "Jirafa", "Karkidon", "Begemot"],
+      "ru": ["Какое животное самое большое на суше?", "Африканский слон", "Жираф", "Носорог", "Бегемот"],
+      "en": ["What is the largest land animal?", "African elephant", "Giraffe", "Rhinoceros", "Hippopotamus"]
+    },
+    {
+      "uz": ["O'rgimchakning nechta oyog'i bor?", "8", "6", "10", "4"],
+      "ru": ["Сколько ног у паука?", "8", "6", "10", "4"],
+      "en": ["How many legs does a spider have?", "8", "6", "10", "4"]
+    },
+    {
+      "uz": ["Tirik organizmning eng kichik tuzilish birligi nima?", "Hujayra", "Atom", "To'qima", "A'zo"],
+      "ru": ["Что является наименьшей структурной единицей живого организма?", "Клетка", "Атом", "Ткань", "Орган"],
+      "en": ["What is the smallest structural unit of a living organism?", "Cell", "Atom", "Tissue", "Organ"]
+    },
+    {
+      "uz": ["Odam nafas olganda qaysi gazni o'zlashtiradi?", "Kislorod", "Azot", "Karbonat angidrid", "Vodorod"],
+      "ru": ["Какой газ усваивает человек при вдохе?", "Кислород", "Азот", "Углекислый газ", "Водород"],
+      "en": ["Which gas does the human body take in when breathing?", "Oxygen", "Nitrogen", "Carbon dioxide", "Hydrogen"]
+    },
+    {
+      "uz": ["Qaysi hayvon qishda uyquga ketadi?", "Tipratikan", "Bo'ri", "Tulki", "Quyon"],
+      "ru": ["Какое животное впадает в зимнюю спячку?", "Ёж", "Волк", "Лиса", "Заяц"],
+      "en": ["Which animal hibernates in winter?", "Hedgehog", "Wolf", "Fox", "Hare"]
+    },
+    {
+      "uz": ["Asal beradigan hasharot qaysi?", "Asalari", "Kapalak", "Chumoli", "Ninachi"],
+      "ru": ["Какое насекомое даёт мёд?", "Пчела", "Бабочка", "Муравей", "Стрекоза"],
+      "en": ["Which insect makes honey?", "Bee", "Butterfly", "Ant", "Dragonfly"]
+    }
   ],
   "ortacha": [
-    ["Hujayraning energiya stansiyasi deb qaysi organoid ataladi?", "Mitoxondriya", "Ribosoma", "Lizosoma", "Vakuola"],
-    ["Oqsil sintezi qaysi organoidda boradi?", "Ribosoma", "Mitoxondriya", "Golji majmuasi", "Lizosoma"],
-    ["Odam somatik hujayrasida nechta xromosoma bor?", "46", "23", "44", "48"],
-    ["Kislorodni tashuvchi qon hujayralari qaysi?", "Eritrotsitlar", "Leykotsitlar", "Trombotsitlar", "Limfotsitlar"],
-    ["Qon ivishida ishtirok etuvchi qon elementlari qaysi?", "Trombotsitlar", "Eritrotsitlar", "Leykotsitlar", "Neyronlar"],
-    ["Insulin gormonini qaysi bez ishlab chiqaradi?", "Oshqozon osti bezi", "Qalqonsimon bez", "Gipofiz", "Buyrak usti bezi"],
-    ["C vitamini yetishmasligidan qaysi kasallik kelib chiqadi?", "Singa (lavsha)", "Raxit", "Beri-beri", "Shabko'rlik"],
-    ["D vitamini yetishmasligidan bolalarda qaysi kasallik rivojlanadi?", "Raxit", "Singa (lavsha)", "Beri-beri", "Bo'qoq"],
-    ["Odam yuragi nechta kameradan iborat?", "4", "2", "3", "5"],
-    ["Nerv to'qimasining asosiy hujayrasi qanday ataladi?", "Neyron", "Nefron", "Eritrotsit", "Osteotsit"],
-    ["Buyrakning tuzilish va vazifa birligi nima?", "Nefron", "Neyron", "Alveola", "Atsinus"],
-    ["O'pkada gaz almashinuvi qayerda boradi?", "Alveolalarda", "Traxeyada", "Bronxlarda", "Hiqildoqda"],
-    ["Zamburug'larni o'rganuvchi fan qanday ataladi?", "Mikologiya", "Algologiya", "Entomologiya", "Ornitologiya"],
-    ["Hasharotlarni o'rganuvchi fan qaysi?", "Entomologiya", "Ixtiologiya", "Mikologiya", "Gerpetologiya"]
+    {
+      "uz": ["Hujayraning energiya stansiyasi deb qaysi organoid ataladi?", "Mitoxondriya", "Ribosoma", "Lizosoma", "Vakuola"],
+      "ru": ["Какой органоид называют энергетической станцией клетки?", "Митохондрия", "Рибосома", "Лизосома", "Вакуоль"],
+      "en": ["Which organelle is called the powerhouse of the cell?", "Mitochondrion", "Ribosome", "Lysosome", "Vacuole"]
+    },
+    {
+      "uz": ["Oqsil sintezi qaysi organoidda boradi?", "Ribosoma", "Mitoxondriya", "Golji majmuasi", "Lizosoma"],
+      "ru": ["В каком органоиде идёт синтез белка?", "Рибосома", "Митохондрия", "Комплекс Гольджи", "Лизосома"],
+      "en": ["In which organelle are proteins made?", "Ribosome", "Mitochondrion", "Golgi complex", "Lysosome"]
+    },
+    {
+      "uz": ["Odam somatik hujayrasida nechta xromosoma bor?", "46", "23", "44", "48"],
+      "ru": ["Сколько хромосом в соматической клетке человека?", "46", "23", "44", "48"],
+      "en": ["How many chromosomes are in a human somatic cell?", "46", "23", "44", "48"]
+    },
+    {
+      "uz": ["Kislorodni tashuvchi qon hujayralari qaysi?", "Eritrotsitlar", "Leykotsitlar", "Trombotsitlar", "Limfotsitlar"],
+      "ru": ["Какие клетки крови переносят кислород?", "Эритроциты", "Лейкоциты", "Тромбоциты", "Лимфоциты"],
+      "en": ["Which blood cells carry oxygen?", "Red blood cells", "White blood cells", "Platelets", "Lymphocytes"]
+    },
+    {
+      "uz": ["Qon ivishida ishtirok etuvchi qon elementlari qaysi?", "Trombotsitlar", "Eritrotsitlar", "Leykotsitlar", "Neyronlar"],
+      "ru": ["Какие элементы крови участвуют в её свёртывании?", "Тромбоциты", "Эритроциты", "Лейкоциты", "Нейроны"],
+      "en": ["Which blood components take part in clotting?", "Platelets", "Red blood cells", "White blood cells", "Neurons"]
+    },
+    {
+      "uz": ["Insulin gormonini qaysi bez ishlab chiqaradi?", "Oshqozon osti bezi", "Qalqonsimon bez", "Gipofiz", "Buyrak usti bezi"],
+      "ru": ["Какая железа вырабатывает инсулин?", "Поджелудочная железа", "Щитовидная железа", "Гипофиз", "Надпочечник"],
+      "en": ["Which gland produces insulin?", "Pancreas", "Thyroid", "Pituitary", "Adrenal gland"]
+    },
+    {
+      "uz": ["C vitamini yetishmasligidan qaysi kasallik kelib chiqadi?", "Singa (lavsha)", "Raxit", "Beri-beri", "Shabko'rlik"],
+      "ru": ["Какая болезнь возникает при нехватке витамина C?", "Цинга", "Рахит", "Бери-бери", "Куриная слепота"],
+      "en": ["Which disease is caused by a lack of vitamin C?", "Scurvy", "Rickets", "Beriberi", "Night blindness"]
+    },
+    {
+      "uz": ["D vitamini yetishmasligidan bolalarda qaysi kasallik rivojlanadi?", "Raxit", "Singa (lavsha)", "Beri-beri", "Bo'qoq"],
+      "ru": ["Какая болезнь развивается у детей при нехватке витамина D?", "Рахит", "Цинга", "Бери-бери", "Зоб"],
+      "en": ["Which disease do children develop from a lack of vitamin D?", "Rickets", "Scurvy", "Beriberi", "Goitre"]
+    },
+    {
+      "uz": ["Odam yuragi nechta kameradan iborat?", "4", "2", "3", "5"],
+      "ru": ["Из скольких камер состоит сердце человека?", "4", "2", "3", "5"],
+      "en": ["How many chambers does the human heart have?", "4", "2", "3", "5"]
+    },
+    {
+      "uz": ["Nerv to'qimasining asosiy hujayrasi qanday ataladi?", "Neyron", "Nefron", "Eritrotsit", "Osteotsit"],
+      "ru": ["Как называется основная клетка нервной ткани?", "Нейрон", "Нефрон", "Эритроцит", "Остеоцит"],
+      "en": ["What is the main cell of nervous tissue called?", "Neuron", "Nephron", "Erythrocyte", "Osteocyte"]
+    },
+    {
+      "uz": ["Buyrakning tuzilish va vazifa birligi nima?", "Nefron", "Neyron", "Alveola", "Atsinus"],
+      "ru": ["Что является структурной и функциональной единицей почки?", "Нефрон", "Нейрон", "Альвеола", "Ацинус"],
+      "en": ["What is the structural and functional unit of the kidney?", "Nephron", "Neuron", "Alveolus", "Acinus"]
+    },
+    {
+      "uz": ["O'pkada gaz almashinuvi qayerda boradi?", "Alveolalarda", "Traxeyada", "Bronxlarda", "Hiqildoqda"],
+      "ru": ["Где в лёгких происходит газообмен?", "В альвеолах", "В трахее", "В бронхах", "В гортани"],
+      "en": ["Where in the lungs does gas exchange take place?", "In the alveoli", "In the trachea", "In the bronchi", "In the larynx"]
+    },
+    {
+      "uz": ["Zamburug'larni o'rganuvchi fan qanday ataladi?", "Mikologiya", "Algologiya", "Entomologiya", "Ornitologiya"],
+      "ru": ["Как называется наука о грибах?", "Микология", "Альгология", "Энтомология", "Орнитология"],
+      "en": ["What is the study of fungi called?", "Mycology", "Phycology", "Entomology", "Ornithology"]
+    },
+    {
+      "uz": ["Hasharotlarni o'rganuvchi fan qaysi?", "Entomologiya", "Ixtiologiya", "Mikologiya", "Gerpetologiya"],
+      "ru": ["Какая наука изучает насекомых?", "Энтомология", "Ихтиология", "Микология", "Герпетология"],
+      "en": ["Which science studies insects?", "Entomology", "Ichthyology", "Mycology", "Herpetology"]
+    }
   ],
   "qiyin": [
-    ["Turlarning kelib chiqishi haqidagi evolyutsiya nazariyasini kim yaratgan?", "Charlz Darvin", "Gregor Mendel", "Karl Linney", "Lui Paster"],
-    ["Irsiyat qonunlarini no'xat o'simligida kim kashf etgan?", "Gregor Mendel", "Tomas Morgan", "Charlz Darvin", "Robert Guk"],
-    ["DNK ning qo'sh spiral modelini 1953-yilda kimlar taklif qilgan?", "Uotson va Krik", "Shleyden va Shvann", "Mendel va Morgan", "Guk va Levenguk"],
-    ["Fotosintezning yorug'lik bosqichi xloroplastning qayerida boradi?", "Tilakoid membranasida", "Stromada", "Tashqi membranada", "Kristalarda"],
-    ["Meyozda krossingover qaysi bosqichda sodir bo'ladi?", "I profazada", "I metafazada", "II profazada", "II anafazada"],
-    ["Bitta glyukoza molekulasi glikolizida sof holda nechta ATF hosil bo'ladi?", "2", "4", "36", "38"],
-    ["Birinchi antibiotik penitsillinni kim kashf etgan?", "Aleksandr Fleming", "Lui Paster", "Robert Kox", "Ilya Mechnikov"],
-    ["Odamda gemofiliya geni qaysi xromosomada joylashgan?", "X xromosomada", "Y xromosomada", "21-xromosomada", "1-xromosomada"],
-    ["Daun sindromi qaysi xromosomaning ortiqcha bo'lishi bilan bog'liq?", "21-xromosoma", "18-xromosoma", "13-xromosoma", "X xromosoma"],
-    ["Hujayra bo'linishida xromosomalar ekvator bo'ylab tiziladigan bosqich qaysi?", "Metafaza", "Profaza", "Anafaza", "Telofaza"],
-    ["Hayot faqat tirik organizmdan kelib chiqishini kolba tajribasida kim isbotlagan?", "Lui Paster", "Robert Guk", "Charlz Darvin", "Karl Linney"],
-    ["Ikki nomli (binar) nomlash tizimini fanga kim kiritgan?", "Karl Linney", "Jan Batist Lamark", "Jorj Kyuvye", "Aristotel"]
+    {
+      "uz": ["Turlarning kelib chiqishi haqidagi evolyutsiya nazariyasini kim yaratgan?", "Charlz Darvin", "Gregor Mendel", "Karl Linney", "Lui Paster"],
+      "ru": ["Кто создал эволюционную теорию происхождения видов?", "Чарльз Дарвин", "Грегор Мендель", "Карл Линней", "Луи Пастер"],
+      "en": ["Who created the evolutionary theory of the origin of species?", "Charles Darwin", "Gregor Mendel", "Carl Linnaeus", "Louis Pasteur"]
+    },
+    {
+      "uz": ["Irsiyat qonunlarini no'xat o'simligida kim kashf etgan?", "Gregor Mendel", "Tomas Morgan", "Charlz Darvin", "Robert Guk"],
+      "ru": ["Кто открыл законы наследственности на горохе?", "Грегор Мендель", "Томас Морган", "Чарльз Дарвин", "Роберт Гук"],
+      "en": ["Who discovered the laws of heredity using pea plants?", "Gregor Mendel", "Thomas Morgan", "Charles Darwin", "Robert Hooke"]
+    },
+    {
+      "uz": ["DNK ning qo'sh spiral modelini 1953-yilda kimlar taklif qilgan?", "Uotson va Krik", "Shleyden va Shvann", "Mendel va Morgan", "Guk va Levenguk"],
+      "ru": ["Кто предложил модель двойной спирали ДНК в 1953 году?", "Уотсон и Крик", "Шлейден и Шванн", "Мендель и Морган", "Гук и Левенгук"],
+      "en": ["Who proposed the double-helix model of DNA in 1953?", "Watson and Crick", "Schleiden and Schwann", "Mendel and Morgan", "Hooke and Leeuwenhoek"]
+    },
+    {
+      "uz": ["Fotosintezning yorug'lik bosqichi xloroplastning qayerida boradi?", "Tilakoid membranasida", "Stromada", "Tashqi membranada", "Kristalarda"],
+      "ru": ["Где в хлоропласте идёт световая фаза фотосинтеза?", "На мембране тилакоидов", "В строме", "На внешней мембране", "На кристах"],
+      "en": ["Where in the chloroplast do the light reactions of photosynthesis take place?", "On the thylakoid membrane", "In the stroma", "On the outer membrane", "On the cristae"]
+    },
+    {
+      "uz": ["Meyozda krossingover qaysi bosqichda sodir bo'ladi?", "I profazada", "I metafazada", "II profazada", "II anafazada"],
+      "ru": ["В какой фазе мейоза происходит кроссинговер?", "Профаза I", "Метафаза I", "Профаза II", "Анафаза II"],
+      "en": ["In which phase of meiosis does crossing over occur?", "Prophase I", "Metaphase I", "Prophase II", "Anaphase II"]
+    },
+    {
+      "uz": ["Bitta glyukoza molekulasi glikolizida sof holda nechta ATF hosil bo'ladi?", "2", "4", "36", "38"],
+      "ru": ["Сколько молекул АТФ чистого выхода даёт гликолиз одной молекулы глюкозы?", "2", "4", "36", "38"],
+      "en": ["What is the net number of ATP molecules from glycolysis of one glucose molecule?", "2", "4", "36", "38"]
+    },
+    {
+      "uz": ["Birinchi antibiotik penitsillinni kim kashf etgan?", "Aleksandr Fleming", "Lui Paster", "Robert Kox", "Ilya Mechnikov"],
+      "ru": ["Кто открыл первый антибиотик, пенициллин?", "Александр Флеминг", "Луи Пастер", "Роберт Кох", "Илья Мечников"],
+      "en": ["Who discovered penicillin, the first antibiotic?", "Alexander Fleming", "Louis Pasteur", "Robert Koch", "Ilya Mechnikov"]
+    },
+    {
+      "uz": ["Odamda gemofiliya geni qaysi xromosomada joylashgan?", "X xromosomada", "Y xromosomada", "21-xromosomada", "1-xromosomada"],
+      "ru": ["В какой хромосоме человека находится ген гемофилии?", "В X-хромосоме", "В Y-хромосоме", "В 21-й хромосоме", "В 1-й хромосоме"],
+      "en": ["On which human chromosome is the haemophilia gene located?", "X chromosome", "Y chromosome", "Chromosome 21", "Chromosome 1"]
+    },
+    {
+      "uz": ["Daun sindromi qaysi xromosomaning ortiqcha bo'lishi bilan bog'liq?", "21-xromosoma", "18-xromosoma", "13-xromosoma", "X xromosoma"],
+      "ru": ["С лишней копией какой хромосомы связан синдром Дауна?", "21-я хромосома", "18-я хромосома", "13-я хромосома", "X-хромосома"],
+      "en": ["An extra copy of which chromosome causes Down syndrome?", "Chromosome 21", "Chromosome 18", "Chromosome 13", "X chromosome"]
+    },
+    {
+      "uz": ["Hujayra bo'linishida xromosomalar ekvator bo'ylab tiziladigan bosqich qaysi?", "Metafaza", "Profaza", "Anafaza", "Telofaza"],
+      "ru": ["В какой фазе деления хромосомы выстраиваются по экватору клетки?", "Метафаза", "Профаза", "Анафаза", "Телофаза"],
+      "en": ["In which phase of cell division do chromosomes line up along the equator?", "Metaphase", "Prophase", "Anaphase", "Telophase"]
+    },
+    {
+      "uz": ["Hayot faqat tirik organizmdan kelib chiqishini kolba tajribasida kim isbotlagan?", "Lui Paster", "Robert Guk", "Charlz Darvin", "Karl Linney"],
+      "ru": ["Кто опытом с колбой доказал, что живое происходит только от живого?", "Луи Пастер", "Роберт Гук", "Чарльз Дарвин", "Карл Линней"],
+      "en": ["Whose flask experiment proved that life comes only from life?", "Louis Pasteur", "Robert Hooke", "Charles Darwin", "Carl Linnaeus"]
+    },
+    {
+      "uz": ["Ikki nomli (binar) nomlash tizimini fanga kim kiritgan?", "Karl Linney", "Jan Batist Lamark", "Jorj Kyuvye", "Aristotel"],
+      "ru": ["Кто ввёл в науку двойные (бинарные) названия видов?", "Карл Линней", "Жан-Батист Ламарк", "Жорж Кювье", "Аристотель"],
+      "en": ["Who introduced binomial nomenclature?", "Carl Linnaeus", "Jean-Baptiste Lamarck", "Georges Cuvier", "Aristotle"]
+    }
   ]
 }

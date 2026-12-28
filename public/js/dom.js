@@ -1,5 +1,8 @@
 /** DOM yordamchilari. Matnlar doim textContent orqali qo'yiladi, shuning uchun XSS bo'lmaydi. */
+import { t } from './i18n.js';
 import { drawAstronaut } from './render/astronaut.js';
+
+const TEXT_ATTRS = new Set(['aria-label', 'title', 'placeholder']);
 
 export function h(tag, props = {}, ...children) {
   const [name, ...classes] = tag.split('.');
@@ -9,9 +12,9 @@ export function h(tag, props = {}, ...children) {
     if (v === undefined || v === null || v === false) continue;
     if (k.startsWith('on')) el.addEventListener(k.slice(2), v);
     else if (k === 'style') Object.entries(v).forEach(([p, x]) => el.style.setProperty(p, x));
-    else el.setAttribute(k, v === true ? '' : v);
+    else el.setAttribute(k, v === true ? '' : TEXT_ATTRS.has(k) ? t(v) : v);
   }
-  el.append(...children.flat().filter((c) => c !== null && c !== undefined && c !== false));
+  el.append(...children.flat().filter((c) => c !== null && c !== undefined && c !== false).map((c) => (typeof c === 'string' ? t(c) : c)));
   return el;
 }
 
@@ -64,12 +67,12 @@ export function toast(text, kind = '') {
 }
 
 /** Sahifa ichidagi tasdiqlash oynasi. */
-export function confirmBox(title, text, yes, onYes) {
+export function confirmBox(title, text, yes, onYes, no = 'Davom etish', danger = true) {
   const d = h('dialog.card.confirm', {},
     h('h2', {}, title), h('p', {}, text),
     h('div.row', {},
-      h('button.btn', { onclick: () => d.close() }, 'Davom etish'),
-      h('button.btn.danger', { onclick: () => { d.close(); onYes(); } }, yes)));
+      h('button.btn', { onclick: () => d.close() }, no),
+      h(danger ? 'button.btn.danger' : 'button.btn.primary', { onclick: () => { d.close(); onYes(); } }, yes)));
   d.addEventListener('close', () => d.remove());
   document.body.append(d);
   d.showModal();

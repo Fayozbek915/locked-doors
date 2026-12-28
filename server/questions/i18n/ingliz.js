@@ -1,0 +1,13 @@
+// Ruscha variantda so'zlar rus tiliga, inglizcha variantda esa o'zbekcha tarjimasi so'raladi.
+const WORDS = `olma|яблоко;kitob|книга;uy|дом;suv|вода;non|хлеб;maktab|школа;o'qituvchi|учитель;do'st|друг;deraza|окно;eshik|дверь;quyosh|солнце;oy|луна;yulduz|звезда;daraxt|дерево;gul|цветок;it|собака;mushuk|кошка;ot|лошадь;qush|птица;baliq|рыба;qo'l|рука;ko'z|глаз;bosh|голова;yurak|сердце;ona|мать;ota|отец;aka-uka|брат;opa-singil|сестра;bola|ребёнок;shahar|город;daryo|река;tog'|гора;dengiz|море;yo'l|дорога;stol|стол;stul|стул;ruchka|ручка;kalit|ключ;sut|молоко;go'sht|мясо;tuz|соль;shakar|сахар;qor|снег;yomg'ir|дождь;shamol|ветер;olov|огонь;qish|зима;yoz|лето;bahor|весна;kuz|осень;katta|большой;kichik|маленький;yangi|новый;sovuq|холодный;issiq|горячий;tez|быстрый;toza|чистый;qora|чёрный;oq|белый;yashil|зелёный
+bilim|знание;muvaffaqiyat|успех;atrof-muhit|окружающая среда;sog'liq|здоровье;qaror|решение;maslahat|совет;tajriba|опыт;fan|наука;ob-havo|погода;sayohat|путешествие;orzu|мечта;til|язык;hukumat|правительство;ko'prik|мост;bozor|рынок;qo'shni|сосед;xavfli|опасный;jasur|храбрый;halol|честный;dangasa|ленивый;sokin|тихий;qimmat|дорогой;arzon|дешёвый;foydali|полезный;bo'sh|пустой;unutmoq|забывать;tanlamoq|выбирать;qarz olmoq|брать взаймы;yaxshilamoq|улучшать;tushuntirmoq|объяснять;himoya qilmoq|защищать;yetib kelmoq|прибывать;ishonmoq|верить;yutmoq|выигрывать;yashirmoq|прятать
+ishonchli|надёжный;qadimgi|древний;mo'l-ko'l|обильный;istamaydigan|неохотный;muqarrar|неизбежный;saxiy|щедрый;qaysar|упрямый;qiziquvchan|любопытный;ko'ndirmoq|убеждать;uddalamoq|достигать;e'tiborsiz qoldirmoq|пренебрегать;keyinga surmoq|откладывать;qurg'oqchilik|засуха;boylik|богатство;qashshoqlik|бедность;adolat|справедливость;tenglik|равенство;tahdid|угроза;oqibat|последствие;to'siq|препятствие;maqsad|цель;dalil|доказательство;vaqtinchalik|временный;doimiy|постоянный;dushmanona|враждебный`;
+export default [
+  ...WORDS.split(/[;\n]/).map((s) => { const [uz, ru] = s.split('|'); return [uz, ru, uz]; }),
+  ['"{0}" so\'zining o\'zbekcha tarjimasi qaysi?', 'Как переводится слово «{0}»?', 'What is "{0}" in Uzbek?'],
+  ['"{0}" ning o\'zbekcha tarjimasi qaysi?', 'Как переводится «{0}»?', 'What is "{0}" in Uzbek?'],
+  ['"{0}" ingliz tilida qanday bo\'ladi?', 'Как будет по-английски «{0}»?', 'What is the English for the Uzbek word "{0}"?'],
+  ["Bo'sh joyni to'ldiring: {0}", 'Заполните пропуск: {0}', 'Fill in the blank: {0}'],
+  ['"{0}" fe\'lining o\'tgan zamon (Past Simple) shakli qaysi?', 'Какова форма прошедшего времени (Past Simple) глагола «{0}»?', 'What is the Past Simple of "{0}"?'],
+  ['"{0}" fe\'lining Past Participle (V3) shakli qaysi?', 'Какова форма Past Participle (V3) глагола «{0}»?', 'What is the past participle (V3) of "{0}"?'],
+];

@@ -1,37 +1,153 @@
 {
   "oson": [
-    ["Havoning eng ko'p qismini qaysi gaz tashkil qiladi?", "Azot", "Kislorod", "Karbonat angidrid", "Vodorod"],
-    ["Eng yengil kimyoviy element qaysi?", "Vodorod", "Geliy", "Kislorod", "Litiy"],
-    ["Xona haroratida suyuq bo'lgan metall qaysi?", "Simob", "Temir", "Mis", "Oltin"],
-    ["Temirning havoda va namlikda qizg'ish tusga kirishi nima deyiladi?", "Zanglash", "Erish", "Qaynash", "Bug'lanish"],
-    ["Olmos va grafit qaysi elementdan tashkil topgan?", "Uglerod", "Kremniy", "Oltingugurt", "Fosfor"],
-    ["Yonishni qo'llab-quvvatlovchi gaz qaysi?", "Kislorod", "Azot", "Karbonat angidrid", "Geliy"],
-    ["Kimyoviy elementlar davriy jadvalini kim tuzgan?", "Dmitriy Mendeleyev", "Mixail Lomonosov", "Antuan Lavuazye", "Jon Dalton"],
-    ["Neytral muhitning pH ko'rsatkichi nechaga teng?", "7", "0", "14", "1"]
+    {
+      "uz": ["Havoning eng ko'p qismini qaysi gaz tashkil qiladi?", "Azot", "Kislorod", "Karbonat angidrid", "Vodorod"],
+      "ru": ["Какой газ составляет большую часть воздуха?", "Азот", "Кислород", "Углекислый газ", "Водород"],
+      "en": ["Which gas makes up most of the air?", "Nitrogen", "Oxygen", "Carbon dioxide", "Hydrogen"]
+    },
+    {
+      "uz": ["Eng yengil kimyoviy element qaysi?", "Vodorod", "Geliy", "Kislorod", "Litiy"],
+      "ru": ["Какой химический элемент самый лёгкий?", "Водород", "Гелий", "Кислород", "Литий"],
+      "en": ["Which chemical element is the lightest?", "Hydrogen", "Helium", "Oxygen", "Lithium"]
+    },
+    {
+      "uz": ["Xona haroratida suyuq bo'lgan metall qaysi?", "Simob", "Temir", "Mis", "Oltin"],
+      "ru": ["Какой металл жидкий при комнатной температуре?", "Ртуть", "Железо", "Медь", "Золото"],
+      "en": ["Which metal is liquid at room temperature?", "Mercury", "Iron", "Copper", "Gold"]
+    },
+    {
+      "uz": ["Temirning havoda va namlikda qizg'ish tusga kirishi nima deyiladi?", "Zanglash", "Erish", "Qaynash", "Bug'lanish"],
+      "ru": ["Как называется появление рыжего налёта на железе во влажном воздухе?", "Ржавление", "Плавление", "Кипение", "Испарение"],
+      "en": ["What is it called when iron turns reddish-brown in moist air?", "Rusting", "Melting", "Boiling", "Evaporation"]
+    },
+    {
+      "uz": ["Olmos va grafit qaysi elementdan tashkil topgan?", "Uglerod", "Kremniy", "Oltingugurt", "Fosfor"],
+      "ru": ["Из какого элемента состоят алмаз и графит?", "Углерод", "Кремний", "Сера", "Фосфор"],
+      "en": ["Which element are diamond and graphite made of?", "Carbon", "Silicon", "Sulfur", "Phosphorus"]
+    },
+    {
+      "uz": ["Yonishni qo'llab-quvvatlovchi gaz qaysi?", "Kislorod", "Azot", "Karbonat angidrid", "Geliy"],
+      "ru": ["Какой газ поддерживает горение?", "Кислород", "Азот", "Углекислый газ", "Гелий"],
+      "en": ["Which gas supports combustion?", "Oxygen", "Nitrogen", "Carbon dioxide", "Helium"]
+    },
+    {
+      "uz": ["Kimyoviy elementlar davriy jadvalini kim tuzgan?", "Dmitriy Mendeleyev", "Mixail Lomonosov", "Antuan Lavuazye", "Jon Dalton"],
+      "ru": ["Кто составил периодическую таблицу химических элементов?", "Дмитрий Менделеев", "Михаил Ломоносов", "Антуан Лавуазье", "Джон Дальтон"],
+      "en": ["Who created the periodic table of chemical elements?", "Dmitri Mendeleev", "Mikhail Lomonosov", "Antoine Lavoisier", "John Dalton"]
+    },
+    {
+      "uz": ["Neytral muhitning pH ko'rsatkichi nechaga teng?", "7", "0", "14", "1"],
+      "ru": ["Чему равен pH нейтральной среды?", "7", "0", "14", "1"],
+      "en": ["What is the pH of a neutral medium?", "7", "0", "14", "1"]
+    }
   ],
   "ortacha": [
-    ["Lakmus kislotali muhitda qanday rangga kiradi?", "Qizil", "Ko'k", "Yashil", "Sariq"],
-    ["Fenolftalein ishqoriy muhitda qanday rangga kiradi?", "To'q pushti", "Rangsiz", "Sariq", "Yashil"],
-    ["Kislota bilan asos orasidagi, tuz va suv hosil qiluvchi reaksiya qanday ataladi?", "Neytrallanish", "Parchalanish", "Birikish", "Yonish"],
-    ["Atom yadrosi qaysi zarralardan iborat?", "Proton va neytronlardan", "Proton va elektronlardan", "Faqat neytronlardan", "Elektron va neytronlardan"],
-    ["Galogenlar davriy jadvalning qaysi guruhida joylashgan?", "VII A", "I A", "VIII A", "II A"],
-    ["Ishqoriy metallar davriy jadvalning qaysi guruhida joylashgan?", "I A", "II A", "VII A", "III A"],
-    ["Osh tuzidagi (NaCl) kimyoviy bog' turi qaysi?", "Ion bog'", "Qutbsiz kovalent bog'", "Metall bog'", "Vodorod bog'"],
-    ["Oshxona sirkasi asosan qaysi kislota eritmasi?", "Sirka kislota", "Limon kislota", "Xlorid kislota", "Sulfat kislota"],
-    ["Bronza qaysi metallar qotishmasi?", "Mis va qalay", "Mis va rux", "Temir va uglerod", "Alyuminiy va mis"],
-    ["Jez (latun) qaysi metallar qotishmasi?", "Mis va rux", "Mis va qalay", "Temir va nikel", "Oltin va kumush"]
+    {
+      "uz": ["Lakmus kislotali muhitda qanday rangga kiradi?", "Qizil", "Ko'k", "Yashil", "Sariq"],
+      "ru": ["Какого цвета лакмус в кислой среде?", "Красный", "Синий", "Зелёный", "Жёлтый"],
+      "en": ["What colour does litmus turn in an acid?", "Red", "Blue", "Green", "Yellow"]
+    },
+    {
+      "uz": ["Fenolftalein ishqoriy muhitda qanday rangga kiradi?", "To'q pushti", "Rangsiz", "Sariq", "Yashil"],
+      "ru": ["Какого цвета фенолфталеин в щелочной среде?", "Малиновый", "Бесцветный", "Жёлтый", "Зелёный"],
+      "en": ["What colour does phenolphthalein turn in an alkali?", "Deep pink", "Colourless", "Yellow", "Green"]
+    },
+    {
+      "uz": ["Kislota bilan asos orasidagi, tuz va suv hosil qiluvchi reaksiya qanday ataladi?", "Neytrallanish", "Parchalanish", "Birikish", "Yonish"],
+      "ru": ["Как называется реакция кислоты с основанием, в которой образуются соль и вода?", "Нейтрализация", "Разложение", "Соединение", "Горение"],
+      "en": ["What is the reaction between an acid and a base that forms salt and water called?", "Neutralisation", "Decomposition", "Synthesis", "Combustion"]
+    },
+    {
+      "uz": ["Atom yadrosi qaysi zarralardan iborat?", "Proton va neytronlardan", "Proton va elektronlardan", "Faqat neytronlardan", "Elektron va neytronlardan"],
+      "ru": ["Из каких частиц состоит ядро атома?", "Из протонов и нейтронов", "Из протонов и электронов", "Только из нейтронов", "Из электронов и нейтронов"],
+      "en": ["Which particles make up the atomic nucleus?", "Protons and neutrons", "Protons and electrons", "Only neutrons", "Electrons and neutrons"]
+    },
+    {
+      "uz": ["Galogenlar davriy jadvalning qaysi guruhida joylashgan?", "VII A", "I A", "VIII A", "II A"],
+      "ru": ["В какой группе периодической таблицы находятся галогены?", "VII A", "I A", "VIII A", "II A"],
+      "en": ["Which group of the periodic table contains the halogens?", "VII A", "I A", "VIII A", "II A"]
+    },
+    {
+      "uz": ["Ishqoriy metallar davriy jadvalning qaysi guruhida joylashgan?", "I A", "II A", "VII A", "III A"],
+      "ru": ["В какой группе периодической таблицы находятся щелочные металлы?", "I A", "II A", "VII A", "III A"],
+      "en": ["Which group of the periodic table contains the alkali metals?", "I A", "II A", "VII A", "III A"]
+    },
+    {
+      "uz": ["Osh tuzidagi (NaCl) kimyoviy bog' turi qaysi?", "Ion bog'", "Qutbsiz kovalent bog'", "Metall bog'", "Vodorod bog'"],
+      "ru": ["Какой тип химической связи в поваренной соли (NaCl)?", "Ионная связь", "Ковалентная неполярная связь", "Металлическая связь", "Водородная связь"],
+      "en": ["What type of chemical bond is in table salt (NaCl)?", "Ionic bond", "Nonpolar covalent bond", "Metallic bond", "Hydrogen bond"]
+    },
+    {
+      "uz": ["Oshxona sirkasi asosan qaysi kislota eritmasi?", "Sirka kislota", "Limon kislota", "Xlorid kislota", "Sulfat kislota"],
+      "ru": ["Раствором какой кислоты в основном является столовый уксус?", "Уксусная кислота", "Лимонная кислота", "Соляная кислота", "Серная кислота"],
+      "en": ["Vinegar is mainly a solution of which acid?", "Acetic acid", "Citric acid", "Hydrochloric acid", "Sulfuric acid"]
+    },
+    {
+      "uz": ["Bronza qaysi metallar qotishmasi?", "Mis va qalay", "Mis va rux", "Temir va uglerod", "Alyuminiy va mis"],
+      "ru": ["Сплавом каких металлов является бронза?", "Медь и олово", "Медь и цинк", "Железо и углерод", "Алюминий и медь"],
+      "en": ["Bronze is an alloy of which metals?", "Copper and tin", "Copper and zinc", "Iron and carbon", "Aluminium and copper"]
+    },
+    {
+      "uz": ["Jez (latun) qaysi metallar qotishmasi?", "Mis va rux", "Mis va qalay", "Temir va nikel", "Oltin va kumush"],
+      "ru": ["Сплавом каких металлов является латунь?", "Медь и цинк", "Медь и олово", "Железо и никель", "Золото и серебро"],
+      "en": ["Brass is an alloy of which metals?", "Copper and zinc", "Copper and tin", "Iron and nickel", "Gold and silver"]
+    }
   ],
   "qiyin": [
-    ["Avogadro soni taxminan nechaga teng?", "6,02 · 10²³", "3,01 · 10²³", "6,02 · 10²²", "9,1 · 10³¹"],
-    ["Elektronning kimyoviy bog'da o'ziga tortish xossasi eng kuchli element qaysi?", "Ftor", "Kislorod", "Xlor", "Azot"],
-    ["Elektron yo'qotish jarayoni qanday ataladi?", "Oksidlanish", "Qaytarilish", "Neytrallanish", "Gidroliz"],
-    ["Reaksiyani tezlashtirib, o'zi sarflanmaydigan modda qanday ataladi?", "Katalizator", "Ingibitor", "Indikator", "Erituvchi"],
-    ["Tarkibi bir xil, tuzilishi har xil moddalar qanday ataladi?", "Izomerlar", "Izotoplar", "Gomologlar", "Allotroplar"],
-    ["Alkenlarning umumiy formulasi qaysi?", "CₙH₂ₙ", "CₙH₂ₙ₊₂", "CₙH₂ₙ₋₂", "CₙH₂ₙ₋₆"],
-    ["Alkinlarning umumiy formulasi qaysi?", "CₙH₂ₙ₋₂", "CₙH₂ₙ", "CₙH₂ₙ₊₂", "CₙH₂ₙ₋₆"],
-    ["Benzol formulasi qaysi?", "C₆H₆", "C₆H₁₂", "C₆H₁₄", "C₆H₅OH"],
-    ["Aldegidlarni aniqlovchi \"kumush ko'zgu\" reaksiyasida nima qaytariladi?", "Kumush ioni", "Mis ioni", "Temir ioni", "Vodorod ioni"],
-    ["Radiy va poloniy elementlarini kim kashf etgan?", "Mariya va Pyer Kyuri", "Anri Bekkerel", "Ernest Rezerford", "Gemfri Devi"],
-    ["Ekzotermik reaksiyada nima sodir bo'ladi?", "Issiqlik ajraladi", "Issiqlik yutiladi", "Harorat o'zgarmaydi", "Faqat gaz chiqadi"]
+    {
+      "uz": ["Avogadro soni taxminan nechaga teng?", "6,02 · 10²³", "3,01 · 10²³", "6,02 · 10²²", "9,1 · 10³¹"],
+      "ru": ["Чему примерно равно число Авогадро?", "6,02 · 10²³", "3,01 · 10²³", "6,02 · 10²²", "9,1 · 10³¹"],
+      "en": ["What is Avogadro's number, approximately?", "6.02 · 10²³", "3.01 · 10²³", "6.02 · 10²²", "9.1 · 10³¹"]
+    },
+    {
+      "uz": ["Elektronning kimyoviy bog'da o'ziga tortish xossasi eng kuchli element qaysi?", "Ftor", "Kislorod", "Xlor", "Azot"],
+      "ru": ["У какого элемента самая высокая электроотрицательность?", "Фтор", "Кислород", "Хлор", "Азот"],
+      "en": ["Which element has the highest electronegativity?", "Fluorine", "Oxygen", "Chlorine", "Nitrogen"]
+    },
+    {
+      "uz": ["Elektron yo'qotish jarayoni qanday ataladi?", "Oksidlanish", "Qaytarilish", "Neytrallanish", "Gidroliz"],
+      "ru": ["Как называется процесс отдачи электронов?", "Окисление", "Восстановление", "Нейтрализация", "Гидролиз"],
+      "en": ["What is the loss of electrons called?", "Oxidation", "Reduction", "Neutralisation", "Hydrolysis"]
+    },
+    {
+      "uz": ["Reaksiyani tezlashtirib, o'zi sarflanmaydigan modda qanday ataladi?", "Katalizator", "Ingibitor", "Indikator", "Erituvchi"],
+      "ru": ["Как называется вещество, которое ускоряет реакцию, но само не расходуется?", "Катализатор", "Ингибитор", "Индикатор", "Растворитель"],
+      "en": ["What is a substance that speeds up a reaction without being consumed called?", "Catalyst", "Inhibitor", "Indicator", "Solvent"]
+    },
+    {
+      "uz": ["Tarkibi bir xil, tuzilishi har xil moddalar qanday ataladi?", "Izomerlar", "Izotoplar", "Gomologlar", "Allotroplar"],
+      "ru": ["Как называются вещества с одинаковым составом, но разным строением?", "Изомеры", "Изотопы", "Гомологи", "Аллотропы"],
+      "en": ["What are substances with the same composition but different structure called?", "Isomers", "Isotopes", "Homologues", "Allotropes"]
+    },
+    {
+      "uz": ["Alkenlarning umumiy formulasi qaysi?", "CₙH₂ₙ", "CₙH₂ₙ₊₂", "CₙH₂ₙ₋₂", "CₙH₂ₙ₋₆"],
+      "ru": ["Какова общая формула алкенов?", "CₙH₂ₙ", "CₙH₂ₙ₊₂", "CₙH₂ₙ₋₂", "CₙH₂ₙ₋₆"],
+      "en": ["What is the general formula of alkenes?", "CₙH₂ₙ", "CₙH₂ₙ₊₂", "CₙH₂ₙ₋₂", "CₙH₂ₙ₋₆"]
+    },
+    {
+      "uz": ["Alkinlarning umumiy formulasi qaysi?", "CₙH₂ₙ₋₂", "CₙH₂ₙ", "CₙH₂ₙ₊₂", "CₙH₂ₙ₋₆"],
+      "ru": ["Какова общая формула алкинов?", "CₙH₂ₙ₋₂", "CₙH₂ₙ", "CₙH₂ₙ₊₂", "CₙH₂ₙ₋₆"],
+      "en": ["What is the general formula of alkynes?", "CₙH₂ₙ₋₂", "CₙH₂ₙ", "CₙH₂ₙ₊₂", "CₙH₂ₙ₋₆"]
+    },
+    {
+      "uz": ["Benzol formulasi qaysi?", "C₆H₆", "C₆H₁₂", "C₆H₁₄", "C₆H₅OH"],
+      "ru": ["Какова формула бензола?", "C₆H₆", "C₆H₁₂", "C₆H₁₄", "C₆H₅OH"],
+      "en": ["What is the formula of benzene?", "C₆H₆", "C₆H₁₂", "C₆H₁₄", "C₆H₅OH"]
+    },
+    {
+      "uz": ["Aldegidlarni aniqlovchi \"kumush ko'zgu\" reaksiyasida nima qaytariladi?", "Kumush ioni", "Mis ioni", "Temir ioni", "Vodorod ioni"],
+      "ru": ["Что восстанавливается в реакции «серебряного зеркала» на альдегиды?", "Ионы серебра", "Ионы меди", "Ионы железа", "Ионы водорода"],
+      "en": ["What is reduced in the \"silver mirror\" test for aldehydes?", "Silver ions", "Copper ions", "Iron ions", "Hydrogen ions"]
+    },
+    {
+      "uz": ["Radiy va poloniy elementlarini kim kashf etgan?", "Mariya va Pyer Kyuri", "Anri Bekkerel", "Ernest Rezerford", "Gemfri Devi"],
+      "ru": ["Кто открыл радий и полоний?", "Мария и Пьер Кюри", "Анри Беккерель", "Эрнест Резерфорд", "Гемфри Дэви"],
+      "en": ["Who discovered radium and polonium?", "Marie and Pierre Curie", "Henri Becquerel", "Ernest Rutherford", "Humphry Davy"]
+    },
+    {
+      "uz": ["Ekzotermik reaksiyada nima sodir bo'ladi?", "Issiqlik ajraladi", "Issiqlik yutiladi", "Harorat o'zgarmaydi", "Faqat gaz chiqadi"],
+      "ru": ["Что происходит при экзотермической реакции?", "Выделяется тепло", "Поглощается тепло", "Температура не меняется", "Выделяется только газ"],
+      "en": ["What happens in an exothermic reaction?", "Heat is released", "Heat is absorbed", "The temperature stays the same", "Only gas is released"]
+    }
   ]
 }

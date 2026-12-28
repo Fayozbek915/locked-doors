@@ -1,7 +1,10 @@
 package uz.lockeddoors;
 
 import android.app.Activity;
+import android.content.ActivityNotFoundException;
+import android.content.Intent;
 import android.content.res.AssetManager;
+import android.net.Uri;
 import android.os.Bundle;
 import android.view.View;
 import android.view.WindowInsets;
@@ -18,7 +21,8 @@ import java.io.IOException;
 
 /**
  * Ilova ichidagi o'yin https://app.lockeddoors.local/ manzilida ochiladi: bu sayt
- * internetda yo'q, fayllari APK ichidagi assets/ papkasidan beriladi.
+ * internetda yo'q, fayllari APK ichidagi assets/ papkasidan beriladi. Internet bo'lsa,
+ * offline/online.js undan haqiqiy serverga o'tkazadi.
  */
 public class MainActivity extends Activity {
     private static final String HOST = "app.lockeddoors.local";
@@ -81,10 +85,19 @@ public class MainActivity extends Activity {
             }
         }
 
-        /** Do'stning kompyuteri topilmasa, texnik xato sahifasi o'rniga o'yinga qaytamiz. */
+        /** Yangi APK havolasi telefon brauzerida ochiladi: yuklash va o'rnatishni o'sha bajaradi. */
+        @Override
+        public boolean shouldOverrideUrlLoading(WebView view, String url) {
+            if (!url.startsWith("https://github.com/")) return false;
+            try { startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse(url))); } catch (ActivityNotFoundException e) { /* brauzer yo'q */ }
+            return true;
+        }
+
+        /** Server topilmasa, texnik xato sahifasi o'rniga telefondagi o'yinga qaytamiz. */
         @Override
         public void onReceivedError(WebView view, WebResourceRequest req, WebResourceError error) {
-            if (req.isForMainFrame() && !HOST.equals(req.getUrl().getHost())) view.loadUrl(HOME + "?xato=server");
+            if (!req.isForMainFrame() || HOST.equals(req.getUrl().getHost())) return;
+            view.loadUrl(HOME + ("https".equals(req.getUrl().getScheme()) ? "?xato=internet" : "?xato=server"));
         }
     }
 
@@ -101,7 +114,8 @@ public class MainActivity extends Activity {
     @Override
     public void onBackPressed() {
         String url = web.getUrl();
-        if (url != null && !url.startsWith("https://" + HOST)) web.loadUrl(HOME);
+        // Wi-Fi dagi kompyuterdan (http) asosiy o'yinga qaytamiz, boshqa hollarda ilova yig'iladi.
+        if (url != null && url.startsWith("http://")) web.loadUrl(HOME);
         else moveTaskToBack(true);
     }
 

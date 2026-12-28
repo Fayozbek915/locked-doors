@@ -6,6 +6,7 @@ import { Chat } from './chat.js';
 import { h, toast } from './dom.js';
 import { initFullscreen } from './fullscreen.js';
 import { GameUI } from './game-ui.js';
+import { lang, t } from './i18n.js';
 import { Stage } from './render/stage.js';
 import * as screens from './screens.js';
 
@@ -16,6 +17,9 @@ stage.onStep = sound.step;
 let meta, me, socket, chat, room = null, game = null;
 let screen = '';
 const query = new URLSearchParams(location.search);
+// O'yin alohida oynada (.exe) ochilgan: brauzer tugmalari yo'q, menyuda "O'yinni yopish" ko'rinadi.
+if (query.has('ilova')) sessionStorage.setItem('ld-ilova', query.get('ilova'));
+const ownWindow = sessionStorage.getItem('ld-ilova') === '1';
 let invite = query.get('room')?.toUpperCase().slice(0, 5) || null;
 const choice = { subject: 'matematika', difficulty: 'oson' };
 
@@ -48,7 +52,7 @@ async function showHome() {
   try { ({ stats } = await api('me')); } catch (e) { if (e.status === 401) return location.reload(); toast(e.message, 'error'); }
   show('home', screens.homeScreen({
     me, stats, meta,
-    onQuit: meta.desktop ? async () => { await api('quit', {}).catch(() => {}); window.close(); root.replaceChildren(h('div.screen', {}, h('div.card.confirm', {}, h('h2', {}, "O'yin yopildi"), h('p', {}, 'Bu oynani yopishingiz mumkin (Alt + F4).')))); } : null,
+    onQuit: meta.desktop || ownWindow ? async () => { if (meta.desktop) await api('quit', {}).catch(() => {}); window.close(); root.replaceChildren(h('div.screen', {}, h('div.card.confirm', {}, h('h2', {}, "O'yin yopildi"), h('p', {}, 'Bu oynani yopishingiz mumkin (Alt + F4).')))); } : null,
     onColor: (hex) => stage.attract(hex),
     onLogout: async () => { await api('logout', {}).catch(() => {}); socket.disconnect(); me = null; showAuth(); },
     go: (to) => ({ solo: showSolo, friend: showFriend, leaderboard: showLeaders })[to](),
@@ -59,7 +63,7 @@ const showSolo = () => show('pick', screens.pickScreen({
   meta, choice, title: "Yakka o'yin", action: 'Boshlash', onBack: showHome, onStart: (c) => send('solo:start', c),
 }));
 const showCreate = () => show('pick', screens.pickScreen({
-  meta, choice, title: 'Yangi server', action: 'Server ochish', server: { name: `${me.username} serveri`.slice(0, 24) }, onBack: showFriend, onStart: (c) => { choice.subject = c.subject; choice.difficulty = c.difficulty; send('room:create', c); },
+  meta, choice, title: 'Yangi server', action: 'Server ochish', server: { name: t(`${me.username} serveri`).slice(0, 24) }, onBack: showFriend, onStart: (c) => { choice.subject = c.subject; choice.difficulty = c.difficulty; send('room:create', c); },
 }));
 function showFriend() {
   if (meta.offline) return show('friend', screens.serverScreen({ onBack: showHome, onOpen: openServer }));
@@ -131,7 +135,7 @@ function openGame(info) {
 
 function connect() {
   chat = null;
-  socket = io({ transports: ['websocket', 'polling'] });
+  socket = io({ transports: ['websocket', 'polling'], auth: { lang } });
 
   socket.on('connect', () => {
     if (screen === 'servers') send('servers:watch');
@@ -181,12 +185,17 @@ function connect() {
 }
 
 // ---------- Ishga tushirish ----------
+document.body.dataset.offline = t('Aloqa uzildi, qayta ulanmoqda…');
 initFullscreen();
 document.addEventListener('click', (e) => { if (e.target.closest('.btn, .icon-btn, [role=radio]')) sound.click(); });
 try {
   meta = await api('meta');
   if (meta.desktop) new EventSource('/api/window'); // .exe oyna yopilganini shu orqali biladi
-  if (query.has('xato')) { history.replaceState(null, '', location.pathname); toast('Bu manzil ochilmadi. Kompyuterda o\'yin yoqilganini va Wi-Fi bir xil ekanini tekshiring.', 'error'); }
+  if (query.has('xato')) {
+    history.replaceState(null, '', location.pathname);
+    toast(query.get('xato') === 'internet' ? "Internetdagi serverga ulanib bo'lmadi. Hozircha yakka o'ynashingiz mumkin."
+      : "Bu manzil ochilmadi. Kompyuterda o'yin yoqilganini va Wi-Fi bir xil ekanini tekshiring.", 'error');
+  }
   try { ({ user: me } = await api('me')); connect(); } catch (e) { if (e.status !== 401) throw e; showAuth(); }
 } catch (e) {
   root.replaceChildren(h('div.screen', {}, h('div.card.confirm', {}, h('h2', {}, "O'yin yuklanmadi"), h('p', {}, e.message),

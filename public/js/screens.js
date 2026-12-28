@@ -2,6 +2,11 @@
 import { api } from './api.js';
 import { avatar, h, icon, num, toast } from './dom.js';
 import { fullscreenButton } from './fullscreen.js';
+import { lang, LANGS, raw, setLang, t } from './i18n.js';
+
+const corner = () => h('div.corner', {},
+  h('div.langs', { role: 'group', 'aria-label': 'Til' }, LANGS.map(([id, name]) => h('button', { type: 'button', 'aria-pressed': String(id === lang), 'aria-label': name, title: name, lang: id, onclick: () => id !== lang && setLang(id) }, id.toUpperCase()))),
+  fullscreenButton());
 
 export const logo = (small) => h(small ? 'p.logo.small' : 'h1.logo', { 'aria-label': 'Locked Doors' },
   h('span', {}, 'LOCKED'), h('span', {}, 'D', h('i', {}, icon('lock')), 'ORS'));
@@ -38,7 +43,7 @@ export function authScreen({ meta, onDone, onColor, invite }) {
     for (const [k, t] of Object.entries(tabs)) t.setAttribute('aria-selected', k === m);
     colorField.hidden = m === 'login';
     pass.autocomplete = m === 'login' ? 'current-password' : 'new-password';
-    submit.textContent = m === 'login' ? 'Kirish' : 'Akkaunt ochish';
+    submit.textContent = t(m === 'login' ? 'Kirish' : 'Akkaunt ochish');
   }
   const form = h('form.card.auth', {
     onsubmit: async (e) => {
@@ -46,7 +51,7 @@ export function authScreen({ meta, onDone, onColor, invite }) {
       try {
         const { user } = await api(mode, { username: name.value, password: pass.value, color: color.id });
         onDone(user);
-      } catch (err) { error.textContent = err.message; submit.disabled = false; }
+      } catch (err) { error.textContent = t(err.message); submit.disabled = false; }
     },
   },
   h('div.tabs', { role: 'tablist' }, tabs.register, tabs.login),
@@ -56,7 +61,7 @@ export function authScreen({ meta, onDone, onColor, invite }) {
   colorField, error, submit);
   onColor(color.hex);
   set('register');
-  return h('div.screen.auth-screen', {}, h('div.hero', {}, logo(), h('p.tagline', {}, '20 ta eshik. 25 soniya. Ortingda maxluq.')), form);
+  return h('div.screen.auth-screen', {}, corner(), h('div.hero', {}, logo(), h('p.tagline', {}, '20 ta eshik. 25 soniya. Ortingda maxluq.')), form);
 }
 
 // ---------- Bosh menyu ----------
@@ -68,7 +73,7 @@ export function homeScreen({ me, stats, meta, go, onColor, onLogout, onQuit }) {
     try { await api('color', { color: c.id }); me.color = c.id; pic.hex = c.hex; onColor(c.hex); } catch (e) { toast(e.message, 'error'); }
   }));
   return h('div.screen.home', {},
-    h('div.corner', {}, fullscreenButton()),
+    corner(),
     h('div.hero', {}, logo()),
     h('div.home-grid', {},
       h('nav.menu', { 'aria-label': 'Asosiy menyu' },
@@ -77,7 +82,7 @@ export function homeScreen({ me, stats, meta, go, onColor, onLogout, onQuit }) {
         h('button.btn.big', { type: 'button', onclick: () => go('leaderboard') }, icon('trophy'), 'Reyting'),
         onQuit && h('button.btn.big', { type: 'button', onclick: onQuit }, "O'yinni yopish")),
       h('section.card.profile', { 'aria-label': 'Profil' },
-        h('div.profile-top', {}, pic, h('div', {}, h('h2', {}, me.username), h('p', {}, stats ? `Reytingda ${stats.place}-o'rin` : "Hali o'ynamagansiz"))),
+        h('div.profile-top', {}, pic, h('div', {}, h('h2', {}, raw(me.username)), h('p', {}, stats ? `Reytingda ${stats.place}-o'rin` : "Hali o'ynamagansiz"))),
         h('dl.stats', {}, stat('Ball', num(stats?.score ?? 0)), stat('Eshiklar', num(stats?.doors ?? 0)), stat("G'alabalar", num(stats?.wins ?? 0))),
         picker,
         h('div.row', {},
@@ -128,7 +133,7 @@ export function serversScreen({ meta, onBack, onCreate, onJoin, onCode }) {
   el.setList = (servers) => list.replaceChildren(...(servers.length ? servers.map((s) => h('li', {},
     h('button.server', { type: 'button', onclick: () => onJoin(s) },
       h('i', { class: s.closed ? 'closed' : 'free', 'aria-hidden': 'true' }, icon(s.closed ? 'lock' : 'open')),
-      h('span.server-main', {}, h('b', {}, s.name), h('small', {}, `${nameOf(meta.subjects, s.subject)}, ${nameOf(meta.difficulties, s.difficulty).toLowerCase()}${s.playing ? ". O'yin ketmoqda" : ''}`)),
+      h('span.server-main', {}, h('b', {}, raw(s.name)), h('small', {}, raw(`${t(nameOf(meta.subjects, s.subject))}, ${t(nameOf(meta.difficulties, s.difficulty)).toLowerCase()}${s.playing ? `. ${t("O'yin ketmoqda")}` : ''}`))),
       h('span.server-side', {}, h('b', {}, `${s.players} kishi`), h('small', {}, s.closed ? 'Yopiq' : 'Ochiq')))))
     : [h('li.empty', {}, "Hozir ochiq turgan server yo'q. Birinchisini siz oching!")]));
   el.setList([]);
@@ -138,7 +143,7 @@ export function serversScreen({ meta, onBack, onCreate, onJoin, onCode }) {
 /** Yopiq serverga kirish oynasi. */
 export function passwordBox({ name, wrong, onSubmit }) {
   const input = h('input', { type: 'text', 'aria-label': 'Server paroli', maxlength: 20, required: true, autocomplete: 'off', autocapitalize: 'off', spellcheck: 'false' });
-  const d = h('dialog.card.confirm', {}, h('h2', {}, name), h('p', {}, "Bu yopiq server. Kirish uchun parolni yozing."),
+  const d = h('dialog.card.confirm', {}, h('h2', {}, raw(name)), h('p', {}, "Bu yopiq server. Kirish uchun parolni yozing."),
     h('form.password-form', { onsubmit: (e) => { e.preventDefault(); d.close(); onSubmit(input.value); } }, input,
       wrong && h('p.error', { role: 'alert' }, "Parol noto'g'ri. Qayta urining."),
       h('div.row', {}, h('button.btn', { type: 'button', onclick: () => d.close() }, 'Bekor qilish'), h('button.btn.primary', { type: 'submit' }, 'Kirish'))));
@@ -174,20 +179,20 @@ export function roomScreen({ room, me, meta, chat, onLeave, onStart, onSettings 
     items.map((i) => h('option', { value: i.id, selected: i.id === room[key] }, i.name)));
   const nameOf = (list, id) => list.find((i) => i.id === id).name;
   const n = room.players.length, size = n > 4 ? 44 : 72;
-  const seat = (p) => h('div.seat', {}, avatar(meta.colors.find((c) => c.id === p.color).hex, size, { live: n <= 4 }), h('b', {}, p.username), h('small', {}, p.id === room.hostId ? 'Server egasi' : p.id === me.id ? 'Siz' : "Do'st"));
+  const seat = (p) => h('div.seat', {}, avatar(meta.colors.find((c) => c.id === p.color).hex, size, { live: n <= 4 }), h('b', {}, raw(p.username)), h('small', {}, p.id === room.hostId ? 'Server egasi' : p.id === me.id ? 'Siz' : "Do'st"));
   const free = h('div.seat.empty', {}, h('span.dots', {}, h('i'), h('i'), h('i')), h('b', {}, "Yana qo'shilish mumkin"), h('small', {}, 'Kodni yuboring'));
   const waiting = room.playing ? "O'yin ketmoqda. Tugashi bilan yangisini boshlash mumkin." : "O'yinni server egasi boshlaydi.";
 
-  return h('div.screen.room', {}, head(room.name, onLeave),
+  return h('div.screen.room', {}, head(raw(room.name), onLeave),
     h('div.room-grid', {},
       h('section.card', {},
         h('span.label', {}, room.closed ? 'Yopiq server kodi' : 'Ochiq server kodi'),
-        h('div.code-row', {}, h('output.code', {}, room.code), h('button.btn.slim', { type: 'button', onclick: () => copy(room.code, 'Kod') }, 'Nusxalash')),
-        h('div.address', {}, h('span', {}, 'Manzil: ', h('b', {}, address)), h('button.btn.slim', { type: 'button', onclick: () => copy(link, 'Havola') }, 'Taklif havolasi')),
-        room.password && h('div.address', {}, h('span', {}, 'Parol: ', h('b', {}, room.password)), h('button.btn.slim', { type: 'button', onclick: () => copy(room.password, 'Parol') }, 'Nusxalash')),
+        h('div.code-row', {}, h('output.code', {}, raw(room.code)), h('button.btn.slim', { type: 'button', onclick: () => copy(room.code, 'Kod') }, 'Nusxalash')),
+        h('div.address', {}, h('span', {}, 'Manzil: ', h('b', {}, raw(address))), h('button.btn.slim', { type: 'button', onclick: () => copy(link, 'Havola') }, 'Taklif havolasi')),
+        room.password && h('div.address', {}, h('span', {}, 'Parol: ', h('b', {}, raw(room.password))), h('button.btn.slim', { type: 'button', onclick: () => copy(room.password, 'Parol') }, 'Nusxalash')),
         h('div.seats', { class: `seats${n > 4 ? ' many' : ''}` }, room.players.map(seat), free),
         host ? h('div.room-set', {}, select('subject', meta.subjects), select('difficulty', meta.difficulties))
-          : h('p.room-info', {}, `${nameOf(meta.subjects, room.subject)}, ${nameOf(meta.difficulties, room.difficulty).toLowerCase()} daraja`),
+          : h('p.room-info', {}, raw(`${t(nameOf(meta.subjects, room.subject))}, ${t(nameOf(meta.difficulties, room.difficulty)).toLowerCase()}`)),
         h('p.small', {}, n > 2 ? "Kim xato qilsa, maxluq faqat o'shani tutadi. Qolganlar davom etadi." : "Ikki kishi o'ynasa, bittasining xatosi ikkalasini ham tuttiradi."),
         host ? h('button.btn.primary.big', { type: 'button', disabled: !full, onclick: onStart }, full ? `O'yinni boshlash (${n} o'yinchi)` : room.playing ? "O'yin ketmoqda" : "Do'stingiz kutilmoqda")
           : h('p.wait', {}, waiting)),
@@ -199,7 +204,7 @@ export function leaderboardScreen({ me, meta, onBack }) {
   const body = h('div.board', { 'aria-live': 'polite' });
   const row = (r) => h('li', { class: r.id === me.id ? 'me' : null },
     h('span.place', { 'data-place': r.place }, r.place), avatar(meta.colors.find((c) => c.id === r.color).hex, 30),
-    h('b', {}, r.username), h('span.sub', {}, `${num(r.doors)} eshik, ${r.wins} g'alaba`), h('strong', {}, num(r.score)));
+    h('b', {}, raw(r.username)), h('span.sub', {}, `${num(r.doors)} eshik, ${r.wins} g'alaba`), h('strong', {}, num(r.score)));
   const load = async (subject) => {
     body.replaceChildren(h('p.small', {}, 'Yuklanmoqda…'));
     try {

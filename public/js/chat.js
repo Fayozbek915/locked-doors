@@ -1,6 +1,7 @@
 /** Xona chati. Bitta nusxa kutish xonasida ham, o'yin ichida ham ishlatiladi. */
 import { sound } from './audio.js';
 import { h, icon, toast } from './dom.js';
+import { raw, t } from './i18n.js';
 
 export class Chat {
   constructor({ send, myId, colorOf }) {
@@ -21,7 +22,7 @@ export class Chat {
   /** Telefonda chat pastdan chiqadigan oyna bo'ladi. */
   toggle(open = !this.el.classList.contains('open')) {
     this.el.classList.toggle('open', open);
-    if (open) { document.querySelectorAll('.toast[data-kind=chat]').forEach((t) => t.remove()); this.setUnread(0); this.list.scrollTop = this.list.scrollHeight; }
+    if (open) { document.querySelectorAll('.toast[data-kind=chat]').forEach((el) => el.remove()); this.setUnread(0); this.list.scrollTop = this.list.scrollHeight; }
   }
   get visible() { return getComputedStyle(this.el).visibility !== 'hidden' && this.el.isConnected; }
   setUnread(n) { this.unread = n; this.onUnread?.(n); }
@@ -32,20 +33,20 @@ export class Chat {
     else {
       const mine = m.userId === this.myId;
       const bubble = h('div.msg', { class: `msg${mine ? ' mine' : ''}${m.help ? ' help' : ''}`, style: { '--c': this.colorOf(m.userId) } },
-        h('b', {}, mine ? 'Siz' : m.username));
+        h('b', {}, mine ? 'Siz' : raw(m.username)));
       if (m.help) {
-        bubble.append(h('p', {}, `Yordam kerak! ${m.door}-eshik savoli:`), h('p.q', {}, m.help.text), h('ul', {}, m.help.options.map((o) => h('li', {}, o))));
+        bubble.append(h('p', {}, `Yordam kerak! ${m.door}-eshik savoli:`), h('p.q', {}, raw(m.help.text)), h('ul', {}, m.help.options.map((o) => h('li', {}, raw(o)))));
         if (!mine) {
           bubble.append(h('div.quick', {}, ['A', 'B', 'C', 'D'].map((l, i) =>
-            h('button', { type: 'button', 'aria-label': `Javob ${l}`, onclick: () => this.submit(`Menimcha ${m.help.options[i]}`) }, l))));
+            h('button', { type: 'button', 'aria-label': `Javob ${l}`, onclick: () => this.submit(t(`Menimcha ${m.help.options[i]}`)) }, l))));
         }
-      } else bubble.append(h('p', {}, m.text));
+      } else bubble.append(h('p', {}, raw(m.text)));
       this.list.append(bubble);
       if (!mine) {
         sound.message();
         if (!this.visible) {
           this.setUnread(this.unread + 1);
-          toast(`${m.username}: ${m.help ? 'yordam kerak! Chatni oching.' : m.text}`, 'chat');
+          toast(raw(`${m.username}: ${m.help ? t('yordam kerak! Chatni oching.') : m.text}`), 'chat');
         }
       }
     }

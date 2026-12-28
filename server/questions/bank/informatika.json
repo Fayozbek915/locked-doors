@@ -1,43 +1,183 @@
 {
   "oson": [
-    ["Kompyuterning \"miyasi\" deb qaysi qurilma ataladi?", "Protsessor", "Monitor", "Klaviatura", "Printer"],
-    ["Matn kiritish uchun ishlatiladigan qurilma qaysi?", "Klaviatura", "Monitor", "Kolonka", "Printer"],
-    ["Nusxa olish uchun Windows'da qaysi tugmalar bosiladi?", "Ctrl + C", "Ctrl + V", "Ctrl + X", "Ctrl + Z"],
-    ["Oxirgi amalni bekor qilish uchun qaysi tugmalar bosiladi?", "Ctrl + Z", "Ctrl + S", "Ctrl + P", "Ctrl + A"],
-    ["Quyidagilardan qaysi biri brauzer?", "Google Chrome", "Microsoft Word", "Photoshop", "Excel"],
-    ["Quyidagilardan qaysi biri operatsion tizim?", "Linux", "Telegram", "Excel", "Google"],
-    ["Axborotning eng kichik o'lchov birligi nima?", "Bit", "Bayt", "Kilobayt", "Piksel"],
-    ["Elektron jadvallar bilan ishlaydigan dastur qaysi?", "Excel", "Word", "PowerPoint", "Paint"],
-    ["Rasm fayli kengaytmasi qaysi?", ".png", ".mp3", ".docx", ".exe"],
-    ["Ovozli fayl kengaytmasi qaysi?", ".mp3", ".jpg", ".txt", ".pdf"],
-    ["Kompyuter o'chirilganda qaysi xotiradagi ma'lumot yo'qoladi?", "Operativ xotira (RAM)", "Qattiq disk", "SSD", "Fleshka"]
+    {
+      "uz": ["Kompyuterning \"miyasi\" deb qaysi qurilma ataladi?", "Protsessor", "Monitor", "Klaviatura", "Printer"],
+      "ru": ["Какое устройство называют «мозгом» компьютера?", "Процессор", "Монитор", "Клавиатура", "Принтер"],
+      "en": ["Which device is called the \"brain\" of the computer?", "Processor", "Monitor", "Keyboard", "Printer"]
+    },
+    {
+      "uz": ["Matn kiritish uchun ishlatiladigan qurilma qaysi?", "Klaviatura", "Monitor", "Kolonka", "Printer"],
+      "ru": ["Какое устройство используют для ввода текста?", "Клавиатура", "Монитор", "Колонка", "Принтер"],
+      "en": ["Which device is used to type text?", "Keyboard", "Monitor", "Speaker", "Printer"]
+    },
+    {
+      "uz": ["Nusxa olish uchun Windows'da qaysi tugmalar bosiladi?", "Ctrl + C", "Ctrl + V", "Ctrl + X", "Ctrl + Z"],
+      "ru": ["Какие клавиши копируют в Windows?", "Ctrl + C", "Ctrl + V", "Ctrl + X", "Ctrl + Z"],
+      "en": ["Which keys copy in Windows?", "Ctrl + C", "Ctrl + V", "Ctrl + X", "Ctrl + Z"]
+    },
+    {
+      "uz": ["Oxirgi amalni bekor qilish uchun qaysi tugmalar bosiladi?", "Ctrl + Z", "Ctrl + S", "Ctrl + P", "Ctrl + A"],
+      "ru": ["Какие клавиши отменяют последнее действие?", "Ctrl + Z", "Ctrl + S", "Ctrl + P", "Ctrl + A"],
+      "en": ["Which keys undo the last action?", "Ctrl + Z", "Ctrl + S", "Ctrl + P", "Ctrl + A"]
+    },
+    {
+      "uz": ["Quyidagilardan qaysi biri brauzer?", "Google Chrome", "Microsoft Word", "Photoshop", "Excel"],
+      "ru": ["Что из этого браузер?", "Google Chrome", "Microsoft Word", "Photoshop", "Excel"],
+      "en": ["Which of these is a browser?", "Google Chrome", "Microsoft Word", "Photoshop", "Excel"]
+    },
+    {
+      "uz": ["Quyidagilardan qaysi biri operatsion tizim?", "Linux", "Telegram", "Excel", "Google"],
+      "ru": ["Что из этого операционная система?", "Linux", "Telegram", "Excel", "Google"],
+      "en": ["Which of these is an operating system?", "Linux", "Telegram", "Excel", "Google"]
+    },
+    {
+      "uz": ["Axborotning eng kichik o'lchov birligi nima?", "Bit", "Bayt", "Kilobayt", "Piksel"],
+      "ru": ["Какова наименьшая единица информации?", "Бит", "Байт", "Килобайт", "Пиксель"],
+      "en": ["What is the smallest unit of information?", "Bit", "Byte", "Kilobyte", "Pixel"]
+    },
+    {
+      "uz": ["Elektron jadvallar bilan ishlaydigan dastur qaysi?", "Excel", "Word", "PowerPoint", "Paint"],
+      "ru": ["Какая программа работает с электронными таблицами?", "Excel", "Word", "PowerPoint", "Paint"],
+      "en": ["Which program works with spreadsheets?", "Excel", "Word", "PowerPoint", "Paint"]
+    },
+    {
+      "uz": ["Rasm fayli kengaytmasi qaysi?", ".png", ".mp3", ".docx", ".exe"],
+      "ru": ["Какое расширение у файла изображения?", ".png", ".mp3", ".docx", ".exe"],
+      "en": ["Which is an image file extension?", ".png", ".mp3", ".docx", ".exe"]
+    },
+    {
+      "uz": ["Ovozli fayl kengaytmasi qaysi?", ".mp3", ".jpg", ".txt", ".pdf"],
+      "ru": ["Какое расширение у звукового файла?", ".mp3", ".jpg", ".txt", ".pdf"],
+      "en": ["Which is an audio file extension?", ".mp3", ".jpg", ".txt", ".pdf"]
+    },
+    {
+      "uz": ["Kompyuter o'chirilganda qaysi xotiradagi ma'lumot yo'qoladi?", "Operativ xotira (RAM)", "Qattiq disk", "SSD", "Fleshka"],
+      "ru": ["Данные в какой памяти теряются при выключении компьютера?", "Оперативная память (RAM)", "Жёсткий диск", "SSD", "Флешка"],
+      "en": ["Which memory loses its data when the computer is switched off?", "RAM", "Hard disk", "SSD", "Flash drive"]
+    }
   ],
   "ortacha": [
-    ["Veb-sahifa tuzilishini belgilaydigan til qaysi?", "HTML", "CSS", "SQL", "Python"],
-    ["Veb-sahifa ko'rinishini (rang, shrift) belgilaydigan til qaysi?", "CSS", "HTML", "SQL", "C++"],
-    ["Ma'lumotlar bazasiga so'rov yozish tili qaysi?", "SQL", "HTML", "CSS", "XML"],
-    ["Python tilida ro'yxat uzunligini qaysi funksiya qaytaradi?", "len()", "size()", "count()", "length()"],
-    ["Python tilida ekranga chiqarish funksiyasi qaysi?", "print()", "input()", "echo()", "write()"],
-    ["Python: print(type(3.5)) natijasidagi tur qaysi?", "float", "int", "str", "bool"],
-    ["Python: print('5' + '3') nima chiqaradi?", "53", "8", "Xatolik", "5 3"],
-    ["Navbat (queue) ma'lumotlar tuzilmasi qaysi tamoyilda ishlaydi?", "Birinchi kirgan birinchi chiqadi", "Oxirgi kirgan birinchi chiqadi", "Tasodifiy tartibda chiqadi", "Eng kattasi birinchi chiqadi"],
-    ["Saytning domen nomini IP-manzilga aylantiruvchi tizim qaysi?", "DNS", "HTTP", "FTP", "SMTP"],
-    ["Mantiqiy VA (AND) amali qachon \"rost\" natija beradi?", "Ikkala qiymat ham rost bo'lganda", "Kamida bittasi rost bo'lganda", "Ikkalasi ham yolg'on bo'lganda", "Qiymatlar har xil bo'lganda"],
-    ["Takrorlanuvchi algoritmda buyruqlar qayta-qayta bajarilishi nima deyiladi?", "Sikl", "Shart", "O'zgaruvchi", "Massiv"]
+    {
+      "uz": ["Veb-sahifa tuzilishini belgilaydigan til qaysi?", "HTML", "CSS", "SQL", "Python"],
+      "ru": ["Какой язык задаёт структуру веб-страницы?", "HTML", "CSS", "SQL", "Python"],
+      "en": ["Which language defines the structure of a web page?", "HTML", "CSS", "SQL", "Python"]
+    },
+    {
+      "uz": ["Veb-sahifa ko'rinishini (rang, shrift) belgilaydigan til qaysi?", "CSS", "HTML", "SQL", "C++"],
+      "ru": ["Какой язык задаёт внешний вид веб-страницы (цвет, шрифт)?", "CSS", "HTML", "SQL", "C++"],
+      "en": ["Which language defines how a web page looks (colour, font)?", "CSS", "HTML", "SQL", "C++"]
+    },
+    {
+      "uz": ["Ma'lumotlar bazasiga so'rov yozish tili qaysi?", "SQL", "HTML", "CSS", "XML"],
+      "ru": ["На каком языке пишут запросы к базе данных?", "SQL", "HTML", "CSS", "XML"],
+      "en": ["Which language is used to query databases?", "SQL", "HTML", "CSS", "XML"]
+    },
+    {
+      "uz": ["Python tilida ro'yxat uzunligini qaysi funksiya qaytaradi?", "len()", "size()", "count()", "length()"],
+      "ru": ["Какая функция Python возвращает длину списка?", "len()", "size()", "count()", "length()"],
+      "en": ["Which Python function returns the length of a list?", "len()", "size()", "count()", "length()"]
+    },
+    {
+      "uz": ["Python tilida ekranga chiqarish funksiyasi qaysi?", "print()", "input()", "echo()", "write()"],
+      "ru": ["Какая функция Python выводит текст на экран?", "print()", "input()", "echo()", "write()"],
+      "en": ["Which Python function prints to the screen?", "print()", "input()", "echo()", "write()"]
+    },
+    {
+      "uz": ["Python: print(type(3.5)) natijasidagi tur qaysi?", "float", "int", "str", "bool"],
+      "ru": ["Python: какой тип покажет print(type(3.5))?", "float", "int", "str", "bool"],
+      "en": ["Python: which type does print(type(3.5)) show?", "float", "int", "str", "bool"]
+    },
+    {
+      "uz": ["Python: print('5' + '3') nima chiqaradi?", "53", "8", "Xatolik", "5 3"],
+      "ru": ["Python: что выведет print('5' + '3')?", "53", "8", "Ошибку", "5 3"],
+      "en": ["Python: what does print('5' + '3') output?", "53", "8", "An error", "5 3"]
+    },
+    {
+      "uz": ["Navbat (queue) ma'lumotlar tuzilmasi qaysi tamoyilda ishlaydi?", "Birinchi kirgan birinchi chiqadi", "Oxirgi kirgan birinchi chiqadi", "Tasodifiy tartibda chiqadi", "Eng kattasi birinchi chiqadi"],
+      "ru": ["По какому принципу работает очередь (queue)?", "Первым пришёл, первым вышел", "Последним пришёл, первым вышел", "В случайном порядке", "Первым выходит наибольший"],
+      "en": ["What principle does a queue follow?", "First in, first out", "Last in, first out", "Random order", "Largest goes first"]
+    },
+    {
+      "uz": ["Saytning domen nomini IP-manzilga aylantiruvchi tizim qaysi?", "DNS", "HTTP", "FTP", "SMTP"],
+      "ru": ["Какая система переводит доменное имя сайта в IP-адрес?", "DNS", "HTTP", "FTP", "SMTP"],
+      "en": ["Which system turns a website's domain name into an IP address?", "DNS", "HTTP", "FTP", "SMTP"]
+    },
+    {
+      "uz": ["Mantiqiy VA (AND) amali qachon \"rost\" natija beradi?", "Ikkala qiymat ham rost bo'lganda", "Kamida bittasi rost bo'lganda", "Ikkalasi ham yolg'on bo'lganda", "Qiymatlar har xil bo'lganda"],
+      "ru": ["Когда логическое И (AND) даёт «истину»?", "Когда оба значения истинны", "Когда истинно хотя бы одно", "Когда оба ложны", "Когда значения различны"],
+      "en": ["When does logical AND return \"true\"?", "When both values are true", "When at least one is true", "When both are false", "When the values differ"]
+    },
+    {
+      "uz": ["Takrorlanuvchi algoritmda buyruqlar qayta-qayta bajarilishi nima deyiladi?", "Sikl", "Shart", "O'zgaruvchi", "Massiv"],
+      "ru": ["Как называется многократное повторение команд в алгоритме?", "Цикл", "Условие", "Переменная", "Массив"],
+      "en": ["What is the repeated execution of commands in an algorithm called?", "Loop", "Condition", "Variable", "Array"]
+    }
   ],
   "qiyin": [
-    ["Saralangan massivda ikkilik qidiruvning vaqt murakkabligi qanday?", "O(log n)", "O(n)", "O(n²)", "O(1)"],
-    ["Pufakchali saralashning eng yomon holatdagi murakkabligi qanday?", "O(n²)", "O(n)", "O(log n)", "O(n log n)"],
-    ["Birlashtirib saralash (merge sort) murakkabligi qanday?", "O(n log n)", "O(n²)", "O(n)", "O(log n)"],
-    ["Stek (stack) qaysi tamoyilda ishlaydi?", "LIFO", "FIFO", "Round Robin", "Tasodifiy"],
-    ["HTTPS odatda qaysi portdan foydalanadi?", "443", "80", "21", "25"],
-    ["HTTP 404 kodi nimani bildiradi?", "Sahifa topilmadi", "Server xatosi", "Ruxsat yo'q", "So'rov bajarildi"],
-    ["IPv4 manzil necha bitdan iborat?", "32", "64", "128", "16"],
-    ["IPv6 manzil necha bitdan iborat?", "128", "64", "32", "256"],
-    ["Pochta yuborish uchun ishlatiladigan protokol qaysi?", "SMTP", "FTP", "HTTP", "DNS"],
-    ["O'z-o'zini chaqiradigan funksiya qanday ataladi?", "Rekursiv funksiya", "Anonim funksiya", "Statik funksiya", "Virtual funksiya"],
-    ["Python: print([1, 2, 3][::-1]) nima chiqaradi?", "[3, 2, 1]", "[1, 2, 3]", "[3]", "Xatolik"],
-    ["Dastur kodini versiyalar bo'yicha boshqarish tizimi qaysi?", "Git", "Docker", "Nginx", "MySQL"],
-    ["Birinchi dasturchi deb kim tan olingan?", "Ada Lavleys", "Alan Tyuring", "Charlz Bebbij", "Greys Xopper"]
+    {
+      "uz": ["Saralangan massivda ikkilik qidiruvning vaqt murakkabligi qanday?", "O(log n)", "O(n)", "O(n²)", "O(1)"],
+      "ru": ["Какова временная сложность бинарного поиска в отсортированном массиве?", "O(log n)", "O(n)", "O(n²)", "O(1)"],
+      "en": ["What is the time complexity of binary search in a sorted array?", "O(log n)", "O(n)", "O(n²)", "O(1)"]
+    },
+    {
+      "uz": ["Pufakchali saralashning eng yomon holatdagi murakkabligi qanday?", "O(n²)", "O(n)", "O(log n)", "O(n log n)"],
+      "ru": ["Какова сложность пузырьковой сортировки в худшем случае?", "O(n²)", "O(n)", "O(log n)", "O(n log n)"],
+      "en": ["What is the worst-case complexity of bubble sort?", "O(n²)", "O(n)", "O(log n)", "O(n log n)"]
+    },
+    {
+      "uz": ["Birlashtirib saralash (merge sort) murakkabligi qanday?", "O(n log n)", "O(n²)", "O(n)", "O(log n)"],
+      "ru": ["Какова сложность сортировки слиянием (merge sort)?", "O(n log n)", "O(n²)", "O(n)", "O(log n)"],
+      "en": ["What is the complexity of merge sort?", "O(n log n)", "O(n²)", "O(n)", "O(log n)"]
+    },
+    {
+      "uz": ["Stek (stack) qaysi tamoyilda ishlaydi?", "LIFO", "FIFO", "Round Robin", "Tasodifiy"],
+      "ru": ["По какому принципу работает стек (stack)?", "LIFO", "FIFO", "Round Robin", "Случайно"],
+      "en": ["What principle does a stack follow?", "LIFO", "FIFO", "Round Robin", "Random"]
+    },
+    {
+      "uz": ["HTTPS odatda qaysi portdan foydalanadi?", "443", "80", "21", "25"],
+      "ru": ["Какой порт обычно использует HTTPS?", "443", "80", "21", "25"],
+      "en": ["Which port does HTTPS normally use?", "443", "80", "21", "25"]
+    },
+    {
+      "uz": ["HTTP 404 kodi nimani bildiradi?", "Sahifa topilmadi", "Server xatosi", "Ruxsat yo'q", "So'rov bajarildi"],
+      "ru": ["Что означает код HTTP 404?", "Страница не найдена", "Ошибка сервера", "Нет доступа", "Запрос выполнен"],
+      "en": ["What does HTTP code 404 mean?", "Page not found", "Server error", "No permission", "Request completed"]
+    },
+    {
+      "uz": ["IPv4 manzil necha bitdan iborat?", "32", "64", "128", "16"],
+      "ru": ["Из скольких бит состоит адрес IPv4?", "32", "64", "128", "16"],
+      "en": ["How many bits are in an IPv4 address?", "32", "64", "128", "16"]
+    },
+    {
+      "uz": ["IPv6 manzil necha bitdan iborat?", "128", "64", "32", "256"],
+      "ru": ["Из скольких бит состоит адрес IPv6?", "128", "64", "32", "256"],
+      "en": ["How many bits are in an IPv6 address?", "128", "64", "32", "256"]
+    },
+    {
+      "uz": ["Pochta yuborish uchun ishlatiladigan protokol qaysi?", "SMTP", "FTP", "HTTP", "DNS"],
+      "ru": ["Какой протокол используют для отправки почты?", "SMTP", "FTP", "HTTP", "DNS"],
+      "en": ["Which protocol is used to send email?", "SMTP", "FTP", "HTTP", "DNS"]
+    },
+    {
+      "uz": ["O'z-o'zini chaqiradigan funksiya qanday ataladi?", "Rekursiv funksiya", "Anonim funksiya", "Statik funksiya", "Virtual funksiya"],
+      "ru": ["Как называется функция, вызывающая саму себя?", "Рекурсивная функция", "Анонимная функция", "Статическая функция", "Виртуальная функция"],
+      "en": ["What is a function that calls itself called?", "Recursive function", "Anonymous function", "Static function", "Virtual function"]
+    },
+    {
+      "uz": ["Python: print([1, 2, 3][::-1]) nima chiqaradi?", "[3, 2, 1]", "[1, 2, 3]", "[3]", "Xatolik"],
+      "ru": ["Python: что выведет print([1, 2, 3][::-1])?", "[3, 2, 1]", "[1, 2, 3]", "[3]", "Ошибку"],
+      "en": ["Python: what does print([1, 2, 3][::-1]) output?", "[3, 2, 1]", "[1, 2, 3]", "[3]", "An error"]
+    },
+    {
+      "uz": ["Dastur kodini versiyalar bo'yicha boshqarish tizimi qaysi?", "Git", "Docker", "Nginx", "MySQL"],
+      "ru": ["Какая система управляет версиями кода?", "Git", "Docker", "Nginx", "MySQL"],
+      "en": ["Which system manages versions of source code?", "Git", "Docker", "Nginx", "MySQL"]
+    },
+    {
+      "uz": ["Birinchi dasturchi deb kim tan olingan?", "Ada Lavleys", "Alan Tyuring", "Charlz Bebbij", "Greys Xopper"],
+      "ru": ["Кого считают первым программистом?", "Ада Лавлейс", "Алан Тьюринг", "Чарльз Бэббидж", "Грейс Хоппер"],
+      "en": ["Who is considered the first programmer?", "Ada Lovelace", "Alan Turing", "Charles Babbage", "Grace Hopper"]
+    }
   ]
 }

@@ -1,44 +1,188 @@
 {
   "oson": [
-    ["Amir Temur davlatining poytaxti qaysi shahar edi?", "Samarqand", "Buxoro", "Xiva", "Toshkent"],
-    ["Boburiylar sulolasiga kim asos solgan?", "Zahiriddin Muhammad Bobur", "Akbarshoh", "Shoh Jahon", "Humoyun"],
-    ["Qadimgi Misr hukmdorlari qanday atalgan?", "Fir'avn", "Imperator", "Sulton", "Xon"],
-    ["\"Zij\" astronomik jadvali muallifi va Samarqand rasadxonasi asoschisi kim?", "Mirzo Ulug'bek", "Abu Rayhon Beruniy", "Al-Farg'oniy", "Al-Xorazmiy"],
-    ["\"Tib qonunlari\" asarini kim yozgan?", "Abu Ali ibn Sino", "Abu Rayhon Beruniy", "Al-Forobiy", "Al-Xorazmiy"],
-    ["Algebra faniga asos solgan buyuk olim kim?", "Al-Xorazmiy", "Ibn Sino", "Ulug'bek", "Al-Buxoriy"],
-    ["O'zbekistonning birinchi Prezidenti kim?", "Islom Karimov", "Shavkat Mirziyoyev", "Sharof Rashidov", "Usmon Yusupov"],
-    ["Buyuk Xitoy devori qaysi davlatda joylashgan?", "Xitoy", "Yaponiya", "Mo'g'uliston", "Koreya"],
-    ["Kolizey qaysi shaharda joylashgan?", "Rim", "Afina", "Parij", "Istanbul"],
-    ["Mo'g'ullar imperiyasiga kim asos solgan?", "Chingizxon", "Botuxon", "Xubilayxon", "Amir Temur"],
-    ["Ichan-qal'a qaysi shaharda joylashgan?", "Xiva", "Buxoro", "Samarqand", "Shahrisabz"],
-    ["Registon maydoni qaysi shaharda joylashgan?", "Samarqand", "Xiva", "Termiz", "Qo'qon"]
+    {
+      "uz": ["Amir Temur davlatining poytaxti qaysi shahar edi?", "Samarqand", "Buxoro", "Xiva", "Toshkent"],
+      "ru": ["Какой город был столицей государства Амира Темура?", "Самарканд", "Бухара", "Хива", "Ташкент"],
+      "en": ["Which city was the capital of Amir Temur's state?", "Samarkand", "Bukhara", "Khiva", "Tashkent"]
+    },
+    {
+      "uz": ["Boburiylar sulolasiga kim asos solgan?", "Zahiriddin Muhammad Bobur", "Akbarshoh", "Shoh Jahon", "Humoyun"],
+      "ru": ["Кто основал династию Бабуридов?", "Захириддин Мухаммад Бабур", "Акбар", "Шах-Джахан", "Хумаюн"],
+      "en": ["Who founded the Mughal (Baburid) dynasty?", "Zahiruddin Muhammad Babur", "Akbar", "Shah Jahan", "Humayun"]
+    },
+    {
+      "uz": ["Qadimgi Misr hukmdorlari qanday atalgan?", "Fir'avn", "Imperator", "Sulton", "Xon"],
+      "ru": ["Как называли правителей Древнего Египта?", "Фараон", "Император", "Султан", "Хан"],
+      "en": ["What were the rulers of Ancient Egypt called?", "Pharaoh", "Emperor", "Sultan", "Khan"]
+    },
+    {
+      "uz": ["\"Zij\" astronomik jadvali muallifi va Samarqand rasadxonasi asoschisi kim?", "Mirzo Ulug'bek", "Abu Rayhon Beruniy", "Al-Farg'oniy", "Al-Xorazmiy"],
+      "ru": ["Кто составил астрономические таблицы «Зидж» и основал обсерваторию в Самарканде?", "Мирзо Улугбек", "Абу Райхан Беруни", "Аль-Фергани", "Аль-Хорезми"],
+      "en": ["Who wrote the \"Zij\" star tables and founded the Samarkand observatory?", "Mirzo Ulugh Beg", "Abu Rayhan al-Biruni", "Al-Farghani", "Al-Khwarizmi"]
+    },
+    {
+      "uz": ["\"Tib qonunlari\" asarini kim yozgan?", "Abu Ali ibn Sino", "Abu Rayhon Beruniy", "Al-Forobiy", "Al-Xorazmiy"],
+      "ru": ["Кто написал «Канон врачебной науки»?", "Абу Али ибн Сина", "Абу Райхан Беруни", "Аль-Фараби", "Аль-Хорезми"],
+      "en": ["Who wrote \"The Canon of Medicine\"?", "Abu Ali ibn Sina (Avicenna)", "Abu Rayhan al-Biruni", "Al-Farabi", "Al-Khwarizmi"]
+    },
+    {
+      "uz": ["Algebra faniga asos solgan buyuk olim kim?", "Al-Xorazmiy", "Ibn Sino", "Ulug'bek", "Al-Buxoriy"],
+      "ru": ["Какой великий учёный основал алгебру?", "Аль-Хорезми", "Ибн Сина", "Улугбек", "Аль-Бухари"],
+      "en": ["Which great scholar founded algebra?", "Al-Khwarizmi", "Ibn Sina", "Ulugh Beg", "Al-Bukhari"]
+    },
+    {
+      "uz": ["O'zbekistonning birinchi Prezidenti kim?", "Islom Karimov", "Shavkat Mirziyoyev", "Sharof Rashidov", "Usmon Yusupov"],
+      "ru": ["Кто был первым Президентом Узбекистана?", "Ислам Каримов", "Шавкат Мирзиёев", "Шараф Рашидов", "Усман Юсупов"],
+      "en": ["Who was the first President of Uzbekistan?", "Islam Karimov", "Shavkat Mirziyoyev", "Sharof Rashidov", "Usmon Yusupov"]
+    },
+    {
+      "uz": ["Buyuk Xitoy devori qaysi davlatda joylashgan?", "Xitoy", "Yaponiya", "Mo'g'uliston", "Koreya"],
+      "ru": ["В какой стране находится Великая Китайская стена?", "Китай", "Япония", "Монголия", "Корея"],
+      "en": ["In which country is the Great Wall of China?", "China", "Japan", "Mongolia", "Korea"]
+    },
+    {
+      "uz": ["Kolizey qaysi shaharda joylashgan?", "Rim", "Afina", "Parij", "Istanbul"],
+      "ru": ["В каком городе находится Колизей?", "Рим", "Афины", "Париж", "Стамбул"],
+      "en": ["In which city is the Colosseum?", "Rome", "Athens", "Paris", "Istanbul"]
+    },
+    {
+      "uz": ["Mo'g'ullar imperiyasiga kim asos solgan?", "Chingizxon", "Botuxon", "Xubilayxon", "Amir Temur"],
+      "ru": ["Кто основал Монгольскую империю?", "Чингисхан", "Батый", "Хубилай", "Амир Темур"],
+      "en": ["Who founded the Mongol Empire?", "Genghis Khan", "Batu Khan", "Kublai Khan", "Amir Temur"]
+    },
+    {
+      "uz": ["Ichan-qal'a qaysi shaharda joylashgan?", "Xiva", "Buxoro", "Samarqand", "Shahrisabz"],
+      "ru": ["В каком городе находится Ичан-Кала?", "Хива", "Бухара", "Самарканд", "Шахрисабз"],
+      "en": ["In which city is Itchan Kala?", "Khiva", "Bukhara", "Samarkand", "Shahrisabz"]
+    },
+    {
+      "uz": ["Registon maydoni qaysi shaharda joylashgan?", "Samarqand", "Xiva", "Termiz", "Qo'qon"],
+      "ru": ["В каком городе находится площадь Регистан?", "Самарканд", "Хива", "Термез", "Коканд"],
+      "en": ["In which city is Registan Square?", "Samarkand", "Khiva", "Termez", "Kokand"]
+    }
   ],
   "ortacha": [
-    ["Jaloliddin Manguberdi qaysi bosqinchilarga qarshi kurashgan?", "Mo'g'ullarga", "Arablarga", "Yunonlarga", "Ruslarga"],
-    ["Amir Temur Ankara jangida kimni mag'lub etgan?", "Sulton Boyazidni", "To'xtamishxonni", "Amir Husaynni", "Jaloliddinni"],
-    ["Spitamen kimga qarshi qo'zg'olon ko'targan?", "Aleksandr Makedonskiyga", "Doro I ga", "Chingizxonga", "Qutayba ibn Muslimga"],
-    ["To'maris qaysi qabilaning malikasi bo'lgan?", "Massagetlar", "Baqtriyaliklar", "Xorazmliklar", "Sug'dlar"],
-    ["Poytaxti Buxoro bo'lgan Somoniylar davlatining eng mashhur hukmdori kim?", "Ismoil Somoniy", "Mahmud G'aznaviy", "Alp Arslon", "Muhammad Xorazmshoh"],
-    ["AQSHning birinchi prezidenti kim bo'lgan?", "Jorj Vashington", "Avraam Linkoln", "Tomas Jefferson", "Jon Adams"],
-    ["Arablarning Movarounnahrga yurishlariga VIII asr boshida kim boshchilik qilgan?", "Qutayba ibn Muslim", "Xolid ibn Valid", "Abu Muslim", "Nasr ibn Sayyor"],
-    ["Muqanna qo'zg'oloni ishtirokchilari qanday nom olgan?", "Oq kiyimlilar", "Qizil boshlilar", "Qora kiyimlilar", "Yashil bayroqlilar"],
-    ["Kitob bosish dastgohini Yevropada kim ixtiro qilgan?", "Iogann Gutenberg", "Leonardo da Vinchi", "Isaak Nyuton", "Galileo Galiley"],
-    ["Tojmahal maqbarasini kim qurdirgan?", "Shoh Jahon", "Akbarshoh", "Bobur", "Avrangzeb"],
-    ["Rim imperiyasining birinchi imperatori kim?", "Oktavian Avgust", "Yuliy Sezar", "Neron", "Trayan"],
-    ["Buyuk ipak yo'li qaysi mahsulot nomi bilan atalgan?", "Ipak", "Choy", "Ziravor", "Oltin"]
+    {
+      "uz": ["Jaloliddin Manguberdi qaysi bosqinchilarga qarshi kurashgan?", "Mo'g'ullarga", "Arablarga", "Yunonlarga", "Ruslarga"],
+      "ru": ["Против каких завоевателей сражался Джалолиддин Мангуберди?", "Против монголов", "Против арабов", "Против греков", "Против русских"],
+      "en": ["Which invaders did Jalal ad-Din Mangburni fight against?", "The Mongols", "The Arabs", "The Greeks", "The Russians"]
+    },
+    {
+      "uz": ["Amir Temur Ankara jangida kimni mag'lub etgan?", "Sulton Boyazidni", "To'xtamishxonni", "Amir Husaynni", "Jaloliddinni"],
+      "ru": ["Кого победил Амир Темур в битве при Анкаре?", "Султана Баязида", "Хана Тохтамыша", "Амира Хусейна", "Джалолиддина"],
+      "en": ["Whom did Amir Temur defeat at the Battle of Ankara?", "Sultan Bayezid", "Tokhtamysh Khan", "Amir Husayn", "Jalal ad-Din"]
+    },
+    {
+      "uz": ["Spitamen kimga qarshi qo'zg'olon ko'targan?", "Aleksandr Makedonskiyga", "Doro I ga", "Chingizxonga", "Qutayba ibn Muslimga"],
+      "ru": ["Против кого поднял восстание Спитамен?", "Против Александра Македонского", "Против Дария I", "Против Чингисхана", "Против Кутейбы ибн Муслима"],
+      "en": ["Against whom did Spitamenes lead a revolt?", "Alexander the Great", "Darius I", "Genghis Khan", "Qutayba ibn Muslim"]
+    },
+    {
+      "uz": ["To'maris qaysi qabilaning malikasi bo'lgan?", "Massagetlar", "Baqtriyaliklar", "Xorazmliklar", "Sug'dlar"],
+      "ru": ["Царицей какого племени была Томирис?", "Массагеты", "Бактрийцы", "Хорезмийцы", "Согдийцы"],
+      "en": ["Tomyris was the queen of which tribe?", "Massagetae", "Bactrians", "Khwarazmians", "Sogdians"]
+    },
+    {
+      "uz": ["Poytaxti Buxoro bo'lgan Somoniylar davlatining eng mashhur hukmdori kim?", "Ismoil Somoniy", "Mahmud G'aznaviy", "Alp Arslon", "Muhammad Xorazmshoh"],
+      "ru": ["Кто был самым известным правителем государства Саманидов со столицей в Бухаре?", "Исмаил Самани", "Махмуд Газневи", "Алп-Арслан", "Мухаммад Хорезмшах"],
+      "en": ["Who was the most famous ruler of the Samanid state with its capital in Bukhara?", "Ismail Samani", "Mahmud of Ghazni", "Alp Arslan", "Muhammad Khwarazmshah"]
+    },
+    {
+      "uz": ["AQSHning birinchi prezidenti kim bo'lgan?", "Jorj Vashington", "Avraam Linkoln", "Tomas Jefferson", "Jon Adams"],
+      "ru": ["Кто был первым президентом США?", "Джордж Вашингтон", "Авраам Линкольн", "Томас Джефферсон", "Джон Адамс"],
+      "en": ["Who was the first president of the USA?", "George Washington", "Abraham Lincoln", "Thomas Jefferson", "John Adams"]
+    },
+    {
+      "uz": ["Arablarning Movarounnahrga yurishlariga VIII asr boshida kim boshchilik qilgan?", "Qutayba ibn Muslim", "Xolid ibn Valid", "Abu Muslim", "Nasr ibn Sayyor"],
+      "ru": ["Кто возглавил походы арабов в Мавераннахр в начале VIII века?", "Кутейба ибн Муслим", "Халид ибн аль-Валид", "Абу Муслим", "Наср ибн Сайяр"],
+      "en": ["Who led the Arab campaigns into Transoxiana in the early 8th century?", "Qutayba ibn Muslim", "Khalid ibn al-Walid", "Abu Muslim", "Nasr ibn Sayyar"]
+    },
+    {
+      "uz": ["Muqanna qo'zg'oloni ishtirokchilari qanday nom olgan?", "Oq kiyimlilar", "Qizil boshlilar", "Qora kiyimlilar", "Yashil bayroqlilar"],
+      "ru": ["Как называли участников восстания Муканны?", "Люди в белых одеждах", "Красноголовые", "Люди в чёрных одеждах", "Люди с зелёными знамёнами"],
+      "en": ["What were the followers of Muqanna's revolt called?", "The white-clothed", "The red-headed", "The black-clothed", "The green-bannered"]
+    },
+    {
+      "uz": ["Kitob bosish dastgohini Yevropada kim ixtiro qilgan?", "Iogann Gutenberg", "Leonardo da Vinchi", "Isaak Nyuton", "Galileo Galiley"],
+      "ru": ["Кто изобрёл печатный станок в Европе?", "Иоганн Гутенберг", "Леонардо да Винчи", "Исаак Ньютон", "Галилео Галилей"],
+      "en": ["Who invented the printing press in Europe?", "Johannes Gutenberg", "Leonardo da Vinci", "Isaac Newton", "Galileo Galilei"]
+    },
+    {
+      "uz": ["Tojmahal maqbarasini kim qurdirgan?", "Shoh Jahon", "Akbarshoh", "Bobur", "Avrangzeb"],
+      "ru": ["Кто построил мавзолей Тадж-Махал?", "Шах-Джахан", "Акбар", "Бабур", "Аурангзеб"],
+      "en": ["Who built the Taj Mahal mausoleum?", "Shah Jahan", "Akbar", "Babur", "Aurangzeb"]
+    },
+    {
+      "uz": ["Rim imperiyasining birinchi imperatori kim?", "Oktavian Avgust", "Yuliy Sezar", "Neron", "Trayan"],
+      "ru": ["Кто был первым императором Рима?", "Октавиан Август", "Юлий Цезарь", "Нерон", "Траян"],
+      "en": ["Who was the first Roman emperor?", "Augustus", "Julius Caesar", "Nero", "Trajan"]
+    },
+    {
+      "uz": ["Buyuk ipak yo'li qaysi mahsulot nomi bilan atalgan?", "Ipak", "Choy", "Ziravor", "Oltin"],
+      "ru": ["По какому товару назван Великий шёлковый путь?", "Шёлк", "Чай", "Пряности", "Золото"],
+      "en": ["Which product gave the Great Silk Road its name?", "Silk", "Tea", "Spices", "Gold"]
+    }
   ],
   "qiyin": [
-    ["Xorazmshohlar davlatini Chingizxon bosqini davrida kim boshqargan?", "Alouddin Muhammad", "Otsiz", "Takash", "Qutbiddin Muhammad"],
-    ["Shayboniylar sulolasiga Movarounnahrda kim asos solgan?", "Muhammad Shayboniyxon", "Abdullaxon II", "Ubaydullaxon", "Abulxayrxon"],
-    ["Zardushtiylikning muqaddas kitobi qaysi?", "Avesto", "Tavrot", "Vedalar", "Rigveda"],
-    ["Qadimgi Bobil shohi, eng mashhur qonunlar to'plami muallifi kim?", "Xammurapi", "Navuxodonosor", "Sargon", "Ashshurbanipal"],
-    ["Ikkinchi Pun urushida Rimga qarshi yurishga kim boshchilik qilgan?", "Gannibal", "Pirr", "Spartak", "Mitridat"],
-    ["Qo'qon xonligining so'nggi yillarida ruslarga qarshi qo'zg'olon ko'targan Po'latxonning asl ismi nima?", "Mulla Is'hoq", "Mulla Olimqul", "Abdurahmon Oftobachi", "Yoqubbek"],
-    ["Buxoro amirligining so'nggi amiri kim?", "Said Olimxon", "Abdulahadxon", "Muzaffarxon", "Nasrullo"],
-    ["Turkistonda jadidchilik harakatining asoschilaridan biri, \"Padarkush\" dramasi muallifi kim?", "Mahmudxo'ja Behbudiy", "Munavvarqori Abdurashidxonov", "Abdurauf Fitrat", "Fayzulla Xo'jayev"],
-    ["Fransiyada \"Quyosh qirol\" deb kim atalgan?", "Lyudovik XIV", "Lyudovik XVI", "Genrix IV", "Napoleon III"],
-    ["Germaniyani 1871-yilda birlashtirgan \"temir kansler\" kim?", "Otto fon Bismark", "Vilgelm II", "Konrad Adenauer", "Paul fon Gindenburg"],
-    ["Qo'qon xonligiga asos solgan sulola qaysi?", "Minglar", "Mang'itlar", "Qo'ng'irotlar", "Ashtarxoniylar"],
-    ["XIX asrda Xiva xonligini qaysi sulola boshqargan?", "Qo'ng'irotlar", "Mang'itlar", "Minglar", "Shayboniylar"]
+    {
+      "uz": ["Xorazmshohlar davlatini Chingizxon bosqini davrida kim boshqargan?", "Alouddin Muhammad", "Otsiz", "Takash", "Qutbiddin Muhammad"],
+      "ru": ["Кто правил государством Хорезмшахов во время нашествия Чингисхана?", "Алауддин Мухаммад", "Атсыз", "Текеш", "Кутбуддин Мухаммад"],
+      "en": ["Who ruled the Khwarazmian state during the invasion of Genghis Khan?", "Ala ad-Din Muhammad", "Atsiz", "Tekish", "Qutb ad-Din Muhammad"]
+    },
+    {
+      "uz": ["Shayboniylar sulolasiga Movarounnahrda kim asos solgan?", "Muhammad Shayboniyxon", "Abdullaxon II", "Ubaydullaxon", "Abulxayrxon"],
+      "ru": ["Кто основал династию Шейбанидов в Мавераннахре?", "Мухаммад Шейбани-хан", "Абдулла-хан II", "Убайдулла-хан", "Абулхайр-хан"],
+      "en": ["Who founded the Shaybanid dynasty in Transoxiana?", "Muhammad Shaybani Khan", "Abdullah Khan II", "Ubaydullah Khan", "Abu'l-Khayr Khan"]
+    },
+    {
+      "uz": ["Zardushtiylikning muqaddas kitobi qaysi?", "Avesto", "Tavrot", "Vedalar", "Rigveda"],
+      "ru": ["Какая книга священна в зороастризме?", "Авеста", "Тора", "Веды", "Ригведа"],
+      "en": ["What is the holy book of Zoroastrianism?", "Avesta", "Torah", "Vedas", "Rigveda"]
+    },
+    {
+      "uz": ["Qadimgi Bobil shohi, eng mashhur qonunlar to'plami muallifi kim?", "Xammurapi", "Navuxodonosor", "Sargon", "Ashshurbanipal"],
+      "ru": ["Какой царь Вавилона известен своим сводом законов?", "Хаммурапи", "Навуходоносор", "Саргон", "Ашшурбанипал"],
+      "en": ["Which king of Babylon is known for his code of laws?", "Hammurabi", "Nebuchadnezzar", "Sargon", "Ashurbanipal"]
+    },
+    {
+      "uz": ["Ikkinchi Pun urushida Rimga qarshi yurishga kim boshchilik qilgan?", "Gannibal", "Pirr", "Spartak", "Mitridat"],
+      "ru": ["Кто возглавил поход на Рим во Второй Пунической войне?", "Ганнибал", "Пирр", "Спартак", "Митридат"],
+      "en": ["Who led the campaign against Rome in the Second Punic War?", "Hannibal", "Pyrrhus", "Spartacus", "Mithridates"]
+    },
+    {
+      "uz": ["Qo'qon xonligining so'nggi yillarida ruslarga qarshi qo'zg'olon ko'targan Po'latxonning asl ismi nima?", "Mulla Is'hoq", "Mulla Olimqul", "Abdurahmon Oftobachi", "Yoqubbek"],
+      "ru": ["Каково настоящее имя Пулат-хана, поднявшего восстание против русских в последние годы Кокандского ханства?", "Мулла Исхак", "Мулла Алимкул", "Абдурахман Афтобачи", "Якуб-бек"],
+      "en": ["What was the real name of Pulat Khan, who led a revolt against the Russians in the last years of the Kokand Khanate?", "Mulla Ishaq", "Mulla Alimqul", "Abdurahman Aftabachi", "Yaqub Beg"]
+    },
+    {
+      "uz": ["Buxoro amirligining so'nggi amiri kim?", "Said Olimxon", "Abdulahadxon", "Muzaffarxon", "Nasrullo"],
+      "ru": ["Кто был последним эмиром Бухары?", "Саид Алим-хан", "Абдулахад-хан", "Музаффар-хан", "Насрулла"],
+      "en": ["Who was the last emir of Bukhara?", "Said Alim Khan", "Abdulahad Khan", "Muzaffar Khan", "Nasrullah"]
+    },
+    {
+      "uz": ["Turkistonda jadidchilik harakatining asoschilaridan biri, \"Padarkush\" dramasi muallifi kim?", "Mahmudxo'ja Behbudiy", "Munavvarqori Abdurashidxonov", "Abdurauf Fitrat", "Fayzulla Xo'jayev"],
+      "ru": ["Кто был одним из основателей джадидизма в Туркестане и автором драмы «Падаркуш»?", "Махмудходжа Бехбуди", "Мунаввар Кары Абдурашидханов", "Абдурауф Фитрат", "Файзулла Ходжаев"],
+      "en": ["Who was a founder of Jadidism in Turkestan and the author of the play \"Padarkush\"?", "Mahmudkhoja Behbudiy", "Munavvar Qori Abdurashidkhanov", "Abdurauf Fitrat", "Fayzulla Khodzhayev"]
+    },
+    {
+      "uz": ["Fransiyada \"Quyosh qirol\" deb kim atalgan?", "Lyudovik XIV", "Lyudovik XVI", "Genrix IV", "Napoleon III"],
+      "ru": ["Кого во Франции называли «королём-солнце»?", "Людовик XIV", "Людовик XVI", "Генрих IV", "Наполеон III"],
+      "en": ["Who was called the \"Sun King\" in France?", "Louis XIV", "Louis XVI", "Henry IV", "Napoleon III"]
+    },
+    {
+      "uz": ["Germaniyani 1871-yilda birlashtirgan \"temir kansler\" kim?", "Otto fon Bismark", "Vilgelm II", "Konrad Adenauer", "Paul fon Gindenburg"],
+      "ru": ["Кто был «железным канцлером», объединившим Германию в 1871 году?", "Отто фон Бисмарк", "Вильгельм II", "Конрад Аденауэр", "Пауль фон Гинденбург"],
+      "en": ["Who was the \"Iron Chancellor\" who united Germany in 1871?", "Otto von Bismarck", "Wilhelm II", "Konrad Adenauer", "Paul von Hindenburg"]
+    },
+    {
+      "uz": ["Qo'qon xonligiga asos solgan sulola qaysi?", "Minglar", "Mang'itlar", "Qo'ng'irotlar", "Ashtarxoniylar"],
+      "ru": ["Какая династия основала Кокандское ханство?", "Минг", "Мангыты", "Кунграты", "Аштарханиды"],
+      "en": ["Which dynasty founded the Kokand Khanate?", "Ming (Uzbek)", "Manghit", "Qungrat", "Ashtarkhanid"]
+    },
+    {
+      "uz": ["XIX asrda Xiva xonligini qaysi sulola boshqargan?", "Qo'ng'irotlar", "Mang'itlar", "Minglar", "Shayboniylar"],
+      "ru": ["Какая династия правила Хивинским ханством в XIX веке?", "Кунграты", "Мангыты", "Минг", "Шейбаниды"],
+      "en": ["Which dynasty ruled the Khanate of Khiva in the 19th century?", "Qungrat", "Manghit", "Ming (Uzbek)", "Shaybanid"]
+    }
   ]
 }

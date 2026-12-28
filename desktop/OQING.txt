@@ -8,7 +8,11 @@ LOCKED DOORS
 DO'STLAR BILAN
 "Serverlar" va "Server ochish" ni bosing. "Taklif havolasi" ni nusxalab
 do'stingizga yuboring. U havolani iPad, telefon yoki kompyuter brauzerida ochadi.
-Hammangiz bitta Wi-Fi da bo'lishingiz kerak.
+Internet bo'lsa, u istalgan joyda bo'lishi mumkin. Internetsiz o'ynasangiz,
+hammangiz bitta Wi-Fi da bo'lishingiz kerak.
 
-"O'yinni yopish" ni bossangiz, o'yin hamma uchun to'xtaydi.
+YANGILANISH
+O'yin har ochilganda yangi versiyani o'zi tekshiradi va o'rnatadi.
+
+O'yindan chiqish: menyudagi "O'yinni yopish" yoki Alt + F4.
 Ochilmasa, chiqqan xato matnini rasmga olib yuboring.

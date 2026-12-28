@@ -1,26 +1,98 @@
 {
   "oson": [
-    ["Bir kilogramm paxta og'irmi yoki bir kilogramm temir?", "Ikkalasi teng", "Temir", "Paxta", "Aniqlab bo'lmaydi"],
-    ["Qaysi oyda 28 kun bor?", "Barcha oylarda", "Faqat fevralda", "Faqat yanvarda", "Hech birida"],
-    ["Stolda 5 ta olma bor edi, siz 2 tasini oldingiz. Sizda nechta olma bor?", "2", "3", "5", "7"],
-    ["Poygada ikkinchi o'rindagi yuguruvchini quvib o'tdingiz. Endi nechanchi o'rindasiz?", "Ikkinchi", "Birinchi", "Uchinchi", "Oxirgi"],
-    ["Qush : uchmoq = baliq : ?", "suzmoq", "yurmoq", "sakramoq", "uxlamoq"],
-    ["Shifokor : shifoxona = o'qituvchi : ?", "maktab", "do'kon", "zavod", "teatr"]
+    {
+      "uz": ["Bir kilogramm paxta og'irmi yoki bir kilogramm temir?", "Ikkalasi teng", "Temir", "Paxta", "Aniqlab bo'lmaydi"],
+      "ru": ["Что тяжелее: килограмм хлопка или килограмм железа?", "Одинаково", "Железо", "Хлопок", "Нельзя определить"],
+      "en": ["Which is heavier: a kilogram of cotton or a kilogram of iron?", "They weigh the same", "Iron", "Cotton", "It cannot be determined"]
+    },
+    {
+      "uz": ["Qaysi oyda 28 kun bor?", "Barcha oylarda", "Faqat fevralda", "Faqat yanvarda", "Hech birida"],
+      "ru": ["В каком месяце есть 28 дней?", "Во всех месяцах", "Только в феврале", "Только в январе", "Ни в одном"],
+      "en": ["Which month has 28 days?", "All of them", "Only February", "Only January", "None of them"]
+    },
+    {
+      "uz": ["Stolda 5 ta olma bor edi, siz 2 tasini oldingiz. Sizda nechta olma bor?", "2", "3", "5", "7"],
+      "ru": ["На столе было 5 яблок, вы взяли 2 из них. Сколько яблок у вас?", "2", "3", "5", "7"],
+      "en": ["There were 5 apples on the table and you took 2. How many apples do you have?", "2", "3", "5", "7"]
+    },
+    {
+      "uz": ["Poygada ikkinchi o'rindagi yuguruvchini quvib o'tdingiz. Endi nechanchi o'rindasiz?", "Ikkinchi", "Birinchi", "Uchinchi", "Oxirgi"],
+      "ru": ["В забеге вы обогнали бегуна, который бежал вторым. На каком вы теперь месте?", "На втором", "На первом", "На третьем", "На последнем"],
+      "en": ["In a race you overtake the runner in second place. What place are you in now?", "Second", "First", "Third", "Last"]
+    },
+    {
+      "uz": ["Qush : uchmoq = baliq : ?", "suzmoq", "yurmoq", "sakramoq", "uxlamoq"],
+      "ru": ["Птица : летать = рыба : ?", "плавать", "ходить", "прыгать", "спать"],
+      "en": ["Bird : fly = fish : ?", "swim", "walk", "jump", "sleep"]
+    },
+    {
+      "uz": ["Shifokor : shifoxona = o'qituvchi : ?", "maktab", "do'kon", "zavod", "teatr"],
+      "ru": ["Врач : больница = учитель : ?", "школа", "магазин", "завод", "театр"],
+      "en": ["Doctor : hospital = teacher : ?", "school", "shop", "factory", "theatre"]
+    }
   ],
   "ortacha": [
-    ["Otaning beshta qizi bor, har bir qizning bittadan akasi bor. Oilada nechta farzand bor?", "6", "10", "5", "11"],
-    ["Raketka va koptok birga 11 000 so'm. Raketka koptokdan 10 000 so'm qimmat. Koptok necha so'm?", "500", "1000", "1500", "100"],
-    ["Uchburchak : 3 = olti burchak : ?", "6", "5", "8", "4"],
-    ["Xodani 4 bo'lakka bo'lish uchun nechta joyidan arralash kerak?", "3", "4", "2", "5"],
-    ["Ko'zgudagi soat 3:00 ni ko'rsatyapti. Aslida soat necha?", "9:00", "3:00", "6:00", "12:00"],
-    ["Vali rasmga qarab dedi: \"Uning otasi mening otamning yagona o'g'li\". Rasmda kim bor?", "Valining farzandi", "Valining otasi", "Valining akasi", "Valining o'zi"]
+    {
+      "uz": ["Otaning beshta qizi bor, har bir qizning bittadan akasi bor. Oilada nechta farzand bor?", "6", "10", "5", "11"],
+      "ru": ["У отца пять дочерей, и у каждой есть один брат. Сколько детей в семье?", "6", "10", "5", "11"],
+      "en": ["A father has five daughters, and each daughter has one brother. How many children are there?", "6", "10", "5", "11"]
+    },
+    {
+      "uz": ["Raketka va koptok birga 11 000 so'm. Raketka koptokdan 10 000 so'm qimmat. Koptok necha so'm?", "500", "1000", "1500", "100"],
+      "ru": ["Ракетка и мяч вместе стоят 11 000 сумов. Ракетка дороже мяча на 10 000 сумов. Сколько сумов стоит мяч?", "500", "1000", "1500", "100"],
+      "en": ["A racket and a ball cost 11 000 soums together. The racket costs 10 000 soums more than the ball. How many soums is the ball?", "500", "1000", "1500", "100"]
+    },
+    {
+      "uz": ["Uchburchak : 3 = olti burchak : ?", "6", "5", "8", "4"],
+      "ru": ["Треугольник : 3 = шестиугольник : ?", "6", "5", "8", "4"],
+      "en": ["Triangle : 3 = hexagon : ?", "6", "5", "8", "4"]
+    },
+    {
+      "uz": ["Xodani 4 bo'lakka bo'lish uchun nechta joyidan arralash kerak?", "3", "4", "2", "5"],
+      "ru": ["Сколько распилов нужно сделать, чтобы разделить бревно на 4 части?", "3", "4", "2", "5"],
+      "en": ["How many cuts are needed to saw a log into 4 pieces?", "3", "4", "2", "5"]
+    },
+    {
+      "uz": ["Ko'zgudagi soat 3:00 ni ko'rsatyapti. Aslida soat necha?", "9:00", "3:00", "6:00", "12:00"],
+      "ru": ["Часы в зеркале показывают 3:00. Сколько времени на самом деле?", "9:00", "3:00", "6:00", "12:00"],
+      "en": ["A clock seen in a mirror shows 3:00. What is the real time?", "9:00", "3:00", "6:00", "12:00"]
+    },
+    {
+      "uz": ["Vali rasmga qarab dedi: \"Uning otasi mening otamning yagona o'g'li\". Rasmda kim bor?", "Valining farzandi", "Valining otasi", "Valining akasi", "Valining o'zi"],
+      "ru": ["Вали посмотрел на фото и сказал: «Его отец — единственный сын моего отца». Кто на фото?", "Ребёнок Вали", "Отец Вали", "Брат Вали", "Сам Вали"],
+      "en": ["Vali looked at a photo and said: \"His father is my father's only son.\" Who is in the photo?", "Vali's child", "Vali's father", "Vali's brother", "Vali himself"]
+    }
   ],
   "qiyin": [
-    ["Nilufar gullari har kuni ikki barobar ko'payadi va ko'lni 48 kunda qoplaydi. Yarmini necha kunda qoplaydi?", "47", "24", "46", "12"],
-    ["8 ta bir xil tangadan bittasi yengilroq. Pallali tarozida eng kami nechta tortishda topiladi?", "2", "3", "4", "1"],
-    ["Uchta quti: \"olma\", \"nok\", \"aralash\". Barcha yozuvlar noto'g'ri. Hammasini aniqlash uchun qaysi qutidan bitta meva olish yetarli?", "\"Aralash\" yozilganidan", "\"Olma\" yozilganidan", "\"Nok\" yozilganidan", "Bitta meva yetmaydi"],
-    ["Yolg'onchi doim yolg'on, rostgo'y doim rost gapiradi. Kim \"Men yolg'onchiman\" deya oladi?", "Hech kim", "Yolg'onchi", "Rostgo'y", "Ikkalasi ham"],
-    ["100 kishilik turnirda yutqazgan chiqib ketadi. G'olibni aniqlash uchun nechta o'yin kerak?", "99", "50", "100", "98"],
-    ["Yuz odamdan 85 tasi choy, 75 tasi qahva ichadi. Ikkalasini ham ichadiganlar kamida nechta?", "60", "10", "75", "85"]
+    {
+      "uz": ["Nilufar gullari har kuni ikki barobar ko'payadi va ko'lni 48 kunda qoplaydi. Yarmini necha kunda qoplaydi?", "47", "24", "46", "12"],
+      "ru": ["Кувшинки каждый день удваиваются и покрывают озеро за 48 дней. За сколько дней они покроют половину?", "47", "24", "46", "12"],
+      "en": ["Water lilies double every day and cover a lake in 48 days. In how many days do they cover half of it?", "47", "24", "46", "12"]
+    },
+    {
+      "uz": ["8 ta bir xil tangadan bittasi yengilroq. Pallali tarozida eng kami nechta tortishda topiladi?", "2", "3", "4", "1"],
+      "ru": ["Из 8 одинаковых монет одна легче. За какое наименьшее число взвешиваний на чашечных весах её можно найти?", "2", "3", "4", "1"],
+      "en": ["One of 8 identical coins is lighter. What is the least number of weighings on a balance needed to find it?", "2", "3", "4", "1"]
+    },
+    {
+      "uz": ["Uchta quti: \"olma\", \"nok\", \"aralash\". Barcha yozuvlar noto'g'ri. Hammasini aniqlash uchun qaysi qutidan bitta meva olish yetarli?", "\"Aralash\" yozilganidan", "\"Olma\" yozilganidan", "\"Nok\" yozilganidan", "Bitta meva yetmaydi"],
+      "ru": ["Три ящика: «яблоки», «груши», «смесь». Все надписи неверны. Из какого ящика достаточно взять один фрукт, чтобы определить всё?", "Из ящика «смесь»", "Из ящика «яблоки»", "Из ящика «груши»", "Одного фрукта мало"],
+      "en": ["Three boxes are labelled \"apples\", \"pears\" and \"mixed\". All labels are wrong. Taking one fruit from which box is enough to identify them all?", "The one labelled \"mixed\"", "The one labelled \"apples\"", "The one labelled \"pears\"", "One fruit is not enough"]
+    },
+    {
+      "uz": ["Yolg'onchi doim yolg'on, rostgo'y doim rost gapiradi. Kim \"Men yolg'onchiman\" deya oladi?", "Hech kim", "Yolg'onchi", "Rostgo'y", "Ikkalasi ham"],
+      "ru": ["Лжец всегда лжёт, правдивый всегда говорит правду. Кто может сказать «Я лжец»?", "Никто", "Лжец", "Правдивый", "Оба"],
+      "en": ["A liar always lies and a truth-teller always tells the truth. Who can say \"I am a liar\"?", "Nobody", "The liar", "The truth-teller", "Both"]
+    },
+    {
+      "uz": ["100 kishilik turnirda yutqazgan chiqib ketadi. G'olibni aniqlash uchun nechta o'yin kerak?", "99", "50", "100", "98"],
+      "ru": ["В турнире 100 человек, проигравший выбывает. Сколько игр нужно, чтобы определить победителя?", "99", "50", "100", "98"],
+      "en": ["In a knockout tournament of 100 players, how many games are needed to find the winner?", "99", "50", "100", "98"]
+    },
+    {
+      "uz": ["Yuz odamdan 85 tasi choy, 75 tasi qahva ichadi. Ikkalasini ham ichadiganlar kamida nechta?", "60", "10", "75", "85"],
+      "ru": ["Из ста человек 85 пьют чай, 75 пьют кофе. Сколько человек как минимум пьют и то, и другое?", "60", "10", "75", "85"],
+      "en": ["Out of a hundred people 85 drink tea and 75 drink coffee. At least how many drink both?", "60", "10", "75", "85"]
+    }
   ]
 }

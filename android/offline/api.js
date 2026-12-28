@@ -1,6 +1,7 @@
 /** public/js/api.js o'rnida: xuddi shu yo'llar, lekin serversiz. */
 import { COLORS, config, DIFFICULTIES } from '../../server/config.js';
 import { SUBJECTS } from '../../server/questions/index.js';
+import { goOnline } from './online.js';
 import { store } from './store.js';
 
 const fail = (message, status = 400) => { throw Object.assign(new Error(message), { status }); };
@@ -8,7 +9,10 @@ const pub = (u) => ({ id: u.id, username: u.username, color: u.color });
 const hash = async (salt, text) => [...new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(salt + text)))].map((b) => b.toString(16).padStart(2, '0')).join('');
 
 const routes = {
-  meta: () => ({ offline: true, subjects: SUBJECTS.map(({ id, name }) => ({ id, name })), difficulties: DIFFICULTIES, colors: COLORS, doors: config.doorsPerStage }),
+  async meta() {
+    await goOnline();
+    return { offline: true, subjects: SUBJECTS.map(({ id, name }) => ({ id, name })), difficulties: DIFFICULTIES, colors: COLORS, doors: config.doorsPerStage };
+  },
   me() {
     const u = store.user() ?? fail('Avval akkauntga kiring.', 401);
     return { user: pub(u), stats: store.ranking('').find((r) => r.id === u.id) ?? null };

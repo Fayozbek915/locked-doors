@@ -1,40 +1,168 @@
 {
   "oson": [
-    ["Kuchning o'lchov birligi nima?", "Nyuton", "Joul", "Vatt", "Paskal"],
-    ["Haroratni o'lchaydigan asbob qaysi?", "Termometr", "Barometr", "Dinamometr", "Voltmetr"],
-    ["Kuchni o'lchaydigan asbob qaysi?", "Dinamometr", "Termometr", "Ampermetr", "Tarozi toshi"],
-    ["Suv dengiz sathidagi bosimda necha gradusda qaynaydi?", "100 °C", "90 °C", "50 °C", "120 °C"],
-    ["Suv necha gradusda muzlaydi?", "0 °C", "−10 °C", "10 °C", "4 °C"],
-    ["Yorug'lik vakuumda taxminan qanday tezlikda tarqaladi?", "300 000 km/s", "340 m/s", "30 000 km/s", "3 000 km/s"],
-    ["Suvning bug'ga aylanishi qanday ataladi?", "Bug'lanish", "Kondensatsiya", "Erish", "Qotish"],
-    ["Moddaning qaysi holatida shakli ham, hajmi ham saqlanadi?", "Qattiq", "Suyuq", "Gaz", "Plazma"],
-    ["Vaqtning asosiy o'lchov birligi (SI) qaysi?", "Sekund", "Minut", "Soat", "Kun"],
-    ["Quyidagilardan qaysi biri elektr tokini yaxshi o'tkazadi?", "Mis", "Yog'och", "Rezina", "Shisha"]
+    {
+      "uz": ["Kuchning o'lchov birligi nima?", "Nyuton", "Joul", "Vatt", "Paskal"],
+      "ru": ["В каких единицах измеряется сила?", "Ньютон", "Джоуль", "Ватт", "Паскаль"],
+      "en": ["What is the unit of force?", "Newton", "Joule", "Watt", "Pascal"]
+    },
+    {
+      "uz": ["Haroratni o'lchaydigan asbob qaysi?", "Termometr", "Barometr", "Dinamometr", "Voltmetr"],
+      "ru": ["Каким прибором измеряют температуру?", "Термометр", "Барометр", "Динамометр", "Вольтметр"],
+      "en": ["Which instrument measures temperature?", "Thermometer", "Barometer", "Dynamometer", "Voltmeter"]
+    },
+    {
+      "uz": ["Kuchni o'lchaydigan asbob qaysi?", "Dinamometr", "Termometr", "Ampermetr", "Tarozi toshi"],
+      "ru": ["Каким прибором измеряют силу?", "Динамометр", "Термометр", "Амперметр", "Гиря"],
+      "en": ["Which instrument measures force?", "Dynamometer", "Thermometer", "Ammeter", "Balance weight"]
+    },
+    {
+      "uz": ["Suv dengiz sathidagi bosimda necha gradusda qaynaydi?", "100 °C", "90 °C", "50 °C", "120 °C"],
+      "ru": ["При какой температуре кипит вода при давлении на уровне моря?", "100 °C", "90 °C", "50 °C", "120 °C"],
+      "en": ["At what temperature does water boil at sea-level pressure?", "100 °C", "90 °C", "50 °C", "120 °C"]
+    },
+    {
+      "uz": ["Suv necha gradusda muzlaydi?", "0 °C", "−10 °C", "10 °C", "4 °C"],
+      "ru": ["При какой температуре замерзает вода?", "0 °C", "−10 °C", "10 °C", "4 °C"],
+      "en": ["At what temperature does water freeze?", "0 °C", "−10 °C", "10 °C", "4 °C"]
+    },
+    {
+      "uz": ["Yorug'lik vakuumda taxminan qanday tezlikda tarqaladi?", "300 000 km/s", "340 m/s", "30 000 km/s", "3 000 km/s"],
+      "ru": ["С какой примерно скоростью свет распространяется в вакууме?", "300 000 км/с", "340 м/с", "30 000 км/с", "3 000 км/с"],
+      "en": ["What is the approximate speed of light in a vacuum?", "300 000 km/s", "340 m/s", "30 000 km/s", "3 000 km/s"]
+    },
+    {
+      "uz": ["Suvning bug'ga aylanishi qanday ataladi?", "Bug'lanish", "Kondensatsiya", "Erish", "Qotish"],
+      "ru": ["Как называется превращение воды в пар?", "Испарение", "Конденсация", "Плавление", "Затвердевание"],
+      "en": ["What is the change of water into vapour called?", "Evaporation", "Condensation", "Melting", "Solidification"]
+    },
+    {
+      "uz": ["Moddaning qaysi holatida shakli ham, hajmi ham saqlanadi?", "Qattiq", "Suyuq", "Gaz", "Plazma"],
+      "ru": ["В каком состоянии вещество сохраняет и форму, и объём?", "Твёрдое", "Жидкое", "Газообразное", "Плазма"],
+      "en": ["In which state does matter keep both its shape and volume?", "Solid", "Liquid", "Gas", "Plasma"]
+    },
+    {
+      "uz": ["Vaqtning asosiy o'lchov birligi (SI) qaysi?", "Sekund", "Minut", "Soat", "Kun"],
+      "ru": ["Какова основная единица времени (СИ)?", "Секунда", "Минута", "Час", "Сутки"],
+      "en": ["What is the base unit of time (SI)?", "Second", "Minute", "Hour", "Day"]
+    },
+    {
+      "uz": ["Quyidagilardan qaysi biri elektr tokini yaxshi o'tkazadi?", "Mis", "Yog'och", "Rezina", "Shisha"],
+      "ru": ["Что из этого хорошо проводит электрический ток?", "Медь", "Дерево", "Резина", "Стекло"],
+      "en": ["Which of these conducts electricity well?", "Copper", "Wood", "Rubber", "Glass"]
+    }
   ],
   "ortacha": [
-    ["Bosimning o'lchov birligi nima?", "Paskal", "Nyuton", "Joul", "Vatt"],
-    ["Elektr qarshiligining o'lchov birligi nima?", "Om", "Volt", "Amper", "Kulon"],
-    ["Butun olam tortishish qonunini kim kashf etgan?", "Isaak Nyuton", "Albert Eynshteyn", "Arximed", "Galileo Galiley"],
-    ["Suyuqlikka botirilgan jismga ta'sir qiluvchi itaruvchi kuch haqidagi qonun kimniki?", "Arximed", "Paskal", "Nyuton", "Om"],
-    ["Zanjirda tok kuchini o'lchash uchun ampermetr qanday ulanadi?", "Ketma-ket", "Parallel", "Aralash", "Farqi yo'q"],
-    ["Tovush qaysi muhitda tarqalmaydi?", "Vakuumda", "Suvda", "Havoda", "Metallda"],
-    ["Jismning tezligini saqlab qolish xossasi qanday ataladi?", "Inersiya", "Diffuziya", "Deformatsiya", "Konveksiya"],
-    ["Issiqlikning modda oqimi orqali tarqalishi qanday ataladi?", "Konveksiya", "Nurlanish", "Issiqlik o'tkazuvchanlik", "Diffuziya"],
-    ["Yorug'lik bir muhitdan ikkinchisiga o'tganda yo'nalishini o'zgartirishi nima deyiladi?", "Sinish", "Qaytish", "Yutilish", "Tarqalish"],
-    ["Quvvatning o'lchov birligi nima?", "Vatt", "Joul", "Nyuton", "Volt"]
+    {
+      "uz": ["Bosimning o'lchov birligi nima?", "Paskal", "Nyuton", "Joul", "Vatt"],
+      "ru": ["В каких единицах измеряется давление?", "Паскаль", "Ньютон", "Джоуль", "Ватт"],
+      "en": ["What is the unit of pressure?", "Pascal", "Newton", "Joule", "Watt"]
+    },
+    {
+      "uz": ["Elektr qarshiligining o'lchov birligi nima?", "Om", "Volt", "Amper", "Kulon"],
+      "ru": ["В каких единицах измеряется электрическое сопротивление?", "Ом", "Вольт", "Ампер", "Кулон"],
+      "en": ["What is the unit of electrical resistance?", "Ohm", "Volt", "Ampere", "Coulomb"]
+    },
+    {
+      "uz": ["Butun olam tortishish qonunini kim kashf etgan?", "Isaak Nyuton", "Albert Eynshteyn", "Arximed", "Galileo Galiley"],
+      "ru": ["Кто открыл закон всемирного тяготения?", "Исаак Ньютон", "Альберт Эйнштейн", "Архимед", "Галилео Галилей"],
+      "en": ["Who discovered the law of universal gravitation?", "Isaac Newton", "Albert Einstein", "Archimedes", "Galileo Galilei"]
+    },
+    {
+      "uz": ["Suyuqlikka botirilgan jismga ta'sir qiluvchi itaruvchi kuch haqidagi qonun kimniki?", "Arximed", "Paskal", "Nyuton", "Om"],
+      "ru": ["Чей закон описывает выталкивающую силу, действующую на погружённое в жидкость тело?", "Архимед", "Паскаль", "Ньютон", "Ом"],
+      "en": ["Whose law describes the buoyant force on a body immersed in a liquid?", "Archimedes", "Pascal", "Newton", "Ohm"]
+    },
+    {
+      "uz": ["Zanjirda tok kuchini o'lchash uchun ampermetr qanday ulanadi?", "Ketma-ket", "Parallel", "Aralash", "Farqi yo'q"],
+      "ru": ["Как включают амперметр в цепь для измерения силы тока?", "Последовательно", "Параллельно", "Смешанно", "Не имеет значения"],
+      "en": ["How is an ammeter connected in a circuit to measure current?", "In series", "In parallel", "In a mixed way", "It does not matter"]
+    },
+    {
+      "uz": ["Tovush qaysi muhitda tarqalmaydi?", "Vakuumda", "Suvda", "Havoda", "Metallda"],
+      "ru": ["В какой среде звук не распространяется?", "В вакууме", "В воде", "В воздухе", "В металле"],
+      "en": ["In which medium does sound not travel?", "In a vacuum", "In water", "In air", "In metal"]
+    },
+    {
+      "uz": ["Jismning tezligini saqlab qolish xossasi qanday ataladi?", "Inersiya", "Diffuziya", "Deformatsiya", "Konveksiya"],
+      "ru": ["Как называется свойство тела сохранять свою скорость?", "Инерция", "Диффузия", "Деформация", "Конвекция"],
+      "en": ["What is a body's tendency to keep its velocity called?", "Inertia", "Diffusion", "Deformation", "Convection"]
+    },
+    {
+      "uz": ["Issiqlikning modda oqimi orqali tarqalishi qanday ataladi?", "Konveksiya", "Nurlanish", "Issiqlik o'tkazuvchanlik", "Diffuziya"],
+      "ru": ["Как называется перенос тепла потоками вещества?", "Конвекция", "Излучение", "Теплопроводность", "Диффузия"],
+      "en": ["What is heat transfer by the flow of matter called?", "Convection", "Radiation", "Conduction", "Diffusion"]
+    },
+    {
+      "uz": ["Yorug'lik bir muhitdan ikkinchisiga o'tganda yo'nalishini o'zgartirishi nima deyiladi?", "Sinish", "Qaytish", "Yutilish", "Tarqalish"],
+      "ru": ["Как называется изменение направления света при переходе из одной среды в другую?", "Преломление", "Отражение", "Поглощение", "Рассеяние"],
+      "en": ["What is the change in direction of light passing from one medium to another called?", "Refraction", "Reflection", "Absorption", "Scattering"]
+    },
+    {
+      "uz": ["Quvvatning o'lchov birligi nima?", "Vatt", "Joul", "Nyuton", "Volt"],
+      "ru": ["В каких единицах измеряется мощность?", "Ватт", "Джоуль", "Ньютон", "Вольт"],
+      "en": ["What is the unit of power?", "Watt", "Joule", "Newton", "Volt"]
+    }
   ],
   "qiyin": [
-    ["Fotoeffekt hodisasini tushuntirgani uchun Nobel mukofotini kim olgan?", "Albert Eynshteyn", "Maks Plank", "Nils Bor", "Genrix Gers"],
-    ["Elektronni 1897-yilda kim kashf etgan?", "Jozef Tomson", "Ernest Rezerford", "Jeyms Chedvik", "Nils Bor"],
-    ["Neytronni kim kashf etgan?", "Jeyms Chedvik", "Ernest Rezerford", "Jozef Tomson", "Mariya Kyuri"],
-    ["Elektromagnit induksiya hodisasini kim kashf etgan?", "Maykl Faradey", "Jeyms Maksvell", "Andre Amper", "Hans Ersted"],
-    ["Magnit induksiyasining o'lchov birligi nima?", "Tesla", "Veber", "Genri", "Farad"],
-    ["Elektr sig'imining o'lchov birligi nima?", "Farad", "Genri", "Tesla", "Kulon"],
-    ["Induktivlikning o'lchov birligi nima?", "Genri", "Farad", "Veber", "Simens"],
-    ["Absolyut nol harorat taxminan necha gradus Selsiyga teng?", "−273 °C", "−100 °C", "0 °C", "−373 °C"],
-    ["Gazning o'zgarmas bosimdagi jarayoni qanday ataladi?", "Izobarik", "Izotermik", "Izoxorik", "Adiabatik"],
-    ["Tashqi muhit bilan issiqlik almashmasdan boradigan jarayon qanday ataladi?", "Adiabatik", "Izotermik", "Izobarik", "Izoxorik"],
-    ["Alfa zarra qaysi element yadrosi hisoblanadi?", "Geliy", "Vodorod", "Litiy", "Uglerod"],
-    ["Noaniqlik munosabatini kvant fizikasiga kim kiritgan?", "Verner Geyzenberg", "Ervin Shryodinger", "Pol Dirak", "Volfgang Pauli"]
+    {
+      "uz": ["Fotoeffekt hodisasini tushuntirgani uchun Nobel mukofotini kim olgan?", "Albert Eynshteyn", "Maks Plank", "Nils Bor", "Genrix Gers"],
+      "ru": ["Кто получил Нобелевскую премию за объяснение фотоэффекта?", "Альберт Эйнштейн", "Макс Планк", "Нильс Бор", "Генрих Герц"],
+      "en": ["Who won the Nobel Prize for explaining the photoelectric effect?", "Albert Einstein", "Max Planck", "Niels Bohr", "Heinrich Hertz"]
+    },
+    {
+      "uz": ["Elektronni 1897-yilda kim kashf etgan?", "Jozef Tomson", "Ernest Rezerford", "Jeyms Chedvik", "Nils Bor"],
+      "ru": ["Кто открыл электрон в 1897 году?", "Джозеф Томсон", "Эрнест Резерфорд", "Джеймс Чедвик", "Нильс Бор"],
+      "en": ["Who discovered the electron in 1897?", "J. J. Thomson", "Ernest Rutherford", "James Chadwick", "Niels Bohr"]
+    },
+    {
+      "uz": ["Neytronni kim kashf etgan?", "Jeyms Chedvik", "Ernest Rezerford", "Jozef Tomson", "Mariya Kyuri"],
+      "ru": ["Кто открыл нейтрон?", "Джеймс Чедвик", "Эрнест Резерфорд", "Джозеф Томсон", "Мария Кюри"],
+      "en": ["Who discovered the neutron?", "James Chadwick", "Ernest Rutherford", "J. J. Thomson", "Marie Curie"]
+    },
+    {
+      "uz": ["Elektromagnit induksiya hodisasini kim kashf etgan?", "Maykl Faradey", "Jeyms Maksvell", "Andre Amper", "Hans Ersted"],
+      "ru": ["Кто открыл явление электромагнитной индукции?", "Майкл Фарадей", "Джеймс Максвелл", "Андре Ампер", "Ханс Эрстед"],
+      "en": ["Who discovered electromagnetic induction?", "Michael Faraday", "James Maxwell", "André Ampère", "Hans Ørsted"]
+    },
+    {
+      "uz": ["Magnit induksiyasining o'lchov birligi nima?", "Tesla", "Veber", "Genri", "Farad"],
+      "ru": ["В каких единицах измеряется магнитная индукция?", "Тесла", "Вебер", "Генри", "Фарад"],
+      "en": ["What is the unit of magnetic flux density?", "Tesla", "Weber", "Henry", "Farad"]
+    },
+    {
+      "uz": ["Elektr sig'imining o'lchov birligi nima?", "Farad", "Genri", "Tesla", "Kulon"],
+      "ru": ["В каких единицах измеряется электроёмкость?", "Фарад", "Генри", "Тесла", "Кулон"],
+      "en": ["What is the unit of capacitance?", "Farad", "Henry", "Tesla", "Coulomb"]
+    },
+    {
+      "uz": ["Induktivlikning o'lchov birligi nima?", "Genri", "Farad", "Veber", "Simens"],
+      "ru": ["В каких единицах измеряется индуктивность?", "Генри", "Фарад", "Вебер", "Сименс"],
+      "en": ["What is the unit of inductance?", "Henry", "Farad", "Weber", "Siemens"]
+    },
+    {
+      "uz": ["Absolyut nol harorat taxminan necha gradus Selsiyga teng?", "−273 °C", "−100 °C", "0 °C", "−373 °C"],
+      "ru": ["Чему примерно равен абсолютный нуль в градусах Цельсия?", "−273 °C", "−100 °C", "0 °C", "−373 °C"],
+      "en": ["What is absolute zero in degrees Celsius, approximately?", "−273 °C", "−100 °C", "0 °C", "−373 °C"]
+    },
+    {
+      "uz": ["Gazning o'zgarmas bosimdagi jarayoni qanday ataladi?", "Izobarik", "Izotermik", "Izoxorik", "Adiabatik"],
+      "ru": ["Как называется процесс в газе при постоянном давлении?", "Изобарный", "Изотермический", "Изохорный", "Адиабатный"],
+      "en": ["What is a gas process at constant pressure called?", "Isobaric", "Isothermal", "Isochoric", "Adiabatic"]
+    },
+    {
+      "uz": ["Tashqi muhit bilan issiqlik almashmasdan boradigan jarayon qanday ataladi?", "Adiabatik", "Izotermik", "Izobarik", "Izoxorik"],
+      "ru": ["Как называется процесс без теплообмена с окружающей средой?", "Адиабатный", "Изотермический", "Изобарный", "Изохорный"],
+      "en": ["What is a process without heat exchange with the surroundings called?", "Adiabatic", "Isothermal", "Isobaric", "Isochoric"]
+    },
+    {
+      "uz": ["Alfa zarra qaysi element yadrosi hisoblanadi?", "Geliy", "Vodorod", "Litiy", "Uglerod"],
+      "ru": ["Ядром какого элемента является альфа-частица?", "Гелий", "Водород", "Литий", "Углерод"],
+      "en": ["The alpha particle is the nucleus of which element?", "Helium", "Hydrogen", "Lithium", "Carbon"]
+    },
+    {
+      "uz": ["Noaniqlik munosabatini kvant fizikasiga kim kiritgan?", "Verner Geyzenberg", "Ervin Shryodinger", "Pol Dirak", "Volfgang Pauli"],
+      "ru": ["Кто ввёл в квантовую физику соотношение неопределённостей?", "Вернер Гейзенберг", "Эрвин Шрёдингер", "Поль Дирак", "Вольфганг Паули"],
+      "en": ["Who introduced the uncertainty principle into quantum physics?", "Werner Heisenberg", "Erwin Schrödinger", "Paul Dirac", "Wolfgang Pauli"]
+    }
   ]
 }

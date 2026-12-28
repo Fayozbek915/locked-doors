@@ -55,7 +55,12 @@ export function loadBank(subject) {
   }
 }
 
-const fromBank = ([text, correct, ...wrong]) => ({ text, correct, wrong });
+/** Bankdagi savol: [matn, to'g'ri, 3 ta noto'g'ri] yoki tillar bo'yicha { uz: [...], ru: [...], en: [...] }. */
+const fromBank = (entry) => {
+  const { uz, ...tr } = Array.isArray(entry) ? { uz: entry } : entry;
+  const [text, correct, ...wrong] = uz;
+  return { text, correct, wrong, tr };
+};
 
 /** Savolning doimiy kaliti: shu orqali takror aniqlanadi. */
 export function keyOf(subject, item) {
@@ -64,9 +69,10 @@ export function keyOf(subject, item) {
 }
 
 /** Variantlarni aralashtirib, to'g'ri javob o'rnini belgilaydi. */
-function finish(item, key) {
-  const options = shuffle([item.correct, ...item.wrong]);
-  return { key, text: item.text, options, correct: options.indexOf(item.correct) };
+function finish(subject, item, key) {
+  const all = [item.correct, ...item.wrong], order = shuffle([0, 1, 2, 3]);
+  const tr = item.tr && Object.fromEntries(Object.entries(item.tr).map(([lang, [text, ...options]]) => [lang, { text, options: order.map((i) => options[i]) }]));
+  return { key, subject, text: item.text, options: order.map((i) => all[i]), correct: order.indexOf(0), ...(tr && { tr }) };
 }
 
 /**
@@ -113,7 +119,7 @@ export function createSource(db, subject, difficulty) {
 
       known.add(found.key);
       db.markSeen(userId, found.key);
-      return finish(found.item, found.key);
+      return finish(subject, found.item, found.key);
     },
   };
 }

@@ -6,6 +6,7 @@ import { randomInt } from 'node:crypto';
 import { userFromCookie } from './auth.js';
 import { DIFFICULTIES } from './config.js';
 import { Game } from './game/Game.js';
+import { LANGS, localize } from './questions/i18n/index.js';
 import { createSource, SUBJECTS } from './questions/index.js';
 
 // Adashtiradigan belgilarsiz (0/O, 1/I/L yo'q)
@@ -15,6 +16,7 @@ const LETTERS = 'ABCD';
 export function mountSockets(io, db, settings, { lanAddresses }) {
   const online = new Map(); // userId -> socket
   const rooms = new Map();  // kod -> xona
+  const langOf = new Map(); // userId -> til: har kim savolni o'z tilida ko'radi
   const roomOf = new Map(); // userId -> xona
   const gameOf = new Map(); // userId -> Game
   const dropTimers = new Map(); // userId -> uzilishdan keyingi kutish taymeri
@@ -83,6 +85,7 @@ export function mountSockets(io, db, settings, { lanAddresses }) {
     const game = new Game({
       players: users, subject, difficulty, settings, send,
       source: createSource(db, subject, difficulty),
+      localize: (question, userId) => localize(question, langOf.get(userId)),
       onPlayerEnd(p, won) {
         // Birorta ham eshik ochmagan o'yin reytingga yozilmaydi.
         if (p.doors > 0) {
@@ -114,6 +117,8 @@ export function mountSockets(io, db, settings, { lanAddresses }) {
     // Bitta akkaunt bir vaqtda bitta oynada o'ynaydi.
     const old = online.get(userId);
     online.set(userId, socket);
+    const { lang } = socket.handshake.auth;
+    langOf.set(userId, LANGS.includes(lang) ? lang : 'uz');
     if (old) { old.emit('session:replaced'); old.disconnect(true); }
 
     // Qayta ulanish: kutish taymerini bekor qilib, holatni tiklaymiz.
@@ -214,9 +219,12 @@ export function mountSockets(io, db, settings, { lanAddresses }) {
       const p = r?.game?.player(userId);
       if (!p || p.left || r.game.phase !== 'question' || p.answered) return;
       if (!allowed()) return fail('Xabarlar juda tez yuborilyapti.');
-      toRoom(r, 'chat:message', {
-        userId, username: me().username, door: r.game.door,
-        help: { text: p.question.text, options: p.question.options.map((o, i) => `${LETTERS[i]}) ${o}`) },
+      r.players.forEach((id) => {
+        const { text, options } = localize(p.question, langOf.get(id));
+        send(id, 'chat:message', {
+          userId, username: me().username, door: r.game.door,
+          help: { text, options: options.map((o, i) => `${LETTERS[i]}) ${o}`) },
+        });
       });
     });
 

@@ -1,15 +1,14 @@
 /**
- * LockedDoors.exe ning kirish nuqtasi. Fayl ichiga joylangan sayt va savollarni
- * foydalanuvchi papkasiga ochadi, serverni yoqadi va o'yin oynasini ochadi.
+ * O'yinning yangilanadigan qismi: server va o'yin oynasi. Uni desktop/loader.js ishga tushiradi.
+ * Internetdagi server javob bersa, o'yin o'shanda ochiladi (hamma o'yinchi bir joyda).
+ * Aks holda shu kompyuterda server yoqiladi: internetsiz va bir xil Wi-Fi dagi o'yin uchun.
  */
 import { spawn } from 'node:child_process';
-import { existsSync, mkdirSync, writeFileSync } from 'node:fs';
-import { homedir } from 'node:os';
+import { existsSync } from 'node:fs';
+import { get } from 'node:https';
 import path from 'node:path';
-import { getAsset } from 'node:sea';
 
-const home = path.join(process.env.LOCALAPPDATA ?? path.join(homedir(), '.local', 'share'), 'LockedDoors');
-const root = path.join(home, 'app');
+const home = process.env.LD_HOME;
 
 /** Edge har bir Windows 10/11 da bor. `--app` rejimida u manzil satri va yorliqlarsiz oddiy dastur oynasini ochadi. */
 function windowApps() {
@@ -27,28 +26,10 @@ function openWindow(url) {
   else if (process.platform === 'win32') start('cmd', ['/c', 'start', '', url]);
 }
 
-/** Qora oyna yo'q, shuning uchun xato matni Bloknotda ochiladi. */
-function fail(err) {
-  const file = path.join(home, 'xato.txt');
-  mkdirSync(home, { recursive: true });
-  writeFileSync(file, `O'yin ishga tushmadi.\r\n\r\n${err.stack ?? err}`);
-  spawn('notepad', [file], { stdio: 'ignore', detached: true }).on('error', () => {}).unref();
-  setTimeout(() => process.exit(1), 500);
-}
-process.on('uncaughtException', fail);
-// Oynali dasturda terminal yo'q: unga yozishga urinish xato berishi mumkin.
-if (process.platform === 'win32') console.log = console.warn = console.error = () => {};
-
 // node:sqlite haqidagi texnik ogohlantirish o'yinchiga kerak emas.
 const { emitWarning } = process;
 process.emitWarning = (w, ...rest) => { if (!String(w).includes('SQLite')) emitWarning.call(process, w, ...rest); };
 
-for (const name of JSON.parse(getAsset('files.json', 'utf8'))) {
-  const file = path.join(root, name);
-  mkdirSync(path.dirname(file), { recursive: true });
-  writeFileSync(file, Buffer.from(getAsset(name)));
-}
-process.env.LD_ROOT = root;
 process.env.DATA_DIR ??= path.join(home, 'data'); // akkauntlar va reyting yangilanishda ham saqlanadi
 
 process.once('ld:ready', (port) => openWindow(`http://localhost:${port}`));
@@ -67,4 +48,19 @@ process.on('ld:window', (n) => {
   if (!windows) closing = setTimeout(() => process.exit(0), 8000);
 });
 
-import('../server/index.js').catch(fail);
+/** Internetdagi server hozir javob beradimi? */
+const reachable = (url) => new Promise((resolve) => {
+  get(new URL('/api/meta', url), { timeout: 4000 }, (res) => { res.resume(); resolve(res.statusCode === 200); })
+    .on('timeout', function stop() { this.destroy(); }).on('error', () => resolve(false));
+});
+
+const online = process.env.LD_SERVER;
+async function main() {
+  if (online && await reachable(online)) {
+    openWindow(new URL('/?ilova=1', online).href);
+    process.emit('ld:ready-online');
+    setTimeout(() => process.exit(0), 1500); // oyna ochildi, bu yerda server kerak emas
+  } else await import('../server/index.js');
+}
+main(); // xatoni loader.js ushlaydi
+

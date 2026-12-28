@@ -4,7 +4,7 @@
  * node.exe versiyasi shu skriptni ishlatayotgan Node bilan bir xil bo'lishi kerak.
  */
 import { execFileSync } from 'node:child_process';
-import { chmodSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { chmodSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { build } from 'esbuild';
@@ -12,6 +12,7 @@ import * as PELibrary from 'pe-library';
 import pngToIco from 'png-to-ico';
 import { inject } from 'postject';
 import * as ResEdit from 'resedit';
+import { bundleApp } from './bundle.mjs';
 
 const [nodeBinary, out] = process.argv.slice(2);
 if (!nodeBinary || !out) throw new Error('Ishlatish: node desktop/build.mjs <node.exe> <chiqish.exe>');
@@ -20,30 +21,20 @@ const tmp = path.join(root, 'build', 'exe');
 mkdirSync(tmp, { recursive: true });
 mkdirSync(path.dirname(path.resolve(out)), { recursive: true });
 
-// 1. Server kodi bitta faylga
+// 1. O'yin to'plami (yangilanganda faqat shu almashadi) va uni ishga tushiruvchi qism
+const { version, packed } = await bundleApp();
+writeFileSync(path.join(tmp, 'app.bin'), packed);
+writeFileSync(path.join(tmp, 'version'), version);
 await build({
-  entryPoints: [path.join(root, 'desktop', 'entry.js')], outfile: path.join(tmp, 'app.cjs'),
-  bundle: true, platform: 'node', target: 'node22', format: 'cjs', minify: true,
-  external: ['bufferutil', 'utf-8-validate'], // ws ning ixtiyoriy tezlatgichlari
-  logOverride: { 'empty-import-meta': 'silent' }, // paths.js LD_ROOT ni ishlatadi
+  entryPoints: [path.join(root, 'desktop', 'loader.js')], outfile: path.join(tmp, 'loader.cjs'),
+  bundle: true, platform: 'node', target: 'node22', format: 'cjs', minify: true, loader: { '.txt': 'text' },
 });
 
-// 2. Sayt, savollar va Socket.io mijozi
-const assets = {};
-for (const dir of ['public', 'server/questions/bank']) {
-  for (const f of readdirSync(path.join(root, dir), { recursive: true, withFileTypes: true })) {
-    if (!f.isFile()) continue;
-    const full = path.join(f.parentPath, f.name);
-    assets[path.relative(root, full).split(path.sep).join('/')] = full;
-  }
-}
-assets['vendor/socket.io.esm.min.js'] = path.join(root, 'node_modules/socket.io/client-dist/socket.io.esm.min.js');
-const list = path.join(tmp, 'files.json');
-writeFileSync(list, JSON.stringify(Object.keys(assets)));
+// 2. Ikkalasini Node.js ga joylanadigan ko'rinishga keltirish
 const seaConfig = path.join(tmp, 'sea.json');
 writeFileSync(seaConfig, JSON.stringify({
-  main: path.join(tmp, 'app.cjs'), output: path.join(tmp, 'app.blob'),
-  disableExperimentalSEAWarning: true, assets: { ...assets, 'files.json': list },
+  main: path.join(tmp, 'loader.cjs'), output: path.join(tmp, 'app.blob'), disableExperimentalSEAWarning: true,
+  assets: { 'app.bin': path.join(tmp, 'app.bin'), version: path.join(tmp, 'version') },
 }));
 execFileSync(process.execPath, ['--experimental-sea-config', seaConfig], { stdio: 'inherit' });
 

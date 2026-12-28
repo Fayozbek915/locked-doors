@@ -2,6 +2,7 @@
 import { isMuted, sound, toggleMute } from './audio.js';
 import { avatar, confirmBox, h, icon, num } from './dom.js';
 import { fullscreenButton } from './fullscreen.js';
+import { raw, t } from './i18n.js';
 
 const LETTERS = ['A', 'B', 'C', 'D'];
 
@@ -46,7 +47,7 @@ export class GameUI {
     this.note = h('p.note', { 'aria-live': 'polite' });
     this.tools = h('div.tools', {});
     if (this.duo) {
-      this.helpBtn = h('button.btn.help-btn', { type: 'button', disabled: true, onclick: () => { app.send('chat:help'); this.helpBtn.disabled = true; this.note.textContent = 'Savolingiz chatga yuborildi.'; } }, "Yordam so'rash");
+      this.helpBtn = h('button.btn.help-btn', { type: 'button', disabled: true, onclick: () => { app.send('chat:help'); this.helpBtn.disabled = true; this.say('Savolingiz chatga yuborildi.'); } }, "Yordam so'rash");
       this.badge = h('span.badge', { hidden: true });
       this.tools.append(this.helpBtn, h('button.btn.chat-toggle', { type: 'button', onclick: () => app.chat.toggle() }, icon('chat'), 'Chat', this.badge));
       app.chat.onUnread = (n) => { this.badge.hidden = !n; this.badge.textContent = n; };
@@ -61,22 +62,24 @@ export class GameUI {
   }
 
   get rest() { return this.info.players.length - this.goneIds.size; }
-  updateCount() { if (this.count) this.count.textContent = `Javob berdi: ${this.answeredIds.size}/${this.rest}`; }
+  updateCount() { if (this.count) this.count.textContent = t(`Javob berdi: ${this.answeredIds.size}/${this.rest}`); }
+  /** Panel ostidagi izoh. Har gap alohida tarjima qilinadi. */
+  say(...parts) { this.note.textContent = parts.filter(Boolean).map(t).join(' '); }
   waitNote() {
     if (this.rest < 2 || this.answeredIds.size >= this.rest) return '';
-    return this.info.players.length === 2 ? " Do'stingizning javobi kutilmoqda." : ' Boshqalarning javobi kutilmoqda.';
+    return this.info.players.length === 2 ? "Do'stingizning javobi kutilmoqda." : 'Boshqalarning javobi kutilmoqda.';
   }
 
   playerChip(p) {
     const score = h('span.score', {}, num(p.score));
-    const el = h('div.chip', {}, avatar(this.app.hexOf(p.id), 24), h('span.name', {}, p.id === this.app.me.id && this.duo ? 'Siz' : p.username), score, h('span.tick', {}, icon('check')));
+    const el = h('div.chip', {}, avatar(this.app.hexOf(p.id), 24), h('span.name', {}, p.id === this.app.me.id && this.duo ? 'Siz' : raw(p.username)), score, h('span.tick', {}, icon('check')));
     el.classList.toggle('done', p.answered);
     return { el, score };
   }
 
   setDoor(n) {
     this.door = n;
-    this.doorLabel.textContent = `Eshik ${n}/${this.info.totalDoors}`;
+    this.doorLabel.textContent = t(`Eshik ${n}/${this.info.totalDoors}`);
     [...this.pips.children].forEach((p, i) => { p.className = i < n - 1 ? 'open' : i === n - 1 ? 'now' : ''; });
   }
 
@@ -117,9 +120,8 @@ export class GameUI {
     if (userId !== this.app.me.id) return;
     this.answers[this.picked]?.classList.add('right');
     this.panel.classList.add('solved');
-    this.note.textContent = `To'g'ri! +${gained} ball.`;
+    this.say(`To'g'ri! +${gained} ball.`, this.waitNote());
     if (this.helpBtn) this.helpBtn.disabled = true;
-    this.note.textContent += this.waitNote();
   }
 
   onOpen({ door, last, walkMs }) {
@@ -127,7 +129,7 @@ export class GameUI {
     this.panel.classList.add('waiting');
     this.runner.style.left = '0%'; this.fill.style.width = '0%'; this.secs.textContent = '✓'; this.chase.dataset.level = '';
     setTimeout(sound.door, 400);
-    if (!last) { this.app.stage.openAndRun(door, walkMs); this.note.textContent = "Eshik ochildi, keyingisiga yuguryapmiz!"; }
+    if (!last) { this.app.stage.openAndRun(door, walkMs); this.say("Eshik ochildi, keyingisiga yuguryapmiz!"); }
   }
 
   onPlayerLeft({ userId, caught }) {
@@ -136,7 +138,7 @@ export class GameUI {
     this.app.stage.playerGone(userId);
     this.teamEls.get(userId).el.classList.add('gone');
     const { username } = this.info.players.find((p) => p.id === userId);
-    this.note.textContent = `${username} ${caught ? 'tutildi' : "o'yindan chiqdi"}. ${this.alone ? 'Endi yolg\'iz davom etasiz.' : `Yana ${this.rest} kishi qoldi.`}`;
+    this.say(`${username} ${caught ? 'tutildi' : "o'yindan chiqdi"}.`, this.alone ? "Endi yolg'iz davom etasiz." : `Yana ${this.rest} kishi qoldi.`);
     if (this.helpBtn && this.alone) this.helpBtn.disabled = true;
   }
 
@@ -173,9 +175,9 @@ export class GameUI {
       h('p.result-kicker', {}, won ? "G'ALABA!" : 'GAME OVER'),
       h('h2', {}, won ? 'Stansiyadan qochib chiqdingiz!' : 'Maxluq tutib oldi'),
       h('p', {}, why),
-      r.reveal && h('div.reveal', {}, h('span', {}, r.reveal.text), h('strong', {}, `To'g'ri javob: ${LETTERS[r.reveal.correct]}) ${r.reveal.options[r.reveal.correct]}`)),
+      r.reveal && h('div.reveal', {}, h('span', {}, raw(r.reveal.text)), h('strong', {}, "To'g'ri javob:", raw(` ${LETTERS[r.reveal.correct]}) ${r.reveal.options[r.reveal.correct]}`))),
       h('div.result-players', {}, r.players.map((p) => h('div.result-player', {}, avatar(app.hexOf(p.id), 44),
-        h('div', {}, h('b', {}, p.username), h('span', {}, `${p.doors} ta eshik`)), h('strong', {}, `${num(p.score)} ball`)))),
+        h('div', {}, h('b', {}, raw(p.username)), h('span', {}, `${p.doors} ta eshik`)), h('strong', {}, `${num(p.score)} ball`)))),
       !mine.doors && h('p.small', {}, "Birorta ham eshik ochilmagani uchun bu o'yin reytingga yozilmadi."),
       h('div.row', {},
         h('button.btn.primary', { type: 'button', onclick: () => { this.dialog.close(); app.again(); } }, this.duo ? 'Serverga qaytish' : won ? "Yana 20 ta eshik" : "Qayta o'ynash"),
@@ -188,7 +190,7 @@ export class GameUI {
 
   askExit() {
     if (this.over) return this.app.exit();
-    confirmBox("O'yindan chiqasizmi?", "Vaqt to'xtamaydi! Chiqsangiz, shu paytgacha to'plagan balingiz saqlanadi.", 'Chiqish', () => this.app.exit());
+    confirmBox("O'yindan chiqasizmi?", "Vaqt to'xtamaydi! Chiqsangiz, shu paytgacha to'plagan balingiz saqlanadi.", 'Ha, chiqaman', () => this.app.exit());
   }
 
   // ---------- Har kadr va klaviatura ----------

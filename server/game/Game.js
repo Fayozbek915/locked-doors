@@ -10,11 +10,12 @@
  * o'sha o'yinchi tutiladi, qolganlar oxirigacha davom etadi.
  *
  * Tashqi dunyo bilan aloqa: `send(userId, event, data)`,
- * `onPlayerEnd(player, won)` (har o'yinchi uchun bir marta) va `onEnd()`.
+ * `onPlayerEnd(player, won)` (har o'yinchi uchun bir marta), `onEnd()` va
+ * `localize(question, userId)`: savolni shu o'yinchining tilida qaytaradi.
  */
 export class Game {
-  constructor({ players, subject, difficulty, settings, source, send, onPlayerEnd, onEnd = () => {} }) {
-    Object.assign(this, { subject, difficulty, settings, source, send, onPlayerEnd, onEnd });
+  constructor({ players, subject, difficulty, settings, source, send, onPlayerEnd, onEnd = () => {}, localize = (q) => q }) {
+    Object.assign(this, { subject, difficulty, settings, source, send, onPlayerEnd, onEnd, localize });
     this.players = players.map((p) => ({
       id: p.id, username: p.username, color: p.color,
       online: true, left: false,
@@ -33,6 +34,12 @@ export class Game {
 
   broadcast(event, data) {
     for (const p of this.active) this.send(p.id, event, data);
+  }
+
+  /** O'yinchiga yuboriladigan savol: to'g'ri javobsiz, uning tilida. */
+  view(p) {
+    const { text, options } = this.localize(p.question, p.id);
+    return { text, options };
   }
 
   schedule(ms, fn) {
@@ -56,7 +63,7 @@ export class Game {
       remainingMs: Math.max(0, this.phaseEndsAt - Date.now()),
       players: this.players.map(({ id, username, color, score, answered, left }) =>
         ({ id, username, color, score, answered, left })),
-      question: this.phase === 'question' ? publicQuestion(p.question) : null,
+      question: this.phase === 'question' ? this.view(p) : null,
     };
   }
 
@@ -73,7 +80,7 @@ export class Game {
     this.schedule(this.settings.answerMs, () => this.timeUp());
     for (const p of this.active) {
       this.send(p.id, 'game:door', {
-        door: this.door, answerMs: this.settings.answerMs, question: publicQuestion(p.question),
+        door: this.door, answerMs: this.settings.answerMs, question: this.view(p),
       });
     }
   }
@@ -113,7 +120,7 @@ export class Game {
   /** O'yinchi xato qildi yoki ulgurmadi. */
   fail(p, reason, chosen = null) {
     if (!this.catchOne || this.active.length === 1) return this.end(reason, p, chosen);
-    this.send(p.id, 'game:over', this.result(reason, p, chosen));
+    this.send(p.id, 'game:over', this.result(reason, p, chosen, p.id));
     this.remove(p, true);
   }
 
@@ -123,18 +130,17 @@ export class Game {
     this.phase = 'over';
     const won = reason === 'win', still = this.active;
     if (won) for (const p of still) p.score += this.settings.winBonus[this.difficulty];
-    this.broadcast('game:over', this.result(reason, culprit, chosen));
+    for (const p of still) this.send(p.id, 'game:over', this.result(reason, culprit, chosen, p.id));
     for (const p of still) this.onPlayerEnd(p, won);
     this.onEnd();
   }
 
-  result(reason, culprit, chosen) {
+  result(reason, culprit, chosen, userId) {
+    const asked = culprit?.question && this.localize(culprit.question, userId);
     return {
       reason, door: this.door, culpritId: culprit?.id ?? null, chosen,
       // Xato qilingan savolning to'g'ri javobi: faqat o'yin tugagach ko'rsatiladi.
-      reveal: culprit?.question
-        ? { text: culprit.question.text, options: culprit.question.options, correct: culprit.question.correct }
-        : null,
+      reveal: asked ? { text: asked.text, options: asked.options, correct: asked.correct } : null,
       players: this.players.map(({ id, username, color, score, doors, left }) =>
         ({ id, username, color, score, doors, left })).sort((a, b) => b.score - a.score),
       bonus: reason === 'win' ? this.settings.winBonus[this.difficulty] : 0,
@@ -156,5 +162,3 @@ export class Game {
     else this.remove(p, false);
   }
 }
-
-const publicQuestion = (q) => q && { text: q.text, options: q.options };

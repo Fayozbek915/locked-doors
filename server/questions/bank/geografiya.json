@@ -1,42 +1,178 @@
 {
   "oson": [
-    ["Dunyodagi eng katta okean qaysi?", "Tinch okeani", "Atlantika okeani", "Hind okeani", "Shimoliy Muz okeani"],
-    ["Dunyodagi eng baland cho'qqi qaysi?", "Everest (Jomolungma)", "Chogori (K2)", "Elbrus", "Kilimanjaro"],
-    ["Yer Quyosh atrofini taxminan necha kunda aylanib chiqadi?", "365", "30", "100", "24"],
-    ["Eng katta materik qaysi?", "Yevrosiyo", "Afrika", "Shimoliy Amerika", "Antarktida"],
-    ["Eng sovuq materik qaysi?", "Antarktida", "Yevrosiyo", "Shimoliy Amerika", "Avstraliya"],
-    ["Oddiy xaritada yuqori tomon qaysi yo'nalishni bildiradi?", "Shimol", "Janub", "Sharq", "G'arb"],
-    ["O'zbekistonning eng katta cho'li qaysi?", "Qizilqum", "Qoraqum", "Gobi", "Sahroi Kabir"],
-    ["Yer yuzasining taxminan qancha qismi suv bilan qoplangan?", "71%", "50%", "30%", "90%"],
-    ["Quyosh qaysi tomondan chiqadi?", "Sharqdan", "G'arbdan", "Shimoldan", "Janubdan"],
-    ["O'zbekiston nechta davlat bilan chegaradosh?", "5", "3", "4", "6"],
-    ["Yerning tabiiy yo'ldoshi qaysi?", "Oy", "Mars", "Venera", "Quyosh"]
+    {
+      "uz": ["Dunyodagi eng katta okean qaysi?", "Tinch okeani", "Atlantika okeani", "Hind okeani", "Shimoliy Muz okeani"],
+      "ru": ["Какой океан самый большой в мире?", "Тихий океан", "Атлантический океан", "Индийский океан", "Северный Ледовитый океан"],
+      "en": ["What is the largest ocean in the world?", "Pacific Ocean", "Atlantic Ocean", "Indian Ocean", "Arctic Ocean"]
+    },
+    {
+      "uz": ["Dunyodagi eng baland cho'qqi qaysi?", "Everest (Jomolungma)", "Chogori (K2)", "Elbrus", "Kilimanjaro"],
+      "ru": ["Какая вершина самая высокая в мире?", "Эверест (Джомолунгма)", "Чогори (К2)", "Эльбрус", "Килиманджаро"],
+      "en": ["What is the highest peak in the world?", "Everest", "K2", "Elbrus", "Kilimanjaro"]
+    },
+    {
+      "uz": ["Yer Quyosh atrofini taxminan necha kunda aylanib chiqadi?", "365", "30", "100", "24"],
+      "ru": ["За сколько примерно суток Земля обходит вокруг Солнца?", "365", "30", "100", "24"],
+      "en": ["About how many days does the Earth take to go around the Sun?", "365", "30", "100", "24"]
+    },
+    {
+      "uz": ["Eng katta materik qaysi?", "Yevrosiyo", "Afrika", "Shimoliy Amerika", "Antarktida"],
+      "ru": ["Какой материк самый большой?", "Евразия", "Африка", "Северная Америка", "Антарктида"],
+      "en": ["What is the largest continental landmass?", "Eurasia", "Africa", "North America", "Antarctica"]
+    },
+    {
+      "uz": ["Eng sovuq materik qaysi?", "Antarktida", "Yevrosiyo", "Shimoliy Amerika", "Avstraliya"],
+      "ru": ["Какой материк самый холодный?", "Антарктида", "Евразия", "Северная Америка", "Австралия"],
+      "en": ["What is the coldest continent?", "Antarctica", "Eurasia", "North America", "Australia"]
+    },
+    {
+      "uz": ["Oddiy xaritada yuqori tomon qaysi yo'nalishni bildiradi?", "Shimol", "Janub", "Sharq", "G'arb"],
+      "ru": ["Какое направление показывает верх обычной карты?", "Север", "Юг", "Восток", "Запад"],
+      "en": ["Which direction does the top of an ordinary map show?", "North", "South", "East", "West"]
+    },
+    {
+      "uz": ["O'zbekistonning eng katta cho'li qaysi?", "Qizilqum", "Qoraqum", "Gobi", "Sahroi Kabir"],
+      "ru": ["Какая пустыня самая большая в Узбекистане?", "Кызылкум", "Каракумы", "Гоби", "Сахара"],
+      "en": ["What is the largest desert in Uzbekistan?", "Kyzylkum", "Karakum", "Gobi", "Sahara"]
+    },
+    {
+      "uz": ["Yer yuzasining taxminan qancha qismi suv bilan qoplangan?", "71%", "50%", "30%", "90%"],
+      "ru": ["Какая примерно часть поверхности Земли покрыта водой?", "71%", "50%", "30%", "90%"],
+      "en": ["About how much of the Earth's surface is covered by water?", "71%", "50%", "30%", "90%"]
+    },
+    {
+      "uz": ["Quyosh qaysi tomondan chiqadi?", "Sharqdan", "G'arbdan", "Shimoldan", "Janubdan"],
+      "ru": ["С какой стороны восходит Солнце?", "С востока", "С запада", "С севера", "С юга"],
+      "en": ["Where does the Sun rise?", "In the east", "In the west", "In the north", "In the south"]
+    },
+    {
+      "uz": ["O'zbekiston nechta davlat bilan chegaradosh?", "5", "3", "4", "6"],
+      "ru": ["Со сколькими государствами граничит Узбекистан?", "5", "3", "4", "6"],
+      "en": ["How many countries border Uzbekistan?", "5", "3", "4", "6"]
+    },
+    {
+      "uz": ["Yerning tabiiy yo'ldoshi qaysi?", "Oy", "Mars", "Venera", "Quyosh"],
+      "ru": ["Какой спутник у Земли естественный?", "Луна", "Марс", "Венера", "Солнце"],
+      "en": ["What is the Earth's natural satellite?", "The Moon", "Mars", "Venus", "The Sun"]
+    }
   ],
   "ortacha": [
-    ["O'zbekistonda nechta viloyat bor?", "12", "10", "13", "14"],
-    ["Dunyodagi eng katta issiq cho'l qaysi?", "Sahroi Kabir", "Gobi", "Qoraqum", "Kalaxari"],
-    ["Dunyodagi eng chuqur ko'l qaysi?", "Baykal", "Tanganika", "Kaspiy", "Viktoriya"],
-    ["Dunyodagi eng katta orol qaysi?", "Grenlandiya", "Yangi Gvineya", "Madagaskar", "Kalimantan"],
-    ["Yevropa bilan Afrikani ajratib turuvchi bo'g'oz qaysi?", "Gibraltar", "Bosfor", "Bering", "Magellan"],
-    ["Osiyo bilan Shimoliy Amerikani ajratib turuvchi bo'g'oz qaysi?", "Bering", "Gibraltar", "Malakka", "Dreyk"],
-    ["Qizil dengiz bilan O'rta dengizni bog'lovchi kanal qaysi?", "Suvaysh kanali", "Panama kanali", "Kil kanali", "Korinf kanali"],
-    ["Amudaryo qaysi tog'lardan boshlanadi?", "Pomir va Hindukush", "Ural", "Kavkaz", "Oltoy"],
-    ["Yer sharining nol gradusli paralleli qanday ataladi?", "Ekvator", "Grinvich meridiani", "Shimoliy tropik", "Qutb doirasi"],
-    ["Atmosfera bosimini o'lchaydigan asbob qaysi?", "Barometr", "Termometr", "Gigrometr", "Anemometr"],
-    ["Shamol tezligini o'lchaydigan asbob qaysi?", "Anemometr", "Barometr", "Gigrometr", "Seysmograf"],
-    ["Maydoni bo'yicha O'zbekistonning eng katta viloyati qaysi?", "Navoiy", "Buxoro", "Qashqadaryo", "Surxondaryo"]
+    {
+      "uz": ["O'zbekistonda nechta viloyat bor?", "12", "10", "13", "14"],
+      "ru": ["Сколько областей в Узбекистане?", "12", "10", "13", "14"],
+      "en": ["How many regions (viloyats) does Uzbekistan have?", "12", "10", "13", "14"]
+    },
+    {
+      "uz": ["Dunyodagi eng katta issiq cho'l qaysi?", "Sahroi Kabir", "Gobi", "Qoraqum", "Kalaxari"],
+      "ru": ["Какая жаркая пустыня самая большая в мире?", "Сахара", "Гоби", "Каракумы", "Калахари"],
+      "en": ["What is the largest hot desert in the world?", "Sahara", "Gobi", "Karakum", "Kalahari"]
+    },
+    {
+      "uz": ["Dunyodagi eng chuqur ko'l qaysi?", "Baykal", "Tanganika", "Kaspiy", "Viktoriya"],
+      "ru": ["Какое озеро самое глубокое в мире?", "Байкал", "Танганьика", "Каспийское", "Виктория"],
+      "en": ["What is the deepest lake in the world?", "Baikal", "Tanganyika", "Caspian", "Victoria"]
+    },
+    {
+      "uz": ["Dunyodagi eng katta orol qaysi?", "Grenlandiya", "Yangi Gvineya", "Madagaskar", "Kalimantan"],
+      "ru": ["Какой остров самый большой в мире?", "Гренландия", "Новая Гвинея", "Мадагаскар", "Калимантан"],
+      "en": ["What is the largest island in the world?", "Greenland", "New Guinea", "Madagascar", "Borneo"]
+    },
+    {
+      "uz": ["Yevropa bilan Afrikani ajratib turuvchi bo'g'oz qaysi?", "Gibraltar", "Bosfor", "Bering", "Magellan"],
+      "ru": ["Какой пролив разделяет Европу и Африку?", "Гибралтарский", "Босфор", "Берингов", "Магелланов"],
+      "en": ["Which strait separates Europe and Africa?", "Gibraltar", "Bosporus", "Bering", "Magellan"]
+    },
+    {
+      "uz": ["Osiyo bilan Shimoliy Amerikani ajratib turuvchi bo'g'oz qaysi?", "Bering", "Gibraltar", "Malakka", "Dreyk"],
+      "ru": ["Какой пролив разделяет Азию и Северную Америку?", "Берингов", "Гибралтарский", "Малаккский", "Дрейка"],
+      "en": ["Which strait separates Asia and North America?", "Bering", "Gibraltar", "Malacca", "Drake"]
+    },
+    {
+      "uz": ["Qizil dengiz bilan O'rta dengizni bog'lovchi kanal qaysi?", "Suvaysh kanali", "Panama kanali", "Kil kanali", "Korinf kanali"],
+      "ru": ["Какой канал соединяет Красное и Средиземное моря?", "Суэцкий канал", "Панамский канал", "Кильский канал", "Коринфский канал"],
+      "en": ["Which canal connects the Red Sea and the Mediterranean?", "Suez Canal", "Panama Canal", "Kiel Canal", "Corinth Canal"]
+    },
+    {
+      "uz": ["Amudaryo qaysi tog'lardan boshlanadi?", "Pomir va Hindukush", "Ural", "Kavkaz", "Oltoy"],
+      "ru": ["В каких горах берёт начало Амударья?", "Памир и Гиндукуш", "Урал", "Кавказ", "Алтай"],
+      "en": ["In which mountains does the Amu Darya begin?", "Pamir and Hindu Kush", "Urals", "Caucasus", "Altai"]
+    },
+    {
+      "uz": ["Yer sharining nol gradusli paralleli qanday ataladi?", "Ekvator", "Grinvich meridiani", "Shimoliy tropik", "Qutb doirasi"],
+      "ru": ["Как называется нулевая параллель Земли?", "Экватор", "Гринвичский меридиан", "Северный тропик", "Полярный круг"],
+      "en": ["What is the zero-degree parallel of the Earth called?", "Equator", "Greenwich meridian", "Tropic of Cancer", "Polar circle"]
+    },
+    {
+      "uz": ["Atmosfera bosimini o'lchaydigan asbob qaysi?", "Barometr", "Termometr", "Gigrometr", "Anemometr"],
+      "ru": ["Каким прибором измеряют атмосферное давление?", "Барометр", "Термометр", "Гигрометр", "Анемометр"],
+      "en": ["Which instrument measures atmospheric pressure?", "Barometer", "Thermometer", "Hygrometer", "Anemometer"]
+    },
+    {
+      "uz": ["Shamol tezligini o'lchaydigan asbob qaysi?", "Anemometr", "Barometr", "Gigrometr", "Seysmograf"],
+      "ru": ["Каким прибором измеряют скорость ветра?", "Анемометр", "Барометр", "Гигрометр", "Сейсмограф"],
+      "en": ["Which instrument measures wind speed?", "Anemometer", "Barometer", "Hygrometer", "Seismograph"]
+    },
+    {
+      "uz": ["Maydoni bo'yicha O'zbekistonning eng katta viloyati qaysi?", "Navoiy", "Buxoro", "Qashqadaryo", "Surxondaryo"],
+      "ru": ["Какая область Узбекистана самая большая по площади?", "Навоийская", "Бухарская", "Кашкадарьинская", "Сурхандарьинская"],
+      "en": ["Which region of Uzbekistan is the largest by area?", "Navoi", "Bukhara", "Kashkadarya", "Surkhandarya"]
+    }
   ],
   "qiyin": [
-    ["Dunyo okeanining eng chuqur joyi qaysi?", "Mariana cho'kmasi", "Puerto-Riko cho'kmasi", "Tonga cho'kmasi", "Yava cho'kmasi"],
-    ["Janubiy Amerikaning eng baland cho'qqisi qaysi?", "Akonkagua", "Chimboraso", "Denali", "Uaskaran"],
-    ["Afrikaning eng baland cho'qqisi qaysi?", "Kilimanjaro", "Keniya", "Ruvenzori", "Kamerun"],
-    ["Dunyodagi eng baland sharshara qaysi?", "Anxel", "Niagara", "Viktoriya", "Iguasu"],
-    ["Yer po'stining harakatini o'rganuvchi \"litosfera plitalari\" nazariyasiga asos bo'lgan materiklar siljishi g'oyasi kimniki?", "Alfred Vegener", "Aleksandr Gumboldt", "Jeyms Kuk", "Gerard Merkator"],
-    ["Bir xil atmosfera bosimiga ega nuqtalarni tutashtiruvchi chiziq nima?", "Izobara", "Izoterma", "Izogiyeta", "Gorizontal"],
-    ["Bir xil haroratli nuqtalarni tutashtiruvchi chiziq nima?", "Izoterma", "Izobara", "Izogiyeta", "Izobata"],
-    ["Okeanga chiqish uchun kamida ikki davlat hududidan o'tish kerak bo'lgan davlat qaysi?", "O'zbekiston", "Qozog'iston", "Mo'g'uliston", "Shveytsariya"],
-    ["Atmosferaning ob-havo hodisalari ro'y beradigan qatlami qaysi?", "Troposfera", "Stratosfera", "Mezosfera", "Termosfera"],
-    ["Ozon qatlami asosan atmosferaning qaysi qismida joylashgan?", "Stratosferada", "Troposferada", "Mezosferada", "Ekzosferada"],
-    ["Dunyo bo'ylab birinchi suzib o'tish sayohatini kim boshlagan?", "Fernan Magellan", "Xristofor Kolumb", "Vasko da Gama", "Jeyms Kuk"]
+    {
+      "uz": ["Dunyo okeanining eng chuqur joyi qaysi?", "Mariana cho'kmasi", "Puerto-Riko cho'kmasi", "Tonga cho'kmasi", "Yava cho'kmasi"],
+      "ru": ["Какое место Мирового океана самое глубокое?", "Марианский жёлоб", "Жёлоб Пуэрто-Рико", "Жёлоб Тонга", "Яванский жёлоб"],
+      "en": ["What is the deepest place in the world ocean?", "Mariana Trench", "Puerto Rico Trench", "Tonga Trench", "Java Trench"]
+    },
+    {
+      "uz": ["Janubiy Amerikaning eng baland cho'qqisi qaysi?", "Akonkagua", "Chimboraso", "Denali", "Uaskaran"],
+      "ru": ["Какая вершина самая высокая в Южной Америке?", "Аконкагуа", "Чимборасо", "Денали", "Уаскаран"],
+      "en": ["What is the highest peak in South America?", "Aconcagua", "Chimborazo", "Denali", "Huascarán"]
+    },
+    {
+      "uz": ["Afrikaning eng baland cho'qqisi qaysi?", "Kilimanjaro", "Keniya", "Ruvenzori", "Kamerun"],
+      "ru": ["Какая вершина самая высокая в Африке?", "Килиманджаро", "Кения", "Рувензори", "Камерун"],
+      "en": ["What is the highest peak in Africa?", "Kilimanjaro", "Mount Kenya", "Rwenzori", "Mount Cameroon"]
+    },
+    {
+      "uz": ["Dunyodagi eng baland sharshara qaysi?", "Anxel", "Niagara", "Viktoriya", "Iguasu"],
+      "ru": ["Какой водопад самый высокий в мире?", "Анхель", "Ниагарский", "Виктория", "Игуасу"],
+      "en": ["What is the highest waterfall in the world?", "Angel Falls", "Niagara Falls", "Victoria Falls", "Iguazu Falls"]
+    },
+    {
+      "uz": ["Yer po'stining harakatini o'rganuvchi \"litosfera plitalari\" nazariyasiga asos bo'lgan materiklar siljishi g'oyasi kimniki?", "Alfred Vegener", "Aleksandr Gumboldt", "Jeyms Kuk", "Gerard Merkator"],
+      "ru": ["Чья идея дрейфа материков легла в основу теории литосферных плит?", "Альфред Вегенер", "Александр Гумбольдт", "Джеймс Кук", "Герард Меркатор"],
+      "en": ["Whose idea of continental drift led to the theory of plate tectonics?", "Alfred Wegener", "Alexander von Humboldt", "James Cook", "Gerardus Mercator"]
+    },
+    {
+      "uz": ["Bir xil atmosfera bosimiga ega nuqtalarni tutashtiruvchi chiziq nima?", "Izobara", "Izoterma", "Izogiyeta", "Gorizontal"],
+      "ru": ["Как называется линия, соединяющая точки с одинаковым атмосферным давлением?", "Изобара", "Изотерма", "Изогиета", "Горизонталь"],
+      "en": ["What is a line joining points of equal atmospheric pressure called?", "Isobar", "Isotherm", "Isohyet", "Contour line"]
+    },
+    {
+      "uz": ["Bir xil haroratli nuqtalarni tutashtiruvchi chiziq nima?", "Izoterma", "Izobara", "Izogiyeta", "Izobata"],
+      "ru": ["Как называется линия, соединяющая точки с одинаковой температурой?", "Изотерма", "Изобара", "Изогиета", "Изобата"],
+      "en": ["What is a line joining points of equal temperature called?", "Isotherm", "Isobar", "Isohyet", "Isobath"]
+    },
+    {
+      "uz": ["Okeanga chiqish uchun kamida ikki davlat hududidan o'tish kerak bo'lgan davlat qaysi?", "O'zbekiston", "Qozog'iston", "Mo'g'uliston", "Shveytsariya"],
+      "ru": ["Какой стране для выхода к океану нужно пересечь территорию как минимум двух государств?", "Узбекистан", "Казахстан", "Монголия", "Швейцария"],
+      "en": ["Which country must cross at least two other countries to reach the ocean?", "Uzbekistan", "Kazakhstan", "Mongolia", "Switzerland"]
+    },
+    {
+      "uz": ["Atmosferaning ob-havo hodisalari ro'y beradigan qatlami qaysi?", "Troposfera", "Stratosfera", "Mezosfera", "Termosfera"],
+      "ru": ["В каком слое атмосферы происходят погодные явления?", "Тропосфера", "Стратосфера", "Мезосфера", "Термосфера"],
+      "en": ["In which layer of the atmosphere does weather occur?", "Troposphere", "Stratosphere", "Mesosphere", "Thermosphere"]
+    },
+    {
+      "uz": ["Ozon qatlami asosan atmosferaning qaysi qismida joylashgan?", "Stratosferada", "Troposferada", "Mezosferada", "Ekzosferada"],
+      "ru": ["В какой части атмосферы в основном находится озоновый слой?", "В стратосфере", "В тропосфере", "В мезосфере", "В экзосфере"],
+      "en": ["In which part of the atmosphere is most of the ozone layer?", "In the stratosphere", "In the troposphere", "In the mesosphere", "In the exosphere"]
+    },
+    {
+      "uz": ["Dunyo bo'ylab birinchi suzib o'tish sayohatini kim boshlagan?", "Fernan Magellan", "Xristofor Kolumb", "Vasko da Gama", "Jeyms Kuk"],
+      "ru": ["Кто начал первое кругосветное плавание?", "Фернан Магеллан", "Христофор Колумб", "Васко да Гама", "Джеймс Кук"],
+      "en": ["Who began the first voyage around the world?", "Ferdinand Magellan", "Christopher Columbus", "Vasco da Gama", "James Cook"]
+    }
   ]
 }
